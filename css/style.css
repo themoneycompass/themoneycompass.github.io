@@ -1,0 +1,188 @@
+/* Mind & Psychology — shared stylesheet (stage 1) */
+:root {
+  --blue: #203b4a;
+  --green: #a9b9a6;
+  --green-dark: #54746a;
+  --beige: #f5f1e9;
+  --white: #ffffff;
+  --text: #34434a;
+  --muted: #6b7a80;
+  --line: #d9d3c4;
+  --tag-bg: #e5ebe2;
+  --focus: #54746a;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--beige);
+  color: var(--text);
+  line-height: 1.6;
+  font-size: 17px;
+}
+
+img { max-width: 100%; display: block; }
+
+a { color: var(--green-dark); }
+
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 4px; }
+
+.container { width: min(1100px, 100% - 2 * 7%); margin: 0 auto; }
+
+/* ---------- Header and navigation ---------- */
+.site-header {
+  background: var(--blue);
+  color: var(--white);
+  padding: 20px 0;
+}
+
+.site-header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.logo { color: var(--white); text-decoration: none; font-size: 25px; font-weight: bold; }
+.logo em { font-style: normal; color: var(--green); }
+
+.site-header nav { display: flex; flex-wrap: wrap; gap: 18px; }
+.site-header nav a { color: var(--white); text-decoration: none; font-size: 14px; }
+.site-header nav a:hover,
+.site-header nav a[aria-current="page"] { color: var(--green); }
+
+/* ---------- Home hero and sections ---------- */
+.hero {
+  text-align: center;
+  padding: 90px 20px;
+  background: linear-gradient(135deg, #203b4a, #526d70);
+  color: var(--white);
+}
+.hero h1 { font-size: clamp(32px, 5vw, 48px); margin-bottom: 15px; }
+.hero p { max-width: 650px; margin: 0 auto 25px; font-size: 18px; }
+
+.btn {
+  display: inline-block;
+  background: var(--green);
+  color: var(--blue);
+  padding: 12px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.section { padding: 55px 0; }
+.section-title { text-align: center; color: var(--blue); font-size: 30px; margin-bottom: 30px; }
+
+.search {
+  display: block;
+  width: min(100%, 550px);
+  margin: 0 auto 30px;
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 25px;
+  font: inherit;
+  font-size: 16px;
+}
+
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 22px; }
+
+.card {
+  background: var(--white);
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px #0000000d;
+}
+.card h3 { color: var(--blue); margin-bottom: 10px; }
+.card p { margin-bottom: 15px; }
+.card a { font-weight: bold; text-decoration: none; }
+
+.tool { background: var(--tag-bg); border-radius: 15px; padding: 25px; text-align: center; }
+
+.featured { background: var(--white); }
+
+/* ---------- Article template ---------- */
+.article { padding: 48px 0 64px; max-width: 800px; }
+
+.breadcrumb { font-size: 14px; margin-bottom: 18px; }
+.breadcrumb a { text-decoration: none; }
+
+.eyebrow {
+  color: var(--green-dark);
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.article h1 { color: var(--blue); font-size: clamp(30px, 4.5vw, 42px); line-height: 1.2; margin-bottom: 14px; }
+.article h1 em { font-style: normal; color: var(--green-dark); }
+.article h2 { color: var(--blue); font-size: 24px; margin: 40px 0 14px; }
+
+.article p { margin-bottom: 14px; }
+.article ul { margin: 0 0 14px 22px; }
+.article li { margin-bottom: 8px; }
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  font-size: 14px;
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+
+.tags { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; margin: 0 0 28px; padding: 0; }
+.tags li { margin: 0; }
+.tag {
+  display: inline-block;
+  background: var(--tag-bg);
+  color: var(--blue);
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+blockquote {
+  border-left: 4px solid var(--green);
+  padding: 14px 22px;
+  margin: 18px 0;
+  background: var(--white);
+  border-radius: 0 12px 12px 0;
+  font-style: italic;
+}
+
+.notice {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-left: 5px solid var(--green-dark);
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin: 22px 0;
+  font-size: 15px;
+}
+
+.verify { color: #8a5a00; font-size: 14px; }
+.source { font-size: 14px; color: var(--muted); }
+
+.books-list { list-style: disc; }
+
+.references { font-size: 14px; color: var(--muted); padding-left: 22px; }
+.references li { margin-bottom: 10px; }
+
+.related { margin-top: 48px; }
+.related ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.related a { display: block; background: var(--white); padding: 18px; border-radius: 12px; text-decoration: none; color: var(--blue); font-weight: bold; box-shadow: 0 4px 15px #0000000d; }
+
+/* ---------- Footer ---------- */
+.site-footer { background: var(--blue); color: var(--white); text-align: center; padding: 35px 0; }
+.site-footer a { color: var(--green); margin: 0 8px; }
+.disclaimer { font-size: 13px; opacity: 0.9; max-width: 800px; margin: 0 auto; }
+
+/* Responsive rules live in css/responsive.css */
