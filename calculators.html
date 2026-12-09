@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free money calculators · Money Compass</title>
+<meta name="description" content="Free budget, emergency fund, savings goal, loan and compound interest calculators. Simple, private and instant.">
+<link rel="canonical" href="https://automecano.github.io/calculators.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Money Compass">
+<meta property="og:title" content="Free money calculators">
+<meta property="og:description" content="Free budget, emergency fund, savings goal, loan and compound interest calculators. Simple, private and instant.">
+<meta property="og:url" content="https://automecano.github.io/calculators.html">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0E4D45">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<header class="top">
+<a class="brand" href="index.html"><span class="mark"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="#FFC845" stroke-width="2"/><path d="M12 5 L15 12 L12 19 L9 12 Z" fill="#FFFFFF"/></svg></span><span>Money Compass</span></a>
+<nav class="nav" aria-label="Main"><a href="index.html">Home</a><a href="lessons.html">Lessons</a><a href="calculators.html" class="on" aria-current="page">Calculators</a><a href="about.html">About</a></nav>
+<a class="btn btn-sun btn-sm" href="lessons.html">Start learning free</a>
+</header>
+</div>
+<main id="main">
+<div class="wrap" style="padding-bottom:48px">
+<section style="padding:20px 0 24px;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px">
+<div><span class="pill">Free tools</span><h1 style="font-size:clamp(32px,4vw,46px);font-weight:800;margin:14px 0 8px">Money calculators</h1>
+<p class="lead" style="margin:0">Change any number and the results update instantly. Nothing you type leaves your device.</p></div>
+<label class="cur">Currency <select data-currency aria-label="Currency"><option value="$">$</option><option value="€">€</option><option value="£">£</option><option value="MAD">MAD</option></select></label>
+</section>
+<div style="display:flex;flex-direction:column;gap:22px"><section class="calc" id="budget">
+<h2>Budget planner (50/30/20)</h2><p class="sub" style="margin-bottom:0">Type your monthly take-home pay to see your three targets.</p>
+<form id="b-form" novalidate><div class="fields"><label for="b-income">Monthly take-home pay<input id="b-income" type="number" inputmode="decimal" min="0" step="any" value="2000"></label></div></form>
+<div class="out"><div><small>Needs · 50%</small><b id="b-needs" aria-live="polite">—</b></div><div><small>Wants · 30%</small><b id="b-wants" aria-live="polite">—</b></div><div><small>Savings &amp; debt · 20%</small><b id="b-save" aria-live="polite">—</b></div></div>
+<p class="note">Learn more: <a href="lessons/50-30-20-budget-rule-explained.html">the 50/30/20 budget, explained</a>.</p>
+</section><section class="calc" id="emergency">
+<h2>Emergency fund planner</h2><p class="sub" style="margin-bottom:0">Find your target and how long it will take to get there.</p>
+<form id="e-form" novalidate><div class="fields"><label for="e-monthly">Essential costs per month<input id="e-monthly" type="number" inputmode="decimal" min="0" step="any" value="1200"></label><label for="e-months">Months to cover<input id="e-months" type="number" inputmode="decimal" min="0" step="1" value="3"></label><label for="e-have">Saved so far<input id="e-have" type="number" inputmode="decimal" min="0" step="any" value="0"></label><label for="e-per">You can save per month<input id="e-per" type="number" inputmode="decimal" min="0" step="any" value="150"></label></div></form>
+<div class="out"><div><small>Your target</small><b id="e-target" aria-live="polite">—</b></div><div><small>Still to save</small><b id="e-gap" aria-live="polite">—</b></div><div><small>Time to reach it</small><b id="e-time" aria-live="polite">—</b></div></div>
+<p class="note">Learn more: <a href="lessons/how-big-should-your-emergency-fund-be.html">how big should your emergency fund be?</a></p>
+</section><div class="ad-slot" data-slot="calc-mid"></div><section class="calc" id="goal">
+<h2>Savings goal</h2><p class="sub" style="margin-bottom:0">How much to put aside each month to reach a goal by a date.</p>
+<form id="g-form" novalidate><div class="fields"><label for="g-goal">Goal amount<input id="g-goal" type="number" inputmode="decimal" min="0" step="any" value="5000"></label><label for="g-have">Saved so far<input id="g-have" type="number" inputmode="decimal" min="0" step="any" value="500"></label><label for="g-months">Months until you need it<input id="g-months" type="number" inputmode="decimal" min="0" step="1" value="24"></label><label for="g-rate">Yearly interest rate (%)<input id="g-rate" type="number" inputmode="decimal" min="0" step="any" value="2"></label></div></form>
+<div class="out"><div><small>Save each month</small><b id="g-pay" aria-live="polite">—</b></div><div><small>You will put in</small><b id="g-total" aria-live="polite">—</b></div></div>
+<p class="note">Assumes interest is added monthly and deposits are made at the end of each month.</p>
+</section><section class="calc" id="loan">
+<h2>Loan &amp; interest</h2><p class="sub" style="margin-bottom:0">See your monthly payment and the total cost of borrowing.</p>
+<form id="l-form" novalidate><div class="fields"><label for="l-amount">Loan amount<input id="l-amount" type="number" inputmode="decimal" min="0" step="any" value="10000"></label><label for="l-rate">Yearly interest rate (%)<input id="l-rate" type="number" inputmode="decimal" min="0" step="any" value="9"></label><label for="l-years">Length of the loan (years)<input id="l-years" type="number" inputmode="decimal" min="0" step="any" value="4"></label></div></form>
+<div class="out"><div><small>Monthly payment</small><b id="l-pay" aria-live="polite">—</b></div><div><small>Total you pay</small><b id="l-total" aria-live="polite">—</b></div><div><small>Total interest</small><b id="l-int" aria-live="polite">—</b></div></div>
+<p class="note">For a standard loan with fixed monthly payments and a fixed rate. Real offers may add fees; always compare the total cost.</p>
+</section><section class="calc" id="growth">
+<h2>Compound growth</h2><p class="sub" style="margin-bottom:0">See how a starting amount and regular savings can grow.</p>
+<form id="c-form" novalidate><div class="fields"><label for="c-start">Starting amount<input id="c-start" type="number" inputmode="decimal" min="0" step="any" value="1000"></label><label for="c-monthly">Added each month<input id="c-monthly" type="number" inputmode="decimal" min="0" step="any" value="100"></label><label for="c-rate">Yearly return (%)<input id="c-rate" type="number" inputmode="decimal" min="0" step="any" value="5"></label><label for="c-years">Years<input id="c-years" type="number" inputmode="decimal" min="0" step="1" value="10"></label></div></form>
+<div class="out"><div><small>Final balance</small><b id="c-end" aria-live="polite">—</b></div><div><small>You put in</small><b id="c-paid" aria-live="polite">—</b></div><div><small>Growth from interest</small><b id="c-int" aria-live="polite">—</b></div><div style="grid-column:1/-1;background:none;padding:0"><div class="bar" id="c-bar" aria-hidden="true"><span style="background:#0E4D45;width:50%"></span><span style="background:#FFC845;width:50%"></span></div><p class="note" style="margin-top:8px">Dark: money you put in · Yellow: growth from interest</p></div></div>
+<p class="note">A constant return is a simplification: real investment returns go up and down and are never guaranteed. Learn more: <a href="lessons/how-compound-interest-works.html">how compound interest works</a>.</p>
+</section></div>
+<p class="note" style="margin-top:22px">Results are estimates for learning purposes, rounded to whole numbers. They are not financial advice.</p>
+</div>
+</main>
+<footer class="foot">
+<div class="wrap">
+<p>Money Compass is for education only and is not financial, investment, tax or legal advice. Check with a qualified professional before making important money decisions.</p>
+<nav aria-label="Footer"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms &amp; disclaimer</a></nav>
+</div>
+</footer>
+<script src="assets/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,204 @@
+[
+ {
+  "slug": "needs-vs-wants-first-rule-of-budgeting",
+  "level": 1, "order": 1,
+  "category": "Money basics", "type": "Lesson", "read": 5, "tint": "#CDEEE2",
+  "date": "2026-12-10",
+  "title": "Needs vs. wants: the first rule of any budget",
+  "description": "Learn to sort your spending into needs and wants, the simple skill every budget is built on, with clear examples and a 10-minute exercise.",
+  "keys": [
+   "A need is something you must pay to live and work safely; a want makes life nicer but can wait.",
+   "The same item can be part need and part want: groceries are a need, take-away coffee is a want.",
+   "Sorting one month of spending into needs and wants shows you where your money really goes."
+  ],
+  "body": [
+   {"p": "Before you pick any budgeting method, you need one skill: telling a need from a want. It sounds obvious, but most money stress comes from treating wants as if they were needs. Once you can sort your spending honestly, every other money decision gets easier."},
+   {"h": "What counts as a need?"},
+   {"p": "A need is a cost you cannot skip without putting your health, safety, home or income at risk. For most people that list is short:"},
+   {"ul": ["Housing: rent or mortgage, and basic utilities like water and electricity", "Food for meals at home", "Transport to get to work or school", "Insurance and health costs you are required to pay", "Minimum payments on any debts you already have"]},
+   {"h": "What counts as a want?"},
+   {"p": "A want is anything that makes life more comfortable or fun but could be paused for a month without serious harm. Eating out, streaming services, new clothes you do not urgently need, the latest phone, trips and hobbies are common examples. Wants are not bad. They are the reward part of your budget. The goal is to choose them on purpose instead of by habit."},
+   {"h": "The grey zone: part need, part want"},
+   {"p": "Many costs hide a want inside a need. You need a phone plan, but not necessarily the most expensive one. You need food, but not every meal from a restaurant. A simple trick is to split these costs: the cheapest reasonable version is the need, and everything above it is a want."},
+   {"ex": {"title": "Example: splitting a grocery bill", "rows": [["Basic groceries for the week", "Need"], ["Snacks and ready meals on top", "Want"], ["Phone plan, basic version", "Need"], ["Extra cost of the premium plan", "Want"]]}},
+   {"tip": "<b>Ask yourself:</b> “If I lost my income tomorrow, would I keep paying for this?” If the answer is yes, it is probably a need."},
+   {"h": "Try it: your 10-minute spending sort"},
+   {"ol": ["Open your bank app or receipts from the last 30 days.", "Write each expense in one of two columns: Needs or Wants.", "Split grey-zone costs into their need part and their want part.", "Add up each column and compare it with your income after tax."]},
+   {"p": "Many people are surprised by the result. That number is your starting point. In the next lesson, you will use it to build a simple budget with the 50/30/20 rule."}
+  ],
+  "quiz": {"q": "Your phone plan costs 40 a month. A basic plan that works fine costs 15. How much of your current bill is a want?", "options": ["All 40", "15", "25", "None of it"], "answer": 2, "why": "The basic 15 is the need. The extra 25 you pay for the premium plan is the want part."},
+  "tool": {"label": "Try the budget planner", "href": "calculators.html#budget"},
+  "sources": [
+   ["Britannica Money: Using the 50-30-20 rule to power your household budget", "https://www.britannica.com/money/what-is-the-50-30-20-rule"],
+   ["Experian: What is the 50/30/20 budget rule?", "https://experian.com/blogs/ask-experian/what-is-the-50-30-20-rule"]
+  ]
+ },
+ {
+  "slug": "50-30-20-budget-rule-explained",
+  "level": 1, "order": 2,
+  "category": "Money basics", "type": "Lesson", "read": 6, "tint": "#FFE9A8",
+  "date": "2026-12-10",
+  "title": "The 50/30/20 budget, explained with a simple example",
+  "description": "The 50/30/20 rule splits your take-home pay into needs, wants and savings. Here is how it works, a worked example, and how to adjust it to your life.",
+  "keys": [
+   "50% of your take-home pay goes to needs, 30% to wants and 20% to savings and extra debt payments.",
+   "Use income after tax, the amount that actually reaches your account.",
+   "It is a starting guideline, not a strict law: adjust the split to your real costs."
+  ],
+  "body": [
+   {"p": "Many budgets fail because they are too complicated. The 50/30/20 rule works because it only asks you to track three groups. It was made popular by US Senator Elizabeth Warren and her daughter Amelia Warren Tyagi in their book on family finances, and it is now one of the most common starter budgets."},
+   {"h": "How the rule works"},
+   {"ul": ["<b>50% for needs:</b> housing, utilities, groceries, transport, insurance and minimum debt payments.", "<b>30% for wants:</b> eating out, entertainment, shopping, hobbies and trips.", "<b>20% for savings and debt:</b> your emergency fund, savings goals, investing and paying debt faster than the minimum."]},
+   {"p": "The percentages apply to your take-home pay, meaning your income after taxes and any automatic deductions. If you are not sure which costs are needs, start with the previous lesson on needs vs. wants."},
+   {"ex": {"title": "Example: take-home pay of 2,000 a month", "rows": [["Needs (50%)", "1,000"], ["Wants (30%)", "600"], ["Savings and debt (20%)", "400"]]}},
+   {"h": "What if my needs cost more than 50%?"},
+   {"p": "That is very common, especially where rent is high or income is low. The rule is a guideline. If your needs take 60%, you might aim for 60/20/20 or even 60/30/10 for a while, and look for ways to bring needs down over time, for example a cheaper phone plan or shared transport. What matters most is that some money goes to savings every month, even if it is less than 20%."},
+   {"tip": "<b>Pay yourself first:</b> move your savings amount to a separate account on payday, before you start spending. Money you do not see is easier not to spend."},
+   {"h": "Setting it up in four steps"},
+   {"ol": ["Find your monthly take-home pay. If it changes month to month, use a low, realistic month.", "Multiply it by 0.5, 0.3 and 0.2 to get your three targets.", "Compare the targets with what you actually spent last month.", "Pick one small change for next month, then review again."]},
+   {"p": "Our free budget planner does the maths for you. Type in your take-home pay and it shows your three targets instantly."}
+  ],
+  "quiz": {"q": "Your take-home pay is 3,000 a month. Under the 50/30/20 rule, how much goes to savings and debt?", "options": ["300", "600", "900", "1,500"], "answer": 1, "why": "20% of 3,000 is 600. Needs would get 1,500 and wants 900."},
+  "tool": {"label": "Open the budget planner", "href": "calculators.html#budget"},
+  "sources": [
+   ["Britannica Money: Using the 50-30-20 rule to power your household budget", "https://www.britannica.com/money/what-is-the-50-30-20-rule"],
+   ["U.S. Bank: How to make the 50/30/20 budget rule work for your life", "https://www.usbank.com/financial-education/save/50-30-20-rule.html"],
+   ["Experian: What is the 50/30/20 budget rule?", "https://experian.com/blogs/ask-experian/what-is-the-50-30-20-rule"]
+  ]
+ },
+ {
+  "slug": "inflation-explained-in-plain-words",
+  "level": 1, "order": 3,
+  "category": "The economy", "type": "Explainer", "read": 6, "tint": "#D9E6FF",
+  "date": "2026-12-10",
+  "title": "Inflation in plain words, with a shopping basket",
+  "description": "What inflation is, how it is measured with a basket of goods, why it happens, and what it means for your salary and savings.",
+  "keys": [
+   "Inflation is the rate at which prices rise over time, usually measured over one year.",
+   "It is measured with a price index, such as the consumer price index (CPI), that follows a basket of everyday goods.",
+   "If your income or savings grow more slowly than prices, your buying power shrinks."
+  ],
+  "body": [
+   {"p": "You have probably noticed that the same shopping costs more than it did a few years ago. That steady rise in prices is called inflation. Understanding it helps you make sense of the news, ask for a fair raise and protect your savings."},
+   {"h": "What inflation means"},
+   {"p": "Inflation is the rate at which the general level of prices goes up over a period of time, most often measured over a year. When inflation is 5%, something that cost 100 last year costs about 105 today. Prices do not all rise together: some go up a lot, some stay flat, and a few even fall. Inflation describes the average."},
+   {"h": "How it is measured: the basket"},
+   {"p": "Statistics offices track the prices of a “basket” of goods and services that a typical household buys: food, rent, transport, clothing, health care and more. The cost of that basket is turned into an index, called the consumer price index or CPI. If the index is 100 in the starting year and 110 now, prices have risen 10% over that period."},
+   {"ex": {"title": "Example: a simple shopping basket", "rows": [["Basket cost last year", "100"], ["Same basket this year", "104"], ["Inflation over the year", "4%"]]}},
+   {"p": "You may also hear about “core inflation”. It leaves out prices that jump around a lot, such as food and energy, so that economists can see the longer-term trend more clearly."},
+   {"h": "Why prices rise"},
+   {"ul": ["<b>Demand grows faster than supply:</b> when people and businesses want to buy more than the economy can produce, prices go up.", "<b>Costs go up:</b> if energy, raw materials or wages become more expensive, businesses often pass the cost on to customers.", "<b>Expectations:</b> if everyone expects prices to keep rising, workers ask for higher pay and businesses raise prices, which can keep inflation going."]},
+   {"h": "What it means for you"},
+   {"p": "Inflation quietly reduces your buying power. If your salary rises 2% in a year when prices rise 5%, you can actually buy less than before, even though you earn more. The same is true for savings: money kept in a place that earns less than inflation loses value in real terms."},
+   {"tip": "<b>Real vs. nominal:</b> a “nominal” number is the amount you see. A “real” number has inflation taken out. A 2% raise during 5% inflation is roughly a 3% real pay cut."},
+   {"p": "Central banks try to keep inflation low and stable, often aiming for around 2% a year in many advanced economies. One of their main tools is the interest rate, which is a topic for a future lesson."}
+  ],
+  "quiz": {"q": "Prices rise 5% this year and your savings account pays 2%. What happens to what your savings can buy?", "options": ["It grows by 2%", "It grows by 7%", "It shrinks by roughly 3%", "It stays the same"], "answer": 2, "why": "Your money grows 2% but prices grow 5%, so in real terms you can buy roughly 3% less."},
+  "tool": {"label": "See how savings grow over time", "href": "calculators.html#growth"},
+  "sources": [
+   ["IMF Finance & Development, Back to Basics: Inflation, Prices on the Rise", "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/inflation"]
+  ]
+ },
+ {
+  "slug": "how-big-should-your-emergency-fund-be",
+  "level": 2, "order": 1,
+  "category": "Saving", "type": "Guide", "read": 6, "tint": "#FFD9CC",
+  "date": "2026-12-10",
+  "title": "How big should your emergency fund be?",
+  "description": "An emergency fund stops a surprise bill from turning into debt. Learn how to pick your target, where to keep it and how to build it step by step.",
+  "keys": [
+   "An emergency fund is money set aside only for unexpected costs, like a repair, a medical bill or losing income.",
+   "A common guideline is three to six months of essential expenses, but your right number depends on your situation.",
+   "Start with a small first goal, keep the money separate and easy to reach, and save automatically."
+  ],
+  "body": [
+   {"p": "Sooner or later, something unexpected happens: the car breaks down, a phone screen cracks, or work slows down. Without savings, these moments often end up on a credit card or a loan. An emergency fund is a cushion of cash that lets you pay with your own money instead."},
+   {"h": "How much do you need?"},
+   {"p": "There is no single right number. A widely used guideline is to save three to six months of your essential expenses, the needs from your budget, not your full spending. The US Consumer Financial Protection Bureau suggests another useful way to think about it: look at the kinds of unexpected costs you have actually had in the past and how much they cost."},
+   {"ul": ["<b>Closer to three months</b> may be enough if your income is stable and you have few people depending on you.", "<b>Closer to six months or more</b> makes sense if your income goes up and down, you are self-employed, or you support a family on one income."]},
+   {"ex": {"title": "Example: essentials of 1,200 a month", "rows": [["First mini-goal", "500"], ["Three months of essentials", "3,600"], ["Six months of essentials", "7,200"]]}},
+   {"h": "Start small"},
+   {"p": "Six months of expenses can feel impossible at first. That is normal. Begin with a mini-goal, such as enough to cover one common surprise cost, then build towards one month of essentials, then three. Each step already protects you from part of the risk."},
+   {"h": "Where to keep it"},
+   {"p": "Your emergency fund should be safe, easy to reach within a day or two, and separate from your everyday account so you are not tempted to spend it. A basic savings account at a regulated bank is the usual choice. It should not be invested in things whose value can drop, like shares or crypto, because you might need the money exactly when prices are low."},
+   {"tip": "<b>Make it automatic:</b> set up a fixed transfer to your emergency account on payday. Even a small amount adds up when it happens every month without you thinking about it."},
+   {"h": "When to use it, and when not to"},
+   {"p": "Use it for true emergencies: urgent repairs, medical costs, or covering bills after losing income. Planned costs like holidays, gifts or a new phone are not emergencies; give those their own savings goal. If you do use the fund, make refilling it your first savings priority."}
+  ],
+  "quiz": {"q": "Your essential costs are 1,500 a month. What is a three-month emergency fund target?", "options": ["1,500", "3,000", "4,500", "9,000"], "answer": 2, "why": "Three months × 1,500 = 4,500. Six months would be 9,000."},
+  "tool": {"label": "Plan your emergency fund", "href": "calculators.html#emergency"},
+  "sources": [
+   ["Consumer Financial Protection Bureau: An essential guide to building an emergency fund", "https://www.consumerfinance.gov/start-small-save-up/start-saving/an-essential-guide-to-building-an-emergency-fund/"],
+   ["Experian: How much should you have in an emergency fund?", "https://www.experian.com/blogs/ask-experian/how-much-emergency-fund-should-i-have/"]
+  ]
+ },
+ {
+  "slug": "how-compound-interest-works",
+  "level": 2, "order": 2,
+  "category": "Saving", "type": "Lesson", "read": 5, "tint": "#CDEEE2",
+  "date": "2026-12-10",
+  "title": "How compound interest works, and why starting early matters",
+  "description": "Compound interest means earning interest on your interest. See a year-by-year example, learn the Rule of 72, and why time matters more than the amount you start with.",
+  "keys": [
+   "Compound interest means you earn interest on your savings and on the interest they have already earned.",
+   "The longer your money stays invested, the faster it grows, so starting early is powerful.",
+   "The same effect works against you with debt: unpaid interest also grows."
+  ],
+  "body": [
+   {"p": "Compound interest is often called the most important idea in personal finance. The idea is simple: your money earns interest, and then that interest starts earning interest too. Over many years, this snowball effect can make a big difference."},
+   {"h": "A year-by-year example"},
+   {"p": "Say you put 1,000 in an account that pays 5% interest once a year, and you add nothing more."},
+   {"ex": {"title": "1,000 at 5% a year, compounded yearly", "rows": [["Start", "1,000.00"], ["After year 1 (1,000 + 50)", "1,050.00"], ["After year 2 (1,050 + 52.50)", "1,102.50"], ["After year 3", "1,157.63"], ["After year 10", "1,628.89"]]}},
+   {"p": "In year one you earned 50. In year two you earned 52.50, because the interest was calculated on 1,050, not 1,000. The extra amount grows every year. After ten years you have earned about 629 in interest without adding anything."},
+   {"h": "Simple vs. compound interest"},
+   {"p": "With simple interest you would only ever earn 5% of the original 1,000, so 50 every year and 500 after ten years. Compounding added about 129 more, and the gap widens the longer you wait."},
+   {"h": "The Rule of 72"},
+   {"p": "A quick way to estimate how long it takes money to double: divide 72 by the yearly interest rate. At 6% a year, money doubles in about 72 ÷ 6 = 12 years. At 9%, in about 8 years. It is an estimate, but a handy one."},
+   {"tip": "<b>Time beats size:</b> because growth builds on itself, a smaller amount saved early can end up larger than a bigger amount saved later. Starting with a little now is usually better than waiting to start with a lot."},
+   {"h": "Three things that make it grow faster"},
+   {"ul": ["A higher interest rate or rate of return", "Adding money regularly, such as every month", "Leaving it alone for longer"]},
+   {"h": "The other side: debt"},
+   {"p": "Compounding also works for lenders. If you carry a credit card balance, unpaid interest is added to what you owe and then charged interest itself. That is why paying off high-interest debt is often one of the best “returns” you can get."},
+   {"p": "Remember that savings accounts usually pay a fixed or variable interest rate, while investments like shares have returns that go up and down and are not guaranteed."}
+  ],
+  "quiz": {"q": "Using the Rule of 72, about how long does it take money to double at 8% a year?", "options": ["About 6 years", "About 9 years", "About 12 years", "About 18 years"], "answer": 1, "why": "72 ÷ 8 = 9, so roughly 9 years."},
+  "tool": {"label": "Try the compound growth calculator", "href": "calculators.html#growth"},
+  "sources": [
+   ["Consumer Financial Protection Bureau: How does compound interest work?", "https://www.consumerfinance.gov/ask-cfpb/what-is-compound-interest-en-1683/"],
+   ["Investor.gov (U.S. SEC): Compound Interest Calculator", "https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator"]
+  ]
+ },
+ {
+  "slug": "how-a-credit-score-works",
+  "level": 3, "order": 1,
+  "category": "Credit & debt", "type": "Explainer", "read": 6, "tint": "#E6E0EE",
+  "date": "2026-12-10",
+  "title": "How a credit score works and how to build a good one",
+  "description": "What a credit score is, what goes into it, why you have more than one, and the habits that help you build and keep good credit.",
+  "keys": [
+   "A credit score is a number that predicts how likely you are to repay borrowed money on time.",
+   "Paying on time has the biggest effect; using little of your available credit also helps.",
+   "You have many scores, and systems differ by country, but the good habits are the same everywhere."
+  ],
+  "body": [
+   {"p": "When you apply for a loan, a credit card, or in some countries even a flat rental, the company often checks your credit score. A better score can mean easier approval and a lower interest rate, which can save you a lot of money over time."},
+   {"h": "What a credit score is"},
+   {"p": "A credit score is a prediction of how likely you are to pay back a loan on time, based on the information in your credit report. Your credit report is a record of your borrowing: your loans and cards, how much you owe, and whether you paid on time. Companies use a formula, called a scoring model, to turn that record into a number."},
+   {"p": "In the United States, many scores range from 300 to 850, and a higher score is better. Other countries use different systems and ranges, and some have no single national score, so check how it works where you live."},
+   {"h": "What goes into the score"},
+   {"p": "Scoring models are different, but they look at similar things. For the widely used FICO model in the US, the US Consumer Financial Protection Bureau describes the weights like this:"},
+   {"ex": {"title": "What makes up a FICO score", "rows": [["Payment history: paying on time", "35%"], ["Total debt and how much of your limits you use", "30%"], ["Length of credit history", "15%"], ["New credit and recent applications", "10%"], ["Types of credit you have", "10%"]]}},
+   {"h": "You have more than one score"},
+   {"p": "There is no single credit score. Lenders use different models for different products, and the data can come from different credit bureaus, so a score for a car loan may differ from one for a credit card. Do not worry if two numbers do not match exactly."},
+   {"h": "Habits that build good credit"},
+   {"ol": ["Pay every bill on time, every time. Automatic payments help.", "Use only a small part of your credit limits and pay card balances in full when you can.", "Keep older accounts open if they cost nothing, because a longer history helps.", "Apply for new credit only when you need it.", "Check your credit report for mistakes and ask for corrections if something is wrong."]},
+   {"tip": "<b>Watch out:</b> be careful with services that promise to “fix” your score quickly for a fee. Good credit is built by steady habits over time."}
+  ],
+  "quiz": {"q": "Which habit has the biggest effect on a FICO credit score?", "options": ["Having many credit cards", "Paying bills on time", "Checking your own score often", "Earning a high salary"], "answer": 1, "why": "Payment history is the largest part, about 35% of a FICO score. Checking your own score does not lower it, and income is not part of the score."},
+  "tool": {"label": "See what a loan really costs", "href": "calculators.html#loan"},
+  "sources": [
+   ["Consumer Financial Protection Bureau: Understand your credit score", "https://consumerfinance.gov/consumer-tools/credit-reports-and-scores/understand-your-credit-score/"],
+   ["Consumer Financial Protection Bureau: Understanding credit scores (poster, PDF)", "https://files.consumerfinance.gov/f/documents/cfpb_building_blocks_activities_understanding-credit-scores_poster.pdf"]
+  ]
+ }
+]

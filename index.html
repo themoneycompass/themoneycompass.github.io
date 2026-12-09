@@ -1,326 +1,93 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mind & Psychology</title>
-  <meta name="description" content="Explore psychology, emotional well-being, personal growth and healthier relationships.">
-
-  <style>
-    :root {
-      --blue: #203b4a;
-      --green: #a9b9a6;
-      --beige: #f5f1e9;
-      --white: #ffffff;
-      --text: #34434a;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: Arial, sans-serif;
-      background: var(--beige);
-      color: var(--text);
-      line-height: 1.6;
-    }
-
-    header {
-      background: var(--blue);
-      color: white;
-      padding: 20px 7%;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 15px;
-    }
-
-    header h2 {
-      font-size: 25px;
-    }
-
-    nav {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 18px;
-    }
-
-    nav a {
-      color: white;
-      text-decoration: none;
-      font-size: 14px;
-    }
-
-    nav a:hover {
-      color: var(--green);
-    }
-
-    .hero {
-      text-align: center;
-      padding: 90px 20px;
-      background: linear-gradient(135deg, #203b4a, #526d70);
-      color: white;
-    }
-
-    .hero h1 {
-      font-size: clamp(32px, 5vw, 48px);
-      margin-bottom: 15px;
-    }
-
-    .hero p {
-      max-width: 650px;
-      margin: 0 auto 25px;
-      font-size: 18px;
-    }
-
-    .btn {
-      display: inline-block;
-      background: var(--green);
-      color: var(--blue);
-      padding: 12px 25px;
-      border-radius: 25px;
-      text-decoration: none;
-      font-weight: bold;
-    }
-
-    section {
-      padding: 55px 7%;
-    }
-
-    .section-title {
-      text-align: center;
-      color: var(--blue);
-      font-size: 30px;
-      margin-bottom: 30px;
-    }
-
-    .search {
-      display: block;
-      width: min(100%, 550px);
-      margin: 0 auto 30px;
-      padding: 15px;
-      border: 1px solid #ccc;
-      border-radius: 25px;
-      font-size: 16px;
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 22px;
-    }
-
-    .card {
-      background: white;
-      padding: 25px;
-      border-radius: 15px;
-      box-shadow: 0 4px 15px #0000000d;
-    }
-
-    .card h3 {
-      color: var(--blue);
-      margin-bottom: 10px;
-    }
-
-    .card p {
-      margin-bottom: 15px;
-    }
-
-    .card a {
-      color: #54746a;
-      font-weight: bold;
-      text-decoration: none;
-    }
-
-    .featured {
-      background: white;
-    }
-
-    .tool {
-      background: #e5ebe2;
-      border-radius: 15px;
-      padding: 25px;
-      text-align: center;
-    }
-
-    footer {
-      background: var(--blue);
-      color: white;
-      text-align: center;
-      padding: 35px 20px;
-    }
-
-    footer a {
-      color: var(--green);
-      margin: 0 8px;
-    }
-
-    .disclaimer {
-      font-size: 13px;
-      opacity: 0.85;
-      max-width: 800px;
-      margin: 20px auto 0;
-    }
-
-    @media (max-width: 600px) {
-      header {
-        justify-content: center;
-        text-align: center;
-      }
-
-      nav {
-        justify-content: center;
-      }
-
-      .hero {
-        padding: 65px 20px;
-      }
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Money Compass: free money lessons and calculators</title>
+<meta name="description" content="Learn money skills one small lesson at a time: budgeting, saving, interest, credit and the economy explained in plain words, with free calculators.">
+<link rel="canonical" href="https://automecano.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Money Compass">
+<meta property="og:title" content="Money Compass: free money lessons and calculators">
+<meta property="og:description" content="Learn money skills one small lesson at a time: budgeting, saving, interest, credit and the economy explained in plain words, with free calculators.">
+<meta property="og:url" content="https://automecano.github.io/">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0E4D45">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Money Compass", "url": "https://automecano.github.io/", "description": "Learn money skills one small lesson at a time: budgeting, saving, interest, credit and the economy explained in plain words, with free calculators."}</script>
 </head>
-
 <body>
-
-  <header>
-    <h2>Mind & Psychology</h2>
-
-    <nav><a href="index.html" aria-current="page">Home</a><a href="pages/psychology.html">Psychology</a><a href="pages/mental-health.html">Mental Health</a><a href="pages/children.html">Children</a><a href="pages/library.html">Library</a><a href="pages/find-help.html">Find Help</a><a href="pages/about.html">About</a><a href="pages/contact.html">Contact</a></nav>
-  </header>
-
-  <main>
-    <section class="hero" id="home">
-      <h1>Understand Your Mind. Improve Your Life.</h1>
-      <p>
-        Discover psychology, understand your emotions,
-        build healthier relationships and develop your potential.
-      </p>
-      <a class="btn" href="#psychology">Explore Psychology</a>
-    </section>
-
-    <section id="psychology">
-      <h2 class="section-title">What Would You Like to Explore?</h2>
-
-      <input
-        class="search"
-        type="search"
-        id="search"
-        placeholder="Search psychology topics..."
-        aria-label="Search psychology topics"
-      >
-
-      <div class="grid" id="categories">
-        <article class="card">
-          <h3>Understanding Psychology</h3>
-          <p>Discover the mind, personality, memory and human behaviour.</p>
-          <a href="#articles">Explore →</a>
-        </article>
-
-        <article class="card" id="mental-health">
-          <h3>Mental Health</h3>
-          <p>Learn about emotional well-being, stress and anxiety.</p>
-          <a href="#articles">Explore →</a>
-        </article>
-
-        <article class="card" id="growth">
-          <h3>Personal Growth</h3>
-          <p>Build confidence, motivation and self-awareness.</p>
-          <a href="#articles">Explore →</a>
-        </article>
-
-        <article class="card">
-          <h3>Relationships</h3>
-          <p>Understand communication, family and healthy relationships.</p>
-          <a href="#articles">Explore →</a>
-        </article>
-
-        <article class="card">
-          <h3>Children & Adolescents</h3>
-          <p>Discover child development and parenting psychology.</p>
-          <a href="#articles">Explore →</a>
-        </article>
-
-        <article class="card">
-          <h3>Emotional Intelligence</h3>
-          <p>Recognize, understand and manage your emotions.</p>
-          <a href="#articles">Explore →</a>
-        </article>
-      </div>
-    </section>
-
-    <section class="featured" id="articles">
-      <h2 class="section-title">Explore Our Articles</h2>
-
-      <div class="grid" id="articles-grid">
-        <article class="card">
-          <h3>Understanding Your Emotions</h3>
-          <p>Learn how emotions influence your thoughts and behaviour.</p>
-          <a href="#resources">Read more →</a>
-        </article>
-
-        <article class="card">
-          <h3>How to Manage Everyday Stress</h3>
-          <p>Discover practical ways to respond to everyday pressure.</p>
-          <a href="#resources">Read more →</a>
-        </article>
-
-        <article class="card">
-          <h3>Building Self-Confidence</h3>
-          <p>Explore healthy habits that support confidence and growth.</p>
-          <a href="#resources">Read more →</a>
-        </article>
-      </div>
-    </section>
-
-    <section id="resources">
-      <h2 class="section-title">Tools for Everyday Well-being</h2>
-
-      <div class="grid">
-        <div class="tool">
-          <h3>Mood Journal</h3>
-          <p>Reflect on your emotions and daily experiences.</p>
-        </div>
-
-        <div class="tool">
-          <h3>Stress Management</h3>
-          <p>Explore practical relaxation and coping exercises.</p>
-        </div>
-
-        <div class="tool">
-          <h3>Personal Growth Planner</h3>
-          <p>Organize your goals and personal development.</p>
-        </div>
-      </div>
-    </section>
-
-    <section>
-      <h2 class="section-title">You Don't Have to Face Everything Alone</h2>
-      <p style="text-align:center; max-width:650px; margin:auto;">
-        If you are experiencing persistent or severe psychological
-        difficulties, consider seeking support from a qualified
-        mental health professional.
-      </p>
-    </section>
-  </main>
-
-  <footer class="site-footer"><div class="container"><p class="footer-links"><a href="pages/psychology.html">Psychology</a> &middot; <a href="pages/mental-health.html">Mental Health</a> &middot; <a href="pages/emotional-intelligence.html">Emotional Intelligence</a> &middot; <a href="pages/personal-growth.html">Personal Growth</a> &middot; <a href="pages/relationships.html">Relationships</a> &middot; <a href="pages/children.html">Children</a> &middot; <a href="pages/work-education.html">Work &amp; Education</a> &middot; <a href="pages/exercises.html">Exercises</a> &middot; <a href="pages/assessments.html">Assessments</a> &middot; <a href="pages/library.html">Library</a> &middot; <a href="pages/find-help.html">Find Help</a> &middot; <a href="pages/about.html">About</a> &middot; <a href="pages/contact.html">Contact</a> &middot; <a href="pages/privacy.html">Privacy Policy</a> &middot; <a href="pages/disclaimer.html">Disclaimer</a></p><p class="disclaimer">Educational content only. This website does not replace professional psychological assessment, diagnosis or treatment. In an emergency, call your local emergency number or a crisis helpline.</p><p class="copy">&copy; 2026 Mind &amp; Psychology</p></div></footer>
-
-  <script>
-    const search = document.getElementById("search");
-    const cards = document.querySelectorAll("#categories .card");
-
-    search.addEventListener("input", function () {
-      const term = this.value.toLowerCase();
-
-      cards.forEach(card => {
-        const content = card.textContent.toLowerCase();
-        card.style.display = content.includes(term) ? "" : "none";
-      });
-    });
-  </script>
-
+<a class="skip" href="#main">Skip to content</a>
+<div class="wrap">
+<header class="top">
+<a class="brand" href="index.html"><span class="mark"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="#FFC845" stroke-width="2"/><path d="M12 5 L15 12 L12 19 L9 12 Z" fill="#FFFFFF"/></svg></span><span>Money Compass</span></a>
+<nav class="nav" aria-label="Main"><a href="index.html" class="on" aria-current="page">Home</a><a href="lessons.html">Lessons</a><a href="calculators.html">Calculators</a><a href="about.html">About</a></nav>
+<a class="btn btn-sun btn-sm" href="lessons.html">Start learning free</a>
+</header>
+</div>
+<main id="main">
+<div class="wrap">
+<section class="hero">
+<div>
+<span class="pill">Finance class for real life</span>
+<h1>Learn money skills, one small lesson at a time.</h1>
+<p class="lead">Short lessons, quick quizzes and free calculators that take you from budgeting basics to understanding interest, credit and the economy.</p>
+<div class="row"><a class="btn btn-teal" href="lessons/needs-vs-wants-first-rule-of-budgeting.html">Take lesson 1</a><a class="btn btn-ghost" href="lessons.html">See the learning path</a></div>
+</div>
+<div class="card"><p style="margin:0 0 16px;font-size:14px;font-weight:700;color:#0A7A6A">Your learning path</p><div class="path"><a class="step lv1" href="lessons.html#level-1"><span class="n">1</span><span><b>Money basics</b><small>3 lessons · budgeting, needs vs. wants, inflation</small></span></a><a class="step lv2" href="lessons.html#level-2"><span class="n">2</span><span><b>Saving &amp; emergency funds</b><small>2 lessons · goals, habits, compound interest</small></span></a><a class="step lv3" href="lessons.html#level-3"><span class="n">3</span><span><b>Credit, loans &amp; debt</b><small>1 lesson · interest, credit scores</small></span></a><a class="step lv4" href="lessons.html#level-4"><span class="n">4</span><span><b>Investing for beginners</b><small>coming soon · stocks, funds, risk</small></span></a></div></div>
+</section>
+</div>
+<section class="band"><div class="wrap">
+<h2>Free money calculators</h2>
+<p class="sub">Try the numbers yourself. No sign-up needed.</p>
+<div class="grid tools"><a class="tool" href="calculators.html#budget"><span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#17302C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="8" y1="7" x2="16" y2="7"/><line x1="8" y1="12" x2="9" y2="12"/><line x1="12" y1="12" x2="13" y2="12"/><line x1="15.5" y1="12" x2="16" y2="12"/><line x1="8" y1="16" x2="9" y2="16"/><line x1="12" y1="16" x2="13" y2="16"/><line x1="15.5" y1="16" x2="16" y2="16"/></svg></span><h3>Budget planner</h3><p>Split your take-home pay with the 50/30/20 rule.</p></a><a class="tool" href="calculators.html#emergency"><span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#17302C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="8" y1="7" x2="16" y2="7"/><line x1="8" y1="12" x2="9" y2="12"/><line x1="12" y1="12" x2="13" y2="12"/><line x1="15.5" y1="12" x2="16" y2="12"/><line x1="8" y1="16" x2="9" y2="16"/><line x1="12" y1="16" x2="13" y2="16"/><line x1="15.5" y1="16" x2="16" y2="16"/></svg></span><h3>Emergency fund</h3><p>Find your target and how long it will take.</p></a><a class="tool" href="calculators.html#goal"><span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#17302C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="8" y1="7" x2="16" y2="7"/><line x1="8" y1="12" x2="9" y2="12"/><line x1="12" y1="12" x2="13" y2="12"/><line x1="15.5" y1="12" x2="16" y2="12"/><line x1="8" y1="16" x2="9" y2="16"/><line x1="12" y1="16" x2="13" y2="16"/><line x1="15.5" y1="16" x2="16" y2="16"/></svg></span><h3>Savings goal</h3><p>How much to save each month to reach a goal.</p></a><a class="tool" href="calculators.html#loan"><span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#17302C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="8" y1="7" x2="16" y2="7"/><line x1="8" y1="12" x2="9" y2="12"/><line x1="12" y1="12" x2="13" y2="12"/><line x1="15.5" y1="12" x2="16" y2="12"/><line x1="8" y1="16" x2="9" y2="16"/><line x1="12" y1="16" x2="13" y2="16"/><line x1="15.5" y1="16" x2="16" y2="16"/></svg></span><h3>Loan &amp; interest</h3><p>Monthly payment and the real cost of a loan.</p></a><a class="tool" href="calculators.html#growth"><span class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#17302C" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><line x1="8" y1="7" x2="16" y2="7"/><line x1="8" y1="12" x2="9" y2="12"/><line x1="12" y1="12" x2="13" y2="12"/><line x1="15.5" y1="12" x2="16" y2="12"/><line x1="8" y1="16" x2="9" y2="16"/><line x1="12" y1="16" x2="13" y2="16"/><line x1="15.5" y1="16" x2="16" y2="16"/></svg></span><h3>Compound growth</h3><p>Watch regular savings grow over the years.</p></a></div>
+</div></section>
+<div class="wrap">
+<div class="ad-slot" data-slot="home-top"></div>
+<section class="sec split">
+<div class="main">
+<h2 style="margin-bottom:20px">New lessons</h2>
+<div class="grid"><a class="lcard" href="lessons/needs-vs-wants-first-rule-of-budgeting.html">
+<div class="art" style="background:#CDEEE2"><span>Level 1</span><svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="#0E4D45" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-9-9v9z"/><path d="M13.5 2.6A9 9 0 0 1 21.4 10.5H13.5z"/></svg></div>
+<div class="tx"><small>Lesson · 5 min</small><h3>Needs vs. wants: the first rule of any budget</h3></div>
+</a><a class="lcard" href="lessons/50-30-20-budget-rule-explained.html">
+<div class="art" style="background:#FFE9A8"><span>Level 1</span><svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="#0E4D45" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-9-9v9z"/><path d="M13.5 2.6A9 9 0 0 1 21.4 10.5H13.5z"/></svg></div>
+<div class="tx"><small>Lesson · 6 min</small><h3>The 50/30/20 budget, explained with a simple example</h3></div>
+</a><a class="lcard" href="lessons/inflation-explained-in-plain-words.html">
+<div class="art" style="background:#D9E6FF"><span>Level 1</span><svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="#0E4D45" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h2l2.2 10.2a1 1 0 0 0 1 .8h8.9a1 1 0 0 0 1-.8L20 9H6.2"/><circle cx="9" cy="20" r="1.2"/><circle cx="17" cy="20" r="1.2"/></svg></div>
+<div class="tx"><small>Explainer · 6 min</small><h3>Inflation in plain words, with a shopping basket</h3></div>
+</a><a class="lcard" href="lessons/how-big-should-your-emergency-fund-be.html">
+<div class="art" style="background:#FFD9CC"><span>Level 2</span><svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="#0E4D45" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg></div>
+<div class="tx"><small>Guide · 6 min</small><h3>How big should your emergency fund be?</h3></div>
+</a><a class="lcard" href="lessons/how-compound-interest-works.html">
+<div class="art" style="background:#CDEEE2"><span>Level 2</span><svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="#0E4D45" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg></div>
+<div class="tx"><small>Lesson · 5 min</small><h3>How compound interest works, and why starting early matters</h3></div>
+</a><a class="lcard" href="lessons/how-a-credit-score-works.html">
+<div class="art" style="background:#E6E0EE"><span>Level 3</span><svg width="54" height="54" viewBox="0 0 24 24" fill="none" stroke="#0E4D45" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><line x1="2.5" y1="10" x2="21.5" y2="10"/><line x1="6" y1="15" x2="10" y2="15"/></svg></div>
+<div class="tx"><small>Explainer · 6 min</small><h3>How a credit score works and how to build a good one</h3></div>
+</a></div>
+</div>
+<aside>
+<div class="quiz" data-quiz data-answer="1">
+<p class="k">Quiz of the week</p><h3>If prices rise 5% and your savings earn 2%, is your money growing or shrinking?</h3>
+<div class="opts"><button type="button" data-opt="0">Growing</button><button type="button" data-opt="1">Shrinking</button><button type="button" data-opt="2">Staying the same</button></div>
+<p class="why" hidden><b>Answer:</b> Shrinking. Your savings grow 2%, but prices grow 5%, so you can buy roughly 3% less than before.</p>
+</div>
+<div class="ad-slot" data-slot="home-side"></div>
+</aside>
+</section>
+</div>
+</main>
+<footer class="foot">
+<div class="wrap">
+<p>Money Compass is for education only and is not financial, investment, tax or legal advice. Check with a qualified professional before making important money decisions.</p>
+<nav aria-label="Footer"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms &amp; disclaimer</a></nav>
+</div>
+</footer>
+<script src="assets/app.js" defer></script>
 </body>
 </html>
