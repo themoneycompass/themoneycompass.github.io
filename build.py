@@ -140,6 +140,23 @@ def write(path, text):
         f.write(text)
 
 
+def signup_html(where=""):
+    """Newsletter box: the form posts to the Make webhook in site.json; Make stores the email and sends the daily lessons email."""
+    hook = site.get("newsletter_webhook", "")
+    if not hook:
+        return ""
+    return f'''<section class="signup" aria-label="Free daily money lessons by email">
+<div><h2>Get each day's new lessons by email</h2><p>One short email every evening with the day's new Money Compass lessons. Free, no spam, unsubscribe in one click.</p></div>
+<form data-signup data-hook="{e(hook)}" data-where="{e(where)}">
+<input type="email" name="email" required placeholder="Your email address" aria-label="Your email address" autocomplete="email">
+<input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp">
+<button class="btn btn-sun" type="submit">Subscribe free</button>
+<label class="ok-note"><input type="checkbox" required> I agree to receive Money Compass emails. See our <a href="/privacy.html">privacy policy</a>.</label>
+<p class="ok" role="status" hidden>Thanks! Check your inbox for a welcome email. 🎉</p>
+</form>
+</section>'''
+
+
 # ---------- homepage ----------
 def build_home():
     week_quiz = {"q": "If prices rise 5% and your savings earn 2%, is your money growing or shrinking?",
@@ -173,6 +190,7 @@ def build_home():
 <div class="ad-slot" data-slot="home-side"></div>
 </aside>
 </section>
+{signup_html("home")}
 </div>'''
     ld = {"@context": "https://schema.org", "@type": "WebSite", "name": NAME, "url": SITE + "/", "description": site["description"]}
     write("index.html", page(f"{NAME}: free money lessons and calculators", site["description"], body, cur="index.html", canonical="", jsonld=ld))
@@ -237,6 +255,7 @@ def build_lesson_pages():
 <p style="margin-top:22px"><a class="btn btn-sun" href="../{l["tool"]["href"]}">{e(l["tool"]["label"])}</a></p>
 <div class="sources"><b>Sources</b><ul>{srcs}</ul>
 <p>This lesson is general education, not personal financial advice. Rules, products and figures differ by country.</p></div>
+{signup_html("lesson:" + l["slug"])}
 {nav}
 </article>
 <aside>
@@ -338,7 +357,9 @@ def build_pages():
 <p><i>Last updated: {today}</i></p>
 <p>This policy explains what information is collected when you visit {NAME} ({SITE}).</p>
 <h2>Information we collect</h2>
-<p>We do not ask you to create an account and we do not collect your name or contact details unless you email us. Numbers you type into our calculators stay in your browser and are never sent to us. Your currency choice may be saved in your browser's local storage so the calculators remember it.</p>
+<p>We do not ask you to create an account. We collect your email address only if you email us or subscribe to our lessons email. Numbers you type into our calculators stay in your browser and are never sent to us. Your currency choice may be saved in your browser's local storage so the calculators remember it.</p>
+<h2>Lessons email</h2>
+<p>If you subscribe, we store your email address, the date you subscribed and the page you subscribed from in a private Google Sheet. The signup is processed by Make (make.com), and the emails are sent through Google's Gmail service. We use your address only to send you our lessons email and a welcome message; we never sell or share it. Every email has a one-click unsubscribe link, and you can also ask us at any time to delete your address.</p>
 <h2>Hosting</h2>
 <p>This website is hosted on GitHub Pages. GitHub may collect technical information such as your IP address for security and to keep the service running. See the GitHub Privacy Statement for details.</p>
 <h2>Fonts</h2>

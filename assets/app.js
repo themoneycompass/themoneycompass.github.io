@@ -74,3 +74,21 @@
   });
   runAll();
 })();
+
+// Newsletter signup: sends the email to the Make webhook (no page reload)
+document.querySelectorAll("form[data-signup]").forEach(function (f) {
+  f.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    var email = f.querySelector("input[type=email]").value.trim();
+    if (f.querySelector(".hp").value) return; // bots fill the hidden field
+    var btn = f.querySelector("button"); btn.disabled = true;
+    var body = new URLSearchParams({ email: email, source: f.dataset.where || "site" });
+    fetch(f.dataset.hook, { method: "POST", mode: "no-cors", headers: { "Content-Type": "application/x-www-form-urlencoded" }, body: body })
+      .catch(function () {})
+      .then(function () {
+        f.querySelector(".ok").hidden = false;
+        f.querySelector("input[type=email]").value = "";
+        btn.disabled = false;
+      });
+  });
+});

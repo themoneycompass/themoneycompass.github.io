@@ -115,3 +115,13 @@ h1,h2,h3{line-height:1.2;color:var(--teal);margin:0}
 .foot .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;padding-top:32px;padding-bottom:32px;font-size:14px;color:var(--muted)}
 .foot p{margin:0;max-width:600px}.foot nav{display:flex;flex-wrap:wrap;gap:18px;font-weight:600}
 @media (max-width:640px){.lcard .art{height:88px}.top{padding:14px 0}.nav{order:3;width:100%}.top .btn{display:none}.hero{padding-top:12px}}
+/* newsletter signup */
+.signup{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:18px 30px;align-items:center;background:var(--teal);color:#fff;border-radius:26px;padding:28px 30px;margin:10px 0 46px}
+.signup h2{color:#fff;font-size:24px;margin:0 0 6px}.signup p{margin:0;color:#D7EEE7}
+.signup form{display:flex;flex-wrap:wrap;gap:10px}
+.signup input[type=email]{flex:1 1 200px;min-width:0;padding:14px 18px;border-radius:999px;border:0;font:inherit;font-size:15px}
+.signup .ok-note{flex-basis:100%;font-size:13px;color:#D7EEE7}.signup .ok-note a{color:var(--sun)}
+.signup .ok{flex-basis:100%;font-weight:700;color:var(--sun)}
+.signup .hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.article .signup{margin:28px 0 8px}
+@media (max-width:640px){.signup{padding:22px 20px}.signup h2{font-size:21px}}

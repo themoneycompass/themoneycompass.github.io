@@ -10,3 +10,4 @@ Live at https://themoneycompass.github.io
 
 Earlier sites in this repository (AutoMécano, Mind & Psychology) remain in the git history.
 - `python3 tools/make_pin.py <slug>` makes the Pinterest image for a lesson (assets/pins/<slug>.jpg) and sets its "pin" field; `feed.xml` (RSS) lists the newest lessons with their pin images.
+- Newsletter: the signup box posts to the Make webhook set in `site.json` (`newsletter_webhook`). Make stores subscribers in the Google Sheet "Money Compass - Newsletter subscribers", sends a welcome email, and every evening emails the day's new lessons (read from `feed.xml`).
