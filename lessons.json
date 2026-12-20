@@ -649,5 +649,127 @@
    ]
   ],
   "pin": "assets/pins/how-a-credit-score-works.jpg"
+ },
+ {
+  "slug": "stocks-vs-bonds-explained",
+  "level": 4,
+  "order": 1,
+  "category": "Investing",
+  "type": "Explainer",
+  "read": 3,
+  "tint": "#D9E6FF",
+  "date": "2026-12-20",
+  "published": "2026-12-20T12:42:39+00:00",
+  "title": "Stocks vs. bonds: the difference explained for beginners",
+  "description": "What a stock is, what a bond is, how each one can earn money, the main risks of both, and why many investors hold a mix of the two.",
+  "keys": [
+   "A stock makes you a part-owner of a company; a bond makes you a lender.",
+   "Stocks offer more growth potential but bigger swings and no guarantees.",
+   "Bonds pay set interest but carry default, inflation and interest-rate risk."
+  ],
+  "body": [
+   {
+    "p": "When people start learning about investing, two words come up again and again: stocks and bonds. They are the two basic building blocks of most investments, and many funds are simply baskets of one or both. The key difference is easy to remember: with a stock you own a small piece of a company, and with a bond you lend money to someone who promises to pay you back."
+   },
+   {
+    "h": "A stock: owning a small piece"
+   },
+   {
+    "p": "A stock, also called a share or an equity, gives you part ownership of a company. If the company has a million shares and you hold ten, you own a tiny slice of it. You can earn money in two ways: the share price may rise, so you can sell it for more than you paid, and the company may share some of its profits with owners as payments called dividends."
+   },
+   {
+    "p": "Nothing is guaranteed. A share price can fall as well as rise, sometimes sharply, and a company can stop paying dividends. If a company goes bankrupt, ordinary shareholders are paid last and may get nothing back. In exchange for that risk, stocks as a group have offered the greatest potential for growth over long periods."
+   },
+   {
+    "h": "A bond: lending money for a set time"
+   },
+   {
+    "p": "A bond is a loan, a bit like an IOU. Governments, cities and companies issue bonds to borrow money. As the lender, you usually receive interest at a fixed rate, often called the coupon, and you get the original amount, the face value, back on a set date called the maturity date."
+   },
+   {
+    "ex": {
+     "title": "A simple bond example",
+     "rows": [
+      [
+       "You lend (face value)",
+       "1,000"
+      ],
+      [
+       "Coupon rate",
+       "4% a year"
+      ],
+      [
+       "Interest each year",
+       "40 (often paid as two payments of 20)"
+      ],
+      [
+       "Length of the loan",
+       "5 years"
+      ],
+      [
+       "Total interest over 5 years",
+       "200"
+      ],
+      [
+       "Paid back at maturity",
+       "1,000"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "Bonds are not risk-free either. The borrower might fail to pay, which is called credit or default risk. Rising inflation can shrink what your fixed payments can buy. And bond prices move in the opposite direction to interest rates: if rates go up, older bonds paying less become less attractive, so their price falls if you need to sell before maturity."
+   },
+   {
+    "h": "Stocks and bonds side by side"
+   },
+   {
+    "ul": [
+     "What you get: a stock makes you a part-owner; a bond makes you a lender.",
+     "How you earn: stocks through price growth and possible dividends; bonds mainly through regular interest.",
+     "Ups and downs: bond prices usually move less than stock prices, according to FINRA.",
+     "If things go wrong: bondholders are paid before shareholders when a company fails."
+    ]
+   },
+   {
+    "h": "Why many people hold both"
+   },
+   {
+    "p": "Because stocks and bonds behave differently, many investors combine them. Stocks bring growth potential, while bonds can bring steadier income and soften some of the swings. How much of each suits someone depends on their goals, how long until they need the money, and how comfortable they are with losses along the way. This lesson explains the ideas only; it is not a recommendation to buy any investment."
+   },
+   {
+    "tip": "Take 10 minutes today: look up whether your country's government sells savings bonds or treasury bonds to the public, and note the interest rate, the length of the loan and the minimum amount."
+   }
+  ],
+  "quiz": {
+   "q": "What usually happens to the price of an existing bond when interest rates rise?",
+   "options": [
+    "It usually rises",
+    "It usually falls",
+    "It never changes",
+    "It doubles"
+   ],
+   "answer": 1,
+   "why": "New bonds then pay more, so older bonds with lower rates become less attractive and their price tends to fall."
+  },
+  "tool": {
+   "label": "See how regular investing can grow",
+   "href": "calculators.html#growth"
+  },
+  "sources": [
+   [
+    "Investor.gov (US SEC): Stocks FAQs",
+    "https://www.investor.gov/introduction-investing/investing-basics/investment-products/stocks"
+   ],
+   [
+    "Investor.gov (US SEC): Bonds FAQs",
+    "https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products/bonds"
+   ],
+   [
+    "FINRA: Bonds",
+    "https://www.finra.org/investors/learn-to-invest/types-investments/bonds"
+   ]
+  ],
+  "pin": "assets/pins/stocks-vs-bonds-explained.jpg"
  }
 ]
