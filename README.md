@@ -9,3 +9,4 @@ Free money lessons, quizzes and calculators: budgeting, saving, interest, credit
 Live at https://themoneycompass.github.io
 
 Earlier sites in this repository (AutoMécano, Mind & Psychology) remain in the git history.
+- `python3 tools/make_pin.py <slug>` makes the Pinterest image for a lesson (assets/pins/<slug>.jpg) and sets its "pin" field; `feed.xml` (RSS) lists the newest lessons with their pin images.

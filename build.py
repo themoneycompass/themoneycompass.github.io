@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build Money Compass (static site for GitHub Pages).
 Run from the repo root:  python3 build.py
-Reads site.json and lessons.json and writes every .html page, sitemap.xml and robots.txt.
+Reads site.json and lessons.json and writes every .html page, sitemap.xml, robots.txt and feed.xml (RSS).
 To add a lesson: add an entry to lessons.json (newest date wins on the homepage) and run again.
 """
 import json, os, html, datetime
@@ -27,6 +27,7 @@ ICONS = {
     "Money basics": f'<svg {_S}><path d="M21 12a9 9 0 1 1-9-9v9z"/><path d="M13.5 2.6A9 9 0 0 1 21.4 10.5H13.5z"/></svg>',
     "The economy": f'<svg {_S}><path d="M3 6h2l2.2 10.2a1 1 0 0 0 1 .8h8.9a1 1 0 0 0 1-.8L20 9H6.2"/><circle cx="9" cy="20" r="1.2"/><circle cx="17" cy="20" r="1.2"/></svg>',
     "Saving": f'<svg {_S}><ellipse cx="12" cy="6" rx="7" ry="3"/><path d="M5 6v6c0 1.7 3.1 3 7 3s7-1.3 7-3V6"/><path d="M5 12v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"/></svg>',
+    "Investing": f'<svg {_S}><polyline points="3 17 9 11 13 15 21 7"/><polyline points="15 7 21 7 21 13"/></svg>',
     "Credit & debt": f'<svg {_S}><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><line x1="2.5" y1="10" x2="21.5" y2="10"/><line x1="6" y1="15" x2="10" y2="15"/></svg>',
 }
 TOOLS = [
@@ -46,7 +47,7 @@ path_order = sorted(lessons, key=lesson_sort_key)
 newest = sorted(lessons, key=lambda l: (l["date"], -l["level"], -l["order"]), reverse=True)
 
 
-def page(title, desc, body, *, depth=0, cur="", canonical="", jsonld=None, ogtype="website"):
+def page(title, desc, body, *, depth=0, cur="", canonical="", jsonld=None, ogtype="website", image=""):
     R = "../" * depth
     nav = [("index.html", "Home"), ("lessons.html", "Lessons"), ("calculators.html", "Calculators"), ("about.html", "About")]
     navh = "".join(f'<a href="{R}{h}"{" class=\"on\" aria-current=\"page\"" if h == cur else ""}>{t}</a>' for h, t in nav)
@@ -54,6 +55,7 @@ def page(title, desc, body, *, depth=0, cur="", canonical="", jsonld=None, ogtyp
     full_title = title if title.startswith(NAME) else f"{title} · {NAME}"
     adsense = site.get("adsense_client", "")
     ads = f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={e(adsense)}" crossorigin="anonymous"></script>' if adsense else ""
+    og_img = (f'<meta property="og:image" content="{SITE}/{e(image)}">\n<meta name="twitter:card" content="summary_large_image">') if image else '<meta name="twitter:card" content="summary">'
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -67,9 +69,10 @@ def page(title, desc, body, *, depth=0, cur="", canonical="", jsonld=None, ogtyp
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{SITE}/{canonical}">
-<meta name="twitter:card" content="summary">
+{og_img}
 <meta name="theme-color" content="#0E4D45">
 <link rel="icon" href="{R}favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="{e(NAME)}" href="{SITE}/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -246,8 +249,9 @@ def build_lesson_pages():
               "datePublished": l["date"], "dateModified": l["date"],
               "author": {"@type": "Organization", "name": NAME}, "publisher": {"@type": "Organization", "name": NAME},
               "mainEntityOfPage": f"{SITE}/lessons/{l['slug']}.html"}
+        if l.get("pin"): ld["image"] = f"{SITE}/{l['pin']}"
         write(f"lessons/{l['slug']}.html", page(l["title"], l["description"], body, depth=1, cur="lessons.html",
-                                                canonical=f"lessons/{l['slug']}.html", jsonld=ld, ogtype="article"))
+                                                canonical=f"lessons/{l['slug']}.html", jsonld=ld, ogtype="article", image=l.get("pin", "")))
 
 
 # ---------- calculators ----------
@@ -375,6 +379,38 @@ def build_sitemap():
     write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
 
 
+def published_at(l, i=0):
+    """When a lesson went live: its "published" ISO time if set, else its date (plus i minutes to keep times distinct)."""
+    if l.get("published"):
+        t = datetime.datetime.fromisoformat(str(l["published"]).replace("Z", "+00:00"))
+        return t if t.tzinfo else t.replace(tzinfo=datetime.timezone.utc)
+    return datetime.datetime.fromisoformat(l["date"]).replace(tzinfo=datetime.timezone.utc) + datetime.timedelta(minutes=i)
+
+
+def build_feed():
+    """RSS 2.0 feed of the newest lessons (feed.xml) with each lesson's pin image; Make watches it to post to Pinterest."""
+    from email.utils import format_datetime
+    x = lambda v: html.escape(str(v or ""), quote=False)
+    dated = sorted(((published_at(l, i), l) for i, l in enumerate(lessons)), key=lambda t: t[0], reverse=True)[:30]
+    items = []
+    for when, l in dated:
+        url = f"{SITE}/lessons/{l['slug']}.html"
+        img = ""
+        if l.get("pin"):
+            iu = f"{SITE}/{l['pin']}"
+            img = f'<enclosure url="{x(iu)}" length="0" type="image/jpeg"/><media:content url="{x(iu)}" medium="image"/>'
+        items.append(f"<item><title>{x(l['title'])}</title><link>{url}</link><guid isPermaLink=\"true\">{url}</guid>"
+                     f"<pubDate>{format_datetime(when)}</pubDate><category>{x(l.get('category'))}</category>"
+                     f"<description>{x(l.get('description'))}</description>{img}</item>")
+    now = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0)
+    xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom"><channel>'
+           f"<title>{x(NAME)}</title><link>{SITE}/</link>"
+           f'<atom:link href="{SITE}/feed.xml" rel="self" type="application/rss+xml"/>'
+           f"<description>{x(site['description'])}</description><language>en</language>"
+           f"<lastBuildDate>{format_datetime(now)}</lastBuildDate>\n" + "\n".join(items) + "\n</channel></rss>\n")
+    write("feed.xml", xml)
+
+
 if __name__ == "__main__":
-    build_home(); build_lessons_index(); build_lesson_pages(); build_calculators(); build_pages(); build_sitemap()
+    build_home(); build_lessons_index(); build_lesson_pages(); build_calculators(); build_pages(); build_sitemap(); build_feed()
     print(f"Built {NAME}: {len(lessons)} lessons, calculators, pages, sitemap for {SITE}")
