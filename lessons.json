@@ -1041,5 +1041,131 @@
    ]
   ],
   "pin": "assets/pins/what-is-an-index-fund.jpg"
+ },
+ {
+  "slug": "pay-yourself-first-automatic-saving",
+  "level": 2,
+  "order": 3,
+  "category": "Saving",
+  "type": "Lesson",
+  "read": 3,
+  "tint": "#FFE9A8",
+  "date": "2026-12-22",
+  "published": "2026-12-22T12:42:43+00:00",
+  "title": "Pay yourself first: how to make saving automatic",
+  "description": "Learn what \"pay yourself first\" means, how automatic transfers and split paychecks work, and how to start saving small amounts without thinking.",
+  "keys": [
+   "Paying yourself first means moving money to savings as soon as you are paid, before other spending.",
+   "Automatic transfers or a split paycheck make saving happen each month without needing willpower.",
+   "Start small: a steady amount you can keep up matters more than a big one you cancel."
+  ],
+  "body": [
+   {
+    "p": "Many people try to save whatever is left at the end of the month. The trouble is that, by then, there is often nothing left. \"Pay yourself first\" flips the order: saving happens at the start of the month, right when your money arrives, not at the end."
+   },
+   {
+    "h": "What \"pay yourself first\" means"
+   },
+   {
+    "p": "When your pay comes in, a set amount moves straight into savings before you spend on groceries, outings or anything else. You treat saving like a bill you owe to your future self. Rent and other bills still get paid, of course. The point is that saving joins the list of things that are not optional."
+   },
+   {
+    "h": "Three ways to make it automatic"
+   },
+   {
+    "p": "The easiest way to keep the habit is to remove the decision. Once saving is automatic, it happens even in a busy or tiring month, without needing willpower."
+   },
+   {
+    "ul": [
+     "Recurring transfer: many banks and credit unions let you schedule a transfer from your everyday account to a savings account, for example every week or every month, on a day you choose.",
+     "Split paycheck: some employers can send part of your pay to one account and the rest to another, so the savings part never reaches your spending account. In the US this is called split direct deposit.",
+     "Round-ups: some accounts round each card purchase up and move the small difference into savings. These amounts are tiny, so they work best alongside a regular transfer."
+    ]
+   },
+   {
+    "p": "Timing matters. Schedule the transfer for the day your pay arrives or just after. If it leaves before your pay lands, your account could go below zero and you might be charged an overdraft fee."
+   },
+   {
+    "h": "How much to start with"
+   },
+   {
+    "p": "There is no single right number. Some bank education pages mention 5 to 10% of take-home pay as a goal, but a small amount you can keep up beats a large one you cancel after two months. You can raise it later, for example when your income grows or a debt is paid off."
+   },
+   {
+    "ex": {
+     "title": "Saving 5% of a 2,000 monthly take-home pay",
+     "rows": [
+      [
+       "Take-home pay",
+       "2,000 a month"
+      ],
+      [
+       "Automatic transfer (5%)",
+       "100 a month"
+      ],
+      [
+       "Saved after 6 months",
+       "600"
+      ],
+      [
+       "Saved after 1 year",
+       "1,200"
+      ],
+      [
+       "Raise the transfer to 150 in year two",
+       "1,800 more that year"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Give your savings a job"
+   },
+   {
+    "p": "Saving feels easier when the money has a purpose. Many people start with an emergency fund, then add goals such as a home deposit or a trip. Keeping savings in a separate account helps you see your progress and makes it less tempting to dip in for everyday spending."
+   },
+   {
+    "p": "Money that arrives now and then, such as a tax refund, a bonus or a cash gift, can go to savings as well. It is easier to save money that was never part of your regular budget."
+   },
+   {
+    "h": "Automatic, but not forgotten"
+   },
+   {
+    "p": "Check your balance now and then, read your bank's terms and fees, and see whether it has a minimum transfer amount. If your budget changes, adjust the transfer rather than stopping it completely."
+   },
+   {
+    "tip": "Take 10 minutes today: open your banking app or website, find the scheduled transfer option, and note which day of the month a small automatic transfer to savings would fit right after your pay arrives."
+   }
+  ],
+  "quiz": {
+   "q": "What does \"pay yourself first\" mean?",
+   "options": [
+    "Spending on things you enjoy before paying your bills",
+    "Moving money to savings as soon as you are paid, before other spending",
+    "Saving whatever is left over at the end of the month",
+    "Paying off every debt before saving anything"
+   ],
+   "answer": 1,
+   "why": "Paying yourself first puts saving at the start of the month, often through an automatic transfer, instead of saving leftovers."
+  },
+  "tool": {
+   "label": "Plan a monthly savings goal",
+   "href": "calculators.html#goal"
+  },
+  "sources": [
+   [
+    "Consumer Financial Protection Bureau: Looking for an easy way to save money? Make it automatic",
+    "https://www.consumerfinance.gov/about-us/blog/looking-easy-way-save-money-make-it-automatic"
+   ],
+   [
+    "Consumer Financial Protection Bureau: Set a goal and start a savings habit",
+    "https://www.consumerfinance.gov/about-us/blog/set-a-goal-and-start-a-savings-habit"
+   ],
+   [
+    "Wells Fargo: Pay Yourself First: A Smart Saving Strategy",
+    "https://wellsfargo.com/financial-education/basic-finances/manage-money/cashflow-savings/pay-yourself-first"
+   ]
+  ],
+  "pin": "assets/pins/pay-yourself-first-automatic-saving.jpg"
  }
 ]
