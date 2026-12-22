@@ -1291,5 +1291,130 @@
    ]
   ],
   "pin": "assets/pins/why-central-banks-raise-interest-rates.jpg"
+ },
+ {
+  "slug": "what-is-diversification",
+  "level": 4,
+  "order": 3,
+  "category": "Investing",
+  "type": "Lesson",
+  "read": 3,
+  "tint": "#E6E0EE",
+  "date": "2026-12-22",
+  "published": "2026-12-22T21:43:22+00:00",
+  "title": "What is diversification? Why investors spread their money",
+  "description": "Learn what diversification means in investing, how spreading money across stocks, bonds and funds lowers risk, and what it cannot protect you from.",
+  "keys": [
+   "Diversification means spreading money across many investments so one bad result hurts less.",
+   "Spread at two levels: between asset types like stocks and bonds, and within each type.",
+   "Diversification lowers risk but cannot prevent losses when the whole market falls."
+  ],
+  "body": [
+   {
+    "p": "\"Don't put all your eggs in one basket.\" It is one of the oldest pieces of money wisdom, and in investing it has a name: diversification. This lesson explains what it means, why it can lower risk, and what it cannot do."
+   },
+   {
+    "h": "What diversification means"
+   },
+   {
+    "p": "Diversification is simply spreading your money across many different investments instead of betting on just one. The US Securities and Exchange Commission (SEC) describes it as \"spreading money among different investments to reduce risk\"."
+   },
+   {
+    "p": "The idea works because investments do not all react the same way to the same news. A bad year for one company, industry or country does not have to be a bad year for everything. When some holdings fall, others may hold steady or rise, which softens the overall hit."
+   },
+   {
+    "ex": {
+     "title": "One basket vs. many baskets (simplified, one piece of bad news)",
+     "rows": [
+      [
+       "Money invested",
+       "10,000"
+      ],
+      [
+       "Plan A: all in one company",
+       "10,000 in 1 company"
+      ],
+      [
+       "That company's value halves",
+       "Plan A falls to 5,000"
+      ],
+      [
+       "Plan B: spread over 20 companies",
+       "500 in each"
+      ],
+      [
+       "Same company halves, others unchanged",
+       "Plan B falls to 9,750"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "In plan A, one piece of bad news wipes out half the money. In plan B, it costs 250. Real markets are messier, and many investments often fall together, but the idea holds: a problem hurts less when it is a small part of the whole."
+   },
+   {
+    "h": "Two levels of diversification"
+   },
+   {
+    "p": "US regulators such as the SEC and FINRA describe spreading money at two levels:"
+   },
+   {
+    "ul": [
+     "Between asset types: holding a mix of, for example, stocks, bonds and cash. Stocks and bonds often move differently, so holding both can make the ride smoother.",
+     "Within each type: owning shares of many companies of different sizes, industries and regions, or bonds from different issuers with different lengths and credit ratings."
+    ]
+   },
+   {
+    "p": "The SEC also points out that owning only four or five stocks is not really diversified."
+   },
+   {
+    "h": "Funds: an easier route, with a catch"
+   },
+   {
+    "p": "Buying dozens of separate investments takes a lot of money and time. That is one reason beginners hear about mutual funds and ETFs, which pool money from many people to own small slices of many investments. A broad stock market index fund can hold shares of thousands of companies."
+   },
+   {
+    "p": "The catch is that a fund is not automatically diversified. A fund that focuses on one industry is still one basket. Owning three funds that hold the same kind of companies adds little variety, and more funds can also mean more fees. A fund's list of top holdings shows what is really inside."
+   },
+   {
+    "h": "What diversification cannot do"
+   },
+   {
+    "p": "Diversification lowers the risk of a big loss from any single investment, but it does not remove risk. In a broad market fall, most investments can drop at the same time, and you can still lose money. It also means you will never have everything in the single best performer. Its goal is a steadier path, not the highest possible result."
+   },
+   {
+    "tip": "Take 10 minutes today: pick one fund you own or are curious about, such as one in a workplace plan, and find its top 10 holdings. Note how many companies, industries and countries it covers. No investments yet? Write the two levels of diversification in your own words."
+   }
+  ],
+  "quiz": {
+   "q": "Which of these is the most diversified way to invest?",
+   "options": [
+    "Five stocks, all in the same industry",
+    "One fund that holds only technology companies",
+    "Stocks from many industries and countries, plus some bonds",
+    "Three funds that all hold the same large companies"
+   ],
+   "answer": 2,
+   "why": "It spreads money both between asset types and within them, so one bad result has a smaller effect."
+  },
+  "tool": {
+   "label": "See how regular investing can grow",
+   "href": "calculators.html#growth"
+  },
+  "sources": [
+   [
+    "Investor.gov (US SEC): Asset Allocation and Diversification",
+    "https://www.investor.gov/introduction-investing/getting-started/asset-allocation"
+   ],
+   [
+    "SEC: Beginners' Guide to Asset Allocation, Diversification, and Rebalancing",
+    "https://www.sec.gov/investor/pubs/assetallocation.htm"
+   ],
+   [
+    "FINRA: Asset Allocation and Diversification",
+    "https://www.finra.org/investors/learn-to-invest/key-investing-concepts/diversifying-your-portfolio"
+   ]
+  ],
+  "pin": "assets/pins/what-is-diversification.jpg"
  }
 ]
