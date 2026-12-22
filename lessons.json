@@ -911,5 +911,135 @@
    ]
   ],
   "pin": "assets/pins/debt-snowball-vs-debt-avalanche.jpg"
+ },
+ {
+  "slug": "what-is-an-index-fund",
+  "level": 4,
+  "order": 2,
+  "category": "Investing",
+  "type": "Lesson",
+  "read": 3,
+  "tint": "#CDEEE2",
+  "date": "2026-12-22",
+  "published": "2026-12-22T08:42:42+00:00",
+  "title": "What is an index fund? A simple guide for beginners",
+  "description": "Learn what an index fund is, how it tracks a market index, why its fees are often low, and the main risks to know, explained in plain words.",
+  "keys": [
+   "An index fund is a mutual fund or ETF that tries to match a market index, not beat it.",
+   "Holding many investments at once spreads risk, but the fund still falls when the market falls.",
+   "Fees matter: a small yearly difference in costs can add up to a lot over many years."
+  ],
+  "body": [
+   {
+    "p": "Imagine owning a small piece of hundreds of companies at once, without having to choose any of them yourself. That is the basic idea behind an index fund. It is one of the simplest ways people invest, and it helps many other investing words make sense."
+   },
+   {
+    "h": "First, what is a market index?"
+   },
+   {
+    "p": "A market index is a list that measures how a group of investments is doing, such as the shares of the largest companies in one country or a group of bonds. Well-known examples in the US include the S&P 500 and the Dow Jones Industrial Average. An index is only a measurement so you cannot put money into it directly. You need a fund that copies it."
+   },
+   {
+    "h": "How an index fund works"
+   },
+   {
+    "p": "An index fund is a mutual fund or an exchange-traded fund (ETF) that tries to follow the returns of one index. It does this by holding all the investments in that index, or a sample chosen to behave like it. If the index rises 5% in a year, the fund aims to rise about 5% too, minus its costs."
+   },
+   {
+    "p": "This is called passive investing. Instead of a manager researching and picking investments to try to beat the market, the fund simply follows its index and trades less often. Funds where managers do pick investments are called actively managed funds."
+   },
+   {
+    "h": "Why beginners often hear about them"
+   },
+   {
+    "ul": [
+     "Spreading risk: one fund can hold many companies, so trouble at a single company has a smaller effect on your money.",
+     "Often lower costs: with no team picking investments, running the fund can be cheaper. But the US Securities and Exchange Commission notes that not every index fund costs less than an active fund.",
+     "Simplicity: the fund's goal is clear, which is to match its index."
+    ]
+   },
+   {
+    "h": "Fees: the small number that matters"
+   },
+   {
+    "p": "Every fund charges a yearly fee called the expense ratio, shown as a percentage of the money invested. Fees are taken every year, whether the fund goes up or down, so a small difference can add up over a long time."
+   },
+   {
+    "ex": {
+     "title": "Yearly fees on the same 10,000 invested",
+     "rows": [
+      [
+       "Fund A expense ratio",
+       "0.1% a year"
+      ],
+      [
+       "Fund A fee",
+       "10 a year"
+      ],
+      [
+       "Fund B expense ratio",
+       "1% a year"
+      ],
+      [
+       "Fund B fee",
+       "100 a year"
+      ],
+      [
+       "Extra cost of Fund B over 10 years",
+       "about 900, before any growth"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "In real life the gap grows even bigger, because money paid in fees also stops growing for you."
+   },
+   {
+    "h": "The risks to keep in mind"
+   },
+   {
+    "ul": [
+     "Market risk: if the whole market falls, an index fund falls with it, and no manager tries to step aside.",
+     "Tracking error: the fund may not match its index exactly, especially if it holds only a sample.",
+     "Not all indexes are broad: a fund that follows one small sector or theme is far less spread out than one that follows a whole market."
+    ]
+   },
+   {
+    "p": "An index fund is not a promise of profit. It is a tool for owning a slice of a market, usually at a low cost. A fund's official documents show what it holds, what it costs and what risks it carries."
+   },
+   {
+    "tip": "Take 10 minutes today: look up one well-known stock index in your country, then write down what it measures and how many companies it includes."
+   }
+  ],
+  "quiz": {
+   "q": "What does an index fund try to do?",
+   "options": [
+    "Beat the market by picking the best stocks",
+    "Match the returns of a market index",
+    "Guarantee that you never lose money",
+    "Invest in only one company"
+   ],
+   "answer": 1,
+   "why": "An index fund passively follows an index, aiming to match its returns minus costs rather than beat it."
+  },
+  "tool": {
+   "label": "See how regular investing can grow",
+   "href": "calculators.html#growth"
+  },
+  "sources": [
+   [
+    "Investor.gov (US SEC): Index Funds",
+    "https://www.investor.gov/introduction-investing/basics/investment-products/index-funds"
+   ],
+   [
+    "Investor.gov (US SEC): Investor Bulletin: Index Funds",
+    "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-26"
+   ],
+   [
+    "Chase: What is an index fund? Pros, cons and how it can be used",
+    "https://www.chase.com/personal/investments/learning-and-insights/article/what-is-an-index-fund"
+   ]
+  ],
+  "pin": "assets/pins/what-is-an-index-fund.jpg"
  }
 ]
