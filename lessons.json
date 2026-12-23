@@ -1803,5 +1803,129 @@
    ]
   ],
   "pin": "assets/pins/sinking-funds-saving-for-expected-expenses.jpg"
+ },
+ {
+  "slug": "investment-fees-expense-ratios-explained",
+  "level": 4,
+  "order": 4,
+  "category": "Investing",
+  "type": "Lesson",
+  "read": 3,
+  "tint": "#FFD9CC",
+  "date": "2026-12-23",
+  "published": "2026-12-23T21:43:10+00:00",
+  "title": "Investment fees explained: how small fees eat into your returns",
+  "description": "Learn what investment fees and expense ratios are, how they are charged, and why a 1% yearly fee can cost far more than it sounds over 20 years.",
+  "keys": [
+   "Investment fees come in two main kinds: one-time transaction fees and ongoing yearly fees.",
+   "An expense ratio is a fund's yearly running cost, taken from its assets as a percentage.",
+   "Because of compounding, a 1% yearly fee can cost far more over 20 years than it sounds."
+  ],
+  "body": [
+   {
+    "p": "When people compare investments, they usually look first at past returns. Fees get less attention because they look tiny, often a fraction of one percent a year. Yet fees are one of the few parts of investing you can know in advance, and over many years they can quietly take a large slice of your money."
+   },
+   {
+    "h": "Two main kinds of investment fees"
+   },
+   {
+    "p": "Investor education pages from US regulators sort investment costs into a few families. The two you will meet most often are:"
+   },
+   {
+    "ul": [
+     "Transaction fees: paid when you buy, sell or switch an investment. Examples are commissions and sales charges, often called loads, on some mutual funds.",
+     "Ongoing fees: paid every year for as long as you hold the investment. Examples are a fund's yearly running costs and advice fees charged as a percentage of your balance."
+    ]
+   },
+   {
+    "p": "There can also be smaller account fees, for example for a low balance, an inactive account or moving your money to another firm."
+   },
+   {
+    "h": "What is an expense ratio?"
+   },
+   {
+    "p": "Funds such as mutual funds and exchange-traded funds (ETFs) have running costs: paying the managers, keeping records, sending reports. The expense ratio shows these yearly costs as a percentage of the money in the fund. You never receive a bill for it. The cost is taken from the fund's assets, so it simply makes your return smaller. If a fund earns 4% in a year and its expense ratio is 2%, you keep only about 2%. One-time charges such as sales loads are not included in the expense ratio, so they need to be checked separately."
+   },
+   {
+    "h": "Why small percentages become big numbers"
+   },
+   {
+    "p": "An ongoing fee does two kinds of damage. You lose the fee itself, and you also lose everything that money would have earned in the years that follow. Because investment growth compounds, the gap keeps widening the longer you stay invested."
+   },
+   {
+    "ex": {
+     "title": "100,000 growing 4% a year for 20 years",
+     "rows": [
+      [
+       "Yearly fee of 0.25%",
+       "about 208,000"
+      ],
+      [
+       "Yearly fee of 0.50%",
+       "about 198,000"
+      ],
+      [
+       "Yearly fee of 1.00%",
+       "about 179,000"
+      ],
+      [
+       "Gap between 0.25% and 1.00%",
+       "about 29,000"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "These figures come from an example on the US Securities and Exchange Commission's investor site. The investment is the same in each row; only the fee changes. A fee of one percent a year sounds harmless, yet here it leaves you around 29,000 less than a fee of a quarter of one percent."
+   },
+   {
+    "h": "How to look at fees as a beginner"
+   },
+   {
+    "ul": [
+     "Find the fee information. In the US, for example, a fund's prospectus includes a fee table, and the expense ratio is also listed on the fund's website.",
+     "Compare like with like. Actively managed funds, international funds and small funds often have higher expense ratios than funds that simply follow an index.",
+     "Ask how any adviser or salesperson is paid, and whether a fee can be lowered or avoided.",
+     "Treat cost as one important factor, not the only one. Risk and what the fund holds matter too."
+    ]
+   },
+   {
+    "tip": "Take 10 minutes today to open one savings, pension or investment account you already have. Find its yearly fee or expense ratio on the website or latest statement and write it down, so you know exactly what you pay."
+   }
+  ],
+  "quiz": {
+   "q": "A fund earns 6% in a year and has an expense ratio of 1%. Roughly what return does the investor keep?",
+   "options": [
+    "7%",
+    "6%",
+    "5%",
+    "1%"
+   ],
+   "answer": 2,
+   "why": "The expense ratio is taken from the fund's assets, so it lowers the return: 6% minus 1% leaves about 5%."
+  },
+  "tool": {
+   "label": "Try the compound growth calculator",
+   "href": "calculators.html#growth"
+  },
+  "sources": [
+   [
+    "Investor.gov (SEC): Understanding Fees",
+    "https://investor.gov/research-before-you-invest/research/understanding-fees"
+   ],
+   [
+    "SEC Investor Bulletin: How Fees and Expenses Affect Your Investment Portfolio",
+    "https://www.sec.gov/investor/alerts/ib_fees_expenses.pdf"
+   ],
+   [
+    "NASAA: Informed Investor Advisory: Expense Ratios",
+    "https://www.nasaa.org/57682/informed-investor-advisory-expense-ratios/"
+   ],
+   [
+    "FINRA: Mutual Funds and Fees: What You Should Know",
+    "https://syndication.finra.org/content/mutual-funds-and-fees-what-you-should-know"
+   ]
+  ],
+  "pin": "assets/pins/investment-fees-expense-ratios-explained.jpg"
  }
 ]
