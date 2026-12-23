@@ -1684,5 +1684,124 @@
    ]
   ],
   "pin": "assets/pins/how-credit-card-interest-works.jpg"
+ },
+ {
+  "slug": "sinking-funds-saving-for-expected-expenses",
+  "level": 2,
+  "order": 4,
+  "category": "Saving",
+  "type": "Lesson",
+  "read": 3,
+  "tint": "#D9E6FF",
+  "date": "2026-12-23",
+  "published": "2026-12-23T18:42:50+00:00",
+  "title": "What is a sinking fund? How to save for costs you know are coming",
+  "description": "Learn what a sinking fund is, how it differs from an emergency fund, and how to save a little each month for yearly bills, gifts and repairs.",
+  "keys": [
+   "A sinking fund is money you set aside each month for a cost you already know is coming.",
+   "Divide the expected cost by the months left until it is due to find your monthly amount.",
+   "Keep it apart from your emergency fund: spending a sinking fund is the plan, not a setback."
+  ],
+  "body": [
+   {
+    "p": "Some costs are not surprises at all. A yearly insurance bill, holiday gifts, school supplies at the start of the year, a car registration: you know they are coming, often months ahead. Yet when they arrive, they can feel like an emergency because the money is not there. A sinking fund is a simple way to fix that."
+   },
+   {
+    "h": "What is a sinking fund?"
+   },
+   {
+    "p": "A sinking fund is money you put aside little by little, usually every month, for a specific cost you expect in the future. Instead of finding a large sum all at once, you spread the cost over many smaller amounts. When the bill or the event arrives, the money is already waiting."
+   },
+   {
+    "h": "Sinking fund vs. emergency fund"
+   },
+   {
+    "p": "The two look alike, but they do different jobs. An emergency fund is for things you cannot predict, like losing a job or a sudden repair. Using it means something did not go as planned. A sinking fund is for costs you can predict, so spending it is not a setback: it is exactly what the money was for. Keeping the two apart stops a planned purchase from draining your safety net."
+   },
+   {
+    "h": "Common sinking fund ideas"
+   },
+   {
+    "ul": [
+     "Bills that come once, twice or four times a year, such as insurance, property or vehicle payments",
+     "Holidays, birthdays, religious celebrations and gifts",
+     "Back-to-school costs",
+     "Car servicing, new tires or replacing an old appliance",
+     "A trip or a bigger purchase you are planning"
+    ]
+   },
+   {
+    "h": "How to set one up in four steps"
+   },
+   {
+    "ol": [
+     "List the costs you expect over the next 12 months and note roughly when each one is due.",
+     "Estimate each amount. Last year's bills, receipts or bank statements are a good first guess.",
+     "Divide each amount by the number of months until it is due. That is your monthly amount.",
+     "Add these amounts to your budget like regular bills and save them each month, ideally with an automatic transfer."
+    ]
+   },
+   {
+    "ex": {
+     "title": "Planning for three known costs",
+     "rows": [
+      [
+       "Insurance bill of 600, due in 12 months",
+       "50 a month"
+      ],
+      [
+       "Holiday gifts of 300, in 10 months",
+       "30 a month"
+      ],
+      [
+       "Car service of 240, in 6 months",
+       "40 a month"
+      ],
+      [
+       "Total to set aside",
+       "120 a month"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "Instead of three large bills that land in different months, the budget carries one steady amount of 120 a month. When a cost is paid, you can start saving again for next year's version of it."
+   },
+   {
+    "h": "Where to keep the money"
+   },
+   {
+    "p": "Some people open a separate savings account for each goal. Others keep one savings account and track each fund on paper or in a spreadsheet. Both can work. A separate account makes it harder to spend the money by accident. If you open a new account, check for monthly fees or minimum balance rules, which can eat into small savings."
+   },
+   {
+    "tip": "Take 10 minutes today: look through last year's bank statements, write down three costs that came only once or twice, and divide each by 12 to see a rough monthly amount."
+   }
+  ],
+  "quiz": {
+   "q": "What is the main difference between a sinking fund and an emergency fund?",
+   "options": [
+    "A sinking fund is for costs you expect; an emergency fund is for surprises",
+    "A sinking fund always earns more interest than an emergency fund",
+    "An emergency fund can only be used to pay off debt",
+    "There is no difference; they are two names for the same thing"
+   ],
+   "answer": 0,
+   "why": "A sinking fund saves for planned costs like yearly bills, while an emergency fund covers events you cannot predict."
+  },
+  "tool": {
+   "label": "Plan a monthly savings goal",
+   "href": "calculators.html#goal"
+  },
+  "sources": [
+   [
+    "Consumer Financial Protection Bureau: Planning for the year (Your Money, Your Goals)",
+    "https://files.consumerfinance.gov/f/documents/cfpb_ymyg-servicemembers-tool_planning-for-year.pdf"
+   ],
+   [
+    "Experian: How to Use Sinking Funds to Save Toward Your Goals",
+    "https://experian.com/blogs/ask-experian/how-to-use-sinking-funds-to-meet-goals"
+   ]
+  ],
+  "pin": "assets/pins/sinking-funds-saving-for-expected-expenses.jpg"
  }
 ]
