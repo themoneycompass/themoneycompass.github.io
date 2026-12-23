@@ -1548,5 +1548,141 @@
    ]
   ],
   "pin": "assets/pins/gross-pay-vs-net-pay.jpg"
+ },
+ {
+  "slug": "how-credit-card-interest-works",
+  "level": 3,
+  "order": 4,
+  "category": "Credit & debt",
+  "type": "Lesson",
+  "read": 3,
+  "tint": "#FFD9CC",
+  "date": "2026-12-23",
+  "published": "2026-12-23T12:42:56+00:00",
+  "title": "How credit card interest works: APR, grace periods and daily rates",
+  "description": "Learn how credit card interest works: what APR means, how the grace period can help you avoid interest, and how the monthly charge is calculated.",
+  "keys": [
+   "APR is the yearly cost of borrowing on a card, but interest is usually charged day by day.",
+   "Paying the full statement balance by the due date usually means no interest on purchases.",
+   "Carrying a balance brings interest on the unpaid amount and often on new purchases too."
+  ],
+  "body": [
+   {
+    "p": "A credit card lets you borrow money every time you tap or swipe. Pay it back quickly and that borrowing can cost nothing. Carry a balance from month to month and interest adds up, often faster than people expect. Knowing how it is worked out helps you read your statement."
+   },
+   {
+    "h": "What APR means on a credit card"
+   },
+   {
+    "p": "Card interest is usually shown as an annual percentage rate, or APR: the yearly cost of borrowing. On a credit card, the APR and the interest rate are generally the same number, and fees such as annual fees are listed separately. One card can have several APRs: for purchases, for cash advances (usually higher), for balance transfers, and a penalty rate that may apply after a late payment."
+   },
+   {
+    "h": "The grace period: your interest-free window"
+   },
+   {
+    "p": "Most cards give you a grace period on purchases: the time between the end of a billing cycle and the payment due date. If you pay the full statement balance by that date, you are usually charged no interest on those purchases. In the US, for example, card companies must deliver your bill at least 21 days before it is due. Cash advances usually get no grace period and collect interest from day one."
+   },
+   {
+    "p": "If you pay only part of the balance, you generally lose the grace period. Interest is then charged on the unpaid amount, and new purchases can start collecting interest from the day you make them."
+   },
+   {
+    "h": "How the monthly interest charge is worked out"
+   },
+   {
+    "p": "Even though the rate is yearly, most card issuers calculate interest day by day. A common method works like this:"
+   },
+   {
+    "ol": [
+     "Divide the APR by 365 to get a daily rate (some issuers divide by 360).",
+     "Find your average daily balance: add up the balance on each day of the billing cycle and divide by the number of days.",
+     "Multiply the average daily balance by the daily rate, then by the number of days in the cycle."
+    ]
+   },
+   {
+    "p": "Many issuers also compound interest daily, adding each day's interest to the balance. Within one month the effect is small, but over many months it adds up."
+   },
+   {
+    "ex": {
+     "title": "Carrying a balance for one month",
+     "rows": [
+      [
+       "APR",
+       "20%"
+      ],
+      [
+       "Daily rate",
+       "20% / 365 = about 0.055%"
+      ],
+      [
+       "Average daily balance",
+       "1,500"
+      ],
+      [
+       "Days in the billing cycle",
+       "30"
+      ],
+      [
+       "Interest for the month",
+       "1,500 x 0.055% x 30 = about 25"
+      ],
+      [
+       "Interest if the full balance is paid by the due date",
+       "0 on purchases"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "About 25 may not sound like much, but if the same balance stays on the card all year, that is roughly 300 in interest on things you already bought."
+   },
+   {
+    "h": "Simple habits that keep card interest low"
+   },
+   {
+    "ul": [
+     "Pay the full statement balance by the due date whenever you can, so the grace period keeps working for you.",
+     "If you cannot pay in full, pay as much above the minimum as you can: a smaller balance means less interest.",
+     "Be careful with cash advances, which usually have a higher rate and no grace period.",
+     "Pay on time to avoid late fees and a possible penalty rate."
+    ]
+   },
+   {
+    "tip": "Take 10 minutes today: open your latest card statement, find your purchase APR, your statement balance and the due date, and note how much you would need to pay to owe no interest this month."
+   }
+  ],
+  "quiz": {
+   "q": "You pay your full statement balance by the due date. What interest do you usually pay on those purchases?",
+   "options": [
+    "Interest at the purchase APR",
+    "None, thanks to the grace period",
+    "Half the usual interest",
+    "Interest at the penalty APR"
+   ],
+   "answer": 1,
+   "why": "Most cards offer a grace period, so paying the full statement balance on time usually means no interest on purchases."
+  },
+  "tool": {
+   "label": "See the real cost of a loan",
+   "href": "calculators.html#loan"
+  },
+  "sources": [
+   [
+    "Consumer Financial Protection Bureau: What is a grace period for a credit card?",
+    "https://www.consumerfinance.gov/ask-cfpb/what-is-a-grace-period-en-47/"
+   ],
+   [
+    "Consumer Financial Protection Bureau: What is a credit card interest rate? What does APR mean?",
+    "https://www.consumerfinance.gov/ask-cfpb/what-is-an-apr-en-44/"
+   ],
+   [
+    "Bank of America Better Money Habits: What is APR?",
+    "https://bettermoneyhabits.bankofamerica.com/en/credit/what-is-apr"
+   ],
+   [
+    "Experian: How does credit card interest work?",
+    "https://www.experian.com/blogs/ask-experian/how-does-credit-card-interest-work/"
+   ]
+  ],
+  "pin": "assets/pins/how-credit-card-interest-works.jpg"
  }
 ]
