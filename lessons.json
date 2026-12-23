@@ -1416,5 +1416,137 @@
    ]
   ],
   "pin": "assets/pins/what-is-diversification.jpg"
+ },
+ {
+  "slug": "gross-pay-vs-net-pay",
+  "level": 1,
+  "order": 4,
+  "category": "Money basics",
+  "type": "Lesson",
+  "read": 3,
+  "tint": "#FFE9A8",
+  "date": "2026-12-23",
+  "published": "2026-12-23T08:42:57+00:00",
+  "title": "Gross pay vs. net pay: how to read your paycheck",
+  "description": "Learn the difference between gross pay and net pay, what deductions like taxes and retirement contributions are, and how to read your pay stub step by step.",
+  "keys": [
+   "Gross pay is what you earn before anything is taken out; net pay is what reaches your account.",
+   "Deductions include required taxes and contributions plus extras you choose, like retirement plans or insurance.",
+   "Build your budget on net pay, and check each pay stub for mistakes."
+  ],
+  "body": [
+   {
+    "p": "You agree to a salary of 36,000 a year, divide by 12, and expect 3,000 a month. Then your first paycheck arrives and it is smaller. Nothing went wrong: you have just met the difference between gross pay and net pay. This lesson explains both, and the lines in between."
+   },
+   {
+    "h": "Gross pay: what you earn"
+   },
+   {
+    "p": "Gross pay is everything you earned in a pay period before anything is taken out. For hourly work, it is the hours you worked times your hourly rate, plus any overtime. For a salary, it is the yearly amount divided by the number of paydays in the year. A salary of 36,000 paid monthly gives a gross of 3,000 each month; paid every two weeks, the same salary is split across 26 smaller paychecks."
+   },
+   {
+    "h": "Net pay: what you take home"
+   },
+   {
+    "p": "Net pay is the money left after all deductions. It is the amount that actually lands in your bank account, and it is the number a budget should be built on. The US Consumer Financial Protection Bureau defines it in a few words: \"gross pay minus all the deductions.\""
+   },
+   {
+    "h": "What sits between the two"
+   },
+   {
+    "p": "Deductions usually fall into a few groups. The details depend on your country and employer, but the pattern is similar in many places."
+   },
+   {
+    "ul": [
+     "Required amounts, often called withholdings: income tax collected in advance, plus contributions to public programs such as pensions and health care. In the US, for example, pay stubs show federal income tax, often state tax, and Social Security (6.2%) and Medicare (1.45%), sometimes grouped as FICA.",
+     "Amounts you chose: a workplace retirement plan, health insurance premiums or commuter benefits. They can be very useful, but they also lower your take-home pay.",
+     "Court-ordered amounts: in some cases an employer must also hold back money for things like child support or unpaid debts."
+    ]
+   },
+   {
+    "p": "One detail surprises many people. Some chosen deductions, such as contributions to a US 401(k) retirement plan, are taken out before tax is calculated. That lowers your taxable pay, so saving 150 a month may shrink your paycheck by less than 150."
+   },
+   {
+    "ex": {
+     "title": "From gross to net: one month (example numbers)",
+     "rows": [
+      [
+       "Gross pay",
+       "3,000"
+      ],
+      [
+       "Income tax withheld",
+       "-300"
+      ],
+      [
+       "Public pension and health programs",
+       "-230"
+      ],
+      [
+       "Retirement plan contribution",
+       "-150"
+      ],
+      [
+       "Health insurance premium",
+       "-120"
+      ],
+      [
+       "Net pay (take-home)",
+       "2,200"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "Here, more than a quarter of the gross never reaches the bank account. Someone who budgeted on 3,000 would be planning with 800 a month that does not exist."
+   },
+   {
+    "h": "How to read your pay stub"
+   },
+   {
+    "ol": [
+     "Find the pay period and check that your hours or salary are right.",
+     "Compare gross pay for this period with the year-to-date (YTD) total, which adds up everything since the start of the year.",
+     "Read each deduction line and ask your employer about any you do not recognise.",
+     "Check that net pay matches the amount that actually arrived in your account."
+    ]
+   },
+   {
+    "p": "Keep your pay stubs. They help you spot mistakes and, in many countries, check your yearly tax statement, such as the W-2 form in the US."
+   },
+   {
+    "tip": "Open your latest pay stub or payslip today and write down three numbers: gross pay, total deductions and net pay. Then check that your monthly budget starts from the net figure, not the gross one."
+   }
+  ],
+  "quiz": {
+   "q": "Your gross pay is 2,000 and your deductions total 450. What is your net pay?",
+   "options": [
+    "2,450",
+    "1,550",
+    "2,000",
+    "450"
+   ],
+   "answer": 1,
+   "why": "Net pay is gross pay minus all deductions, so 2,000 minus 450 leaves 1,550."
+  },
+  "tool": {
+   "label": "Try the budget planner",
+   "href": "calculators.html#budget"
+  },
+  "sources": [
+   [
+    "CFPB: Understanding your pay stub",
+    "https://files.consumerfinance.gov/f/documents/cfpb_understanding-your-pay-stub_tool_2021-08.pdf"
+   ],
+   [
+    "Federal Reserve Bank of Kansas City: Understanding Your Paycheck",
+    "https://www.kansascityfed.org/documents/7927/1_Fact_Sheet_1_Putting_Your_Paycheck_to_Work_2020_Understanding_Your_Paycheck_FINAL.pdf"
+   ],
+   [
+    "Bank of America Better Money Habits: How to read a paycheck or pay stub",
+    "https://bettermoneyhabits.bankofamerica.com/en/taxes-income/how-to-read-a-paycheck"
+   ]
+  ],
+  "pin": "assets/pins/gross-pay-vs-net-pay.jpg"
  }
 ]
