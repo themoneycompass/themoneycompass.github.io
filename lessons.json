@@ -2046,5 +2046,128 @@
    ]
   ],
   "pin": "assets/pins/checking-vs-savings-account.jpg"
+ },
+ {
+  "slug": "real-vs-nominal-interest-rates",
+  "level": 2,
+  "order": 5,
+  "category": "The economy",
+  "type": "Explainer",
+  "read": 3,
+  "tint": "#FFE9A8",
+  "date": "2026-12-24",
+  "published": "2026-12-24T12:43:11+00:00",
+  "title": "Real vs. nominal interest: is your savings keeping up with inflation?",
+  "description": "Learn the difference between nominal and real interest rates, how inflation affects your savings, and how to check if your money is keeping up with prices.",
+  "keys": [
+   "The nominal rate is what your bank pays; the real rate subtracts inflation from it.",
+   "If inflation is higher than your savings rate, your balance grows but buys a little less.",
+   "Official inflation is an average, so your own costs may rise faster or slower."
+  ],
+  "body": [
+   {
+    "p": "In December, two big money headlines arrived close together. On 10 December 2026, the US Bureau of Labor Statistics reported that consumer prices were 3.7 percent higher in November than a year earlier. A week later, the European Central Bank raised its key interest rates by 0.25 percentage points and said inflation would stay above its 2 percent target \"for quite a while\". Both stories raise one question for savers: is the interest on my savings keeping up with prices?"
+   },
+   {
+    "h": "The nominal rate: the number you see"
+   },
+   {
+    "p": "The nominal interest rate is the rate a bank actually advertises and pays. If a savings account pays 3 percent a year, that is the nominal rate. It tells you how much your balance grows, but not what that balance can buy."
+   },
+   {
+    "h": "The real rate: what your money can buy"
+   },
+   {
+    "p": "The real interest rate adjusts the nominal rate for inflation. A simple way to estimate it is to subtract the yearly inflation rate from the nominal rate. The result shows the true return on savings, measured in purchasing power rather than in units of money."
+   },
+   {
+    "ul": [
+     "Nominal rate above inflation: the real rate is positive, and your savings can buy a bit more over time.",
+     "Nominal rate equal to inflation: the real rate is about zero, so your money simply keeps its buying power.",
+     "Nominal rate below inflation: the real rate is negative, and your savings buy a little less each year, even though the balance grows."
+    ]
+   },
+   {
+    "ex": {
+     "title": "1,000 saved for one year at 3% interest while prices rise 4%",
+     "rows": [
+      [
+       "Balance after one year",
+       "1,030"
+      ],
+      [
+       "Cost a year later of what 1,000 bought before",
+       "1,040"
+      ],
+      [
+       "Nominal return",
+       "3%"
+      ],
+      [
+       "Inflation",
+       "4%"
+      ],
+      [
+       "Real return (3% minus 4%)",
+       "about -1%"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "The balance went up, yet it now buys slightly less than a year earlier. That gap is easy to miss, because a bank statement only shows the nominal number."
+   },
+   {
+    "h": "Why the headline inflation figure is only a guide"
+   },
+   {
+    "p": "An official inflation rate is an average across a basket of goods and services, so your own costs can rise faster or slower. In the November US report, for example, energy prices were 13.9 percent higher than a year earlier, food was up 3.4 percent, and prices excluding food and energy were up 2.9 percent. A household that spends a lot on fuel and heating may feel inflation more than the average suggests."
+   },
+   {
+    "h": "The same idea works for borrowing"
+   },
+   {
+    "p": "Real rates matter for debt too. The same subtraction shows the real cost of a loan: borrowing at 6 percent while inflation runs at 4 percent costs about 2 percent a year in real terms. If inflation later falls, the real cost of that same loan goes up."
+   },
+   {
+    "h": "What this means for savers"
+   },
+   {
+    "p": "A negative real rate does not make saving pointless. An emergency fund exists for safety and quick access, not to beat inflation. Knowing your real rate simply helps you compare accounts and keep expectations realistic. Nobody knows where inflation or interest rates will go next, so the number is worth checking now and then."
+   },
+   {
+    "tip": "Take 10 minutes today to find the interest rate on your savings account and your country's latest yearly inflation figure, usually published by the national statistics office or central bank. Subtract inflation from your rate to estimate your real rate."
+   }
+  ],
+  "quiz": {
+   "q": "Your savings account pays 2% a year and inflation is 3%. What is your approximate real interest rate?",
+   "options": [
+    "5%",
+    "1%",
+    "-1%",
+    "2%"
+   ],
+   "answer": 2,
+   "why": "The real rate is roughly the nominal rate minus inflation, so 2% minus 3% is about -1%."
+  },
+  "tool": {
+   "label": "Compound growth calculator",
+   "href": "calculators.html#growth"
+  },
+  "sources": [
+   [
+    "U.S. Bureau of Labor Statistics: Consumer Price Index, November 2026",
+    "https://www.bls.gov/news.release/archives/cpi_12102026.htm"
+   ],
+   [
+    "European Central Bank: What is the difference between nominal and real interest rates?",
+    "https://www.ecb.europa.eu/ecb/educational/explainers/tell-me/html/nominal_and_real_interest_rates.en.html"
+   ],
+   [
+    "European Central Bank: Monetary policy statement explained, December 2026",
+    "https://www.ecb.europa.eu/press/press_conference/visual-mps/2026/html/mopo_statement_explained_december.en.html"
+   ]
+  ],
+  "pin": "assets/pins/real-vs-nominal-interest-rates.jpg"
  }
 ]
