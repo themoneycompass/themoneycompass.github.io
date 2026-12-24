@@ -2169,5 +2169,126 @@
    ]
   ],
   "pin": "assets/pins/real-vs-nominal-interest-rates.jpg"
+ },
+ {
+  "slug": "secured-vs-unsecured-loans",
+  "level": 3,
+  "order": 5,
+  "category": "Credit & debt",
+  "type": "Lesson",
+  "read": 3,
+  "tint": "#E6E0EE",
+  "date": "2026-12-24",
+  "published": "2026-12-24T18:48:08+00:00",
+  "title": "Secured vs. unsecured loans: what collateral means for you",
+  "description": "Learn the difference between secured and unsecured loans: what collateral is, why it changes the interest rate, and what is at risk if you cannot pay.",
+  "keys": [
+   "A secured loan is backed by an asset, like a home or car, that the lender can take.",
+   "Unsecured loans have no collateral, so lenders rely on your credit and usually charge more.",
+   "A lower rate on a secured loan comes with a real risk: losing the asset."
+  ],
+  "body": [
+   {
+    "p": "When you borrow money, the lender wants to know one thing above all: how likely am I to get this back? One of the biggest answers is whether the loan is secured or unsecured. The difference shapes the interest rate you are offered, how much you can borrow and what is at stake if payments stop."
+   },
+   {
+    "h": "What a secured loan is"
+   },
+   {
+    "p": "A secured loan is backed by collateral: something of value that you pledge to the lender, such as a home, a car or money in a savings account. Until the loan is repaid, the lender has a legal claim on that asset, often called a lien. Once the last payment is made, the claim is removed and the asset is fully yours."
+   },
+   {
+    "p": "Common examples are mortgages, car loans and home equity loans. A secured credit card is another one: you put down a refundable cash deposit, and that deposit usually becomes your credit limit."
+   },
+   {
+    "h": "What an unsecured loan is"
+   },
+   {
+    "p": "An unsecured loan has no collateral behind it. The lender decides mainly from your credit history, your income and how you have handled debt before. Credit cards, most personal loans and student loans are typical examples."
+   },
+   {
+    "h": "How the two compare"
+   },
+   {
+    "ul": [
+     "Interest rate: because the lender can fall back on the collateral, secured loans usually come with lower rates. Unsecured loans are riskier for the lender, so rates tend to be higher.",
+     "Amount: with a secured loan, the amount often depends on the value of the asset, so it can be larger. Unsecured amounts depend more on your credit and income.",
+     "Speed: unsecured loans are often approved faster. Secured loans can take longer if the asset has to be valued first.",
+     "Approval: offering collateral can make approval easier for someone with a short or weak credit history."
+    ]
+   },
+   {
+    "ex": {
+     "title": "Same loan, two example rates",
+     "rows": [
+      [
+       "Amount borrowed",
+       "5,000 over 3 years"
+      ],
+      [
+       "Secured, example rate 8% a year",
+       "monthly payment about 157, total interest about 640"
+      ],
+      [
+       "Unsecured, example rate 14% a year",
+       "monthly payment about 171, total interest about 1,150"
+      ],
+      [
+       "Difference in total interest",
+       "about 510"
+      ],
+      [
+       "What the secured borrower puts at risk",
+       "the pledged asset, such as a car"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "The rates above are only for illustration; real offers depend on the lender, the country and your credit. The point is the trade: the cheaper loan asks you to put something you own on the line."
+   },
+   {
+    "h": "What happens if you cannot pay"
+   },
+   {
+    "p": "With a secured loan, missed payments can lead the lender to take the collateral: a car can be repossessed and a home can go into foreclosure. With an unsecured loan, there is no specific asset to take, but the debt does not disappear. Late or missed payments on either type can bring fees, collection calls and damage to your credit record, because both kinds are usually reported to credit bureaus."
+   },
+   {
+    "p": "So a lower rate is not the only thing to weigh. Before pledging an asset, it helps to ask how you would manage if your income dropped for a few months, and whether you could cope with losing that asset."
+   },
+   {
+    "tip": "Take 10 minutes to list every loan or card you have. Next to each one, write secured or unsecured, the interest rate and, for secured debts, which asset backs it. You will see at a glance where your biggest risks and costs are."
+   }
+  ],
+  "quiz": {
+   "q": "Which of these is usually a secured loan?",
+   "options": [
+    "A credit card",
+    "A car loan",
+    "A student loan",
+    "A typical personal loan"
+   ],
+   "answer": 1,
+   "why": "A car loan is backed by the car itself, which the lender can repossess if payments stop."
+  },
+  "tool": {
+   "label": "Loan & interest calculator",
+   "href": "calculators.html#loan"
+  },
+  "sources": [
+   [
+    "MyCreditUnion.gov (NCUA): Consumer loans & credit cards",
+    "https://mycreditunion.gov/life-events/consumer-loans/secured-unsecured"
+   ],
+   [
+    "U.S. Bank: Secured vs. unsecured debt",
+    "https://www.usbank.com/financial-education/borrow/secured-vs-unsecured-debt.html"
+   ],
+   [
+    "Experian: Secured vs. unsecured personal loans",
+    "https://www.experian.com/blogs/ask-experian/secured-vs-unsecured-loans-what-you-should-know"
+   ]
+  ],
+  "pin": "assets/pins/secured-vs-unsecured-loans.jpg"
  }
 ]
