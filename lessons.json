@@ -1927,5 +1927,124 @@
    ]
   ],
   "pin": "assets/pins/investment-fees-expense-ratios-explained.jpg"
+ },
+ {
+  "slug": "checking-vs-savings-account",
+  "level": 1,
+  "order": 5,
+  "category": "Money basics",
+  "type": "Lesson",
+  "read": 3,
+  "tint": "#CDEEE2",
+  "date": "2026-12-24",
+  "published": "2026-12-24T08:42:51+00:00",
+  "title": "Checking vs. savings account: what each one is for",
+  "description": "Learn the difference between a checking account and a savings account, how interest, access and fees compare, and why many people use both together.",
+  "keys": [
+   "A checking account is for everyday spending and bills, so it is easy to reach but pays little interest.",
+   "A savings account holds money you want to keep, usually pays some interest and may limit withdrawals.",
+   "Using both, with an automatic transfer on payday, helps you pay bills and still save."
+  ],
+  "body": [
+   {
+    "p": "Most banks offer two basic kinds of account: a checking account (called a current account in many countries) and a savings account. They look similar in a banking app, but they are built for different jobs. Knowing which job each one does makes it much easier to pay your bills on time and still keep money aside."
+   },
+   {
+    "h": "What a checking account is for"
+   },
+   {
+    "p": "A checking account is your everyday money hub. Your pay often lands there, and you spend from it with a debit card, transfers, bill payments, cash machines or, in some places, paper checks. It is built for frequent use, so it is easy to reach at any moment. The trade-off is that it usually pays little or no interest."
+   },
+   {
+    "h": "What a savings account is for"
+   },
+   {
+    "p": "A savings account is a place to park money you do not plan to spend this week: an emergency fund, a sinking fund for a yearly bill, or a goal like a trip. It normally pays some interest, so your balance can grow a little over time. Access is often more limited. Some banks cap how many withdrawals you can make each month or charge a fee if you make too many, which also makes impulse spending harder."
+   },
+   {
+    "h": "The main differences at a glance"
+   },
+   {
+    "ul": [
+     "Purpose: checking is for spending and bills; savings is for money you want to keep.",
+     "Interest: checking usually pays very little or nothing; savings normally pays some.",
+     "Access: checking is built for daily use; savings may limit withdrawals or how you can take money out.",
+     "Fees: both can have fees, such as monthly charges or fees for falling below a minimum balance."
+    ]
+   },
+   {
+    "h": "Why many people use both"
+   },
+   {
+    "p": "The two accounts work best as a pair. Your income arrives in checking, your bills leave from checking, and whatever you want to keep moves over to savings. Because the saved money sits in a separate place, you are less likely to spend it without noticing. Many banks let you link the two, set up an automatic monthly transfer, and move money back quickly if checking runs low."
+   },
+   {
+    "ex": {
+     "title": "Splitting a monthly income of 2,000",
+     "rows": [
+      [
+       "Pay arrives in checking",
+       "2,000"
+      ],
+      [
+       "Rent, food, transport and bills paid from checking",
+       "1,750"
+      ],
+      [
+       "Automatic transfer to savings on payday",
+       "200"
+      ],
+      [
+       "Buffer left in checking for small surprises",
+       "50"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "In this example, the 200 moved on payday is out of sight before it can be spent, and the small buffer helps avoid going below zero in checking."
+   },
+   {
+    "h": "Watch out for fees"
+   },
+   {
+    "p": "Fees can quietly eat into small balances. Common ones include monthly maintenance charges, fees for using another bank's cash machines, minimum balance fees and overdraft fees when you spend more than you have. Many banks waive a monthly fee if you keep a minimum balance or have your pay deposited directly. Low-balance alerts on your phone can warn you before an overdraft happens."
+   },
+   {
+    "p": "Safety rules depend on the country. In the US, for example, money in checking and savings accounts at insured banks and credit unions is protected by a government agency up to a set limit per depositor. Check what protection applies where you live."
+   },
+   {
+    "tip": "Take 10 minutes today: open your bank app, find the fee list for each account you hold, and turn on a low-balance alert for your checking account."
+   }
+  ],
+  "quiz": {
+   "q": "Which account is usually best for paying everyday bills with a debit card?",
+   "options": [
+    "A savings account",
+    "A checking account",
+    "A certificate you cannot touch for a year"
+   ],
+   "answer": 1,
+   "why": "Checking accounts are built for frequent payments and easy access, while savings accounts are meant for money you want to keep."
+  },
+  "tool": {
+   "label": "Budget planner",
+   "href": "calculators.html#budget"
+  },
+  "sources": [
+   [
+    "MyCreditUnion.gov (NCUA): Money Basics Guide to Savings and Checking Accounts",
+    "https://mycreditunion.gov/brochure-publications/brochure/money-basics-guide-savings-and-checking-accounts"
+   ],
+   [
+    "Consumer Financial Protection Bureau: Keep a lid on checking account fees",
+    "https://files.consumerfinance.gov/f/documents/cfpb_adult-fin-ed_keep-a-lid-on-checking-account-fees.pdf"
+   ],
+   [
+    "Bank of America Better Money Habits: What's the Difference Between Checking and Savings Accounts",
+    "https://bettermoneyhabits.bankofamerica.com/en/personal-banking/the-difference-between-checking-and-savings-account"
+   ]
+  ],
+  "pin": "assets/pins/checking-vs-savings-account.jpg"
  }
 ]
