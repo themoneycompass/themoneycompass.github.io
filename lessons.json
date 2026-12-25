@@ -2410,5 +2410,123 @@
    ]
   ],
   "pin": "assets/pins/investment-risk-and-return-explained.jpg"
+ },
+ {
+  "slug": "fixed-vs-variable-expenses",
+  "level": 1,
+  "order": 6,
+  "category": "Money basics",
+  "type": "Lesson",
+  "read": 3,
+  "tint": "#FFD9CC",
+  "date": "2026-12-25",
+  "published": "2026-12-25T08:48:10+00:00",
+  "title": "Fixed vs. variable expenses: how to budget for costs that change",
+  "description": "Learn the difference between fixed and variable expenses, with examples, and simple ways to budget for costs that change from one month to the next.",
+  "keys": [
+   "Fixed expenses, like rent or insurance, stay about the same each month and are easy to plan.",
+   "Variable expenses, like groceries or fuel, change with how much you use or buy.",
+   "Budget variable costs with an average of past months, then check and adjust over time."
+  ],
+  "body": [
+   {
+    "p": "When you look at where your money goes each month, some costs barely move while others jump up and down. Budget guides call these fixed and variable expenses. Sorting your spending into these two groups is one of the simplest ways to build a budget that holds up in real life, because each group needs a different kind of planning."
+   },
+   {
+    "h": "What fixed expenses are"
+   },
+   {
+    "p": "Fixed expenses are costs that stay about the same from month to month and usually arrive on a regular date. Common examples are rent or a mortgage payment, a loan installment, insurance premiums, a phone plan and subscriptions. Because you know the amount in advance, they are the easiest part of a budget to plan. Many people cover them first, right after payday, so the essentials are safe before any other spending."
+   },
+   {
+    "h": "What variable expenses are"
+   },
+   {
+    "p": "Variable expenses change depending on how much you use or buy. Groceries, fuel, electricity and heating, eating out, clothing and entertainment all fall into this group. Some variable costs are needs, like food, and some are wants, like a concert ticket. Others are irregular: a car repair, a dentist visit or a yearly fee that does not show up every month but still has to be paid."
+   },
+   {
+    "h": "How to plan for costs that change"
+   },
+   {
+    "p": "The trick with variable expenses is to replace guessing with a number based on your own history. A few simple methods help:"
+   },
+   {
+    "ul": [
+     "Use an average: add up what you spent in a category over the past several months, or a full year, and divide by the number of months.",
+     "Set a spending cap: for flexible costs like groceries or dining out, choose a monthly limit and track how close you get.",
+     "Save ahead for irregular costs: put a small amount aside each month for expenses that come only once or twice a year.",
+     "Check and adjust: after a few months, compare your plan with what really happened and update the numbers."
+    ]
+   },
+   {
+    "ex": {
+     "title": "Planning a grocery budget from past months",
+     "rows": [
+      [
+       "Month 1 groceries",
+       "260"
+      ],
+      [
+       "Month 2 groceries",
+       "300"
+      ],
+      [
+       "Month 3 groceries",
+       "340"
+      ],
+      [
+       "Total over 3 months",
+       "900"
+      ],
+      [
+       "Monthly amount to budget (900 / 3)",
+       "300"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "In this example, budgeting 300 a month for groceries gives you a realistic target. Some months will come in higher and some lower, which is why it helps to keep a small buffer elsewhere in your budget."
+   },
+   {
+    "h": "Where to look for savings"
+   },
+   {
+    "p": "Fixed costs are hard to change week to week, but a single decision can lower them for many months, such as switching to a cheaper phone plan or cancelling a subscription you rarely use. Variable costs respond to everyday habits, like planning meals, comparing prices or choosing free activities. Looking at both groups shows you which changes would make the biggest difference for you."
+   },
+   {
+    "tip": "Open your last two months of bank statements and mark each payment F for fixed or V for variable. Add up each group to see how much of your spending is flexible."
+   }
+  ],
+  "quiz": {
+   "q": "Which of these is usually a variable expense?",
+   "options": [
+    "A monthly rent payment",
+    "A fixed loan installment",
+    "The grocery bill",
+    "A phone plan with a set monthly price"
+   ],
+   "answer": 2,
+   "why": "Grocery spending changes with how much you buy each month, while rent, a fixed loan installment and a set phone plan stay the same."
+  },
+  "tool": {
+   "label": "Budget planner",
+   "href": "calculators.html#budget"
+  },
+  "sources": [
+   [
+    "Chase: Fixed vs. variable expenses: What's the difference?",
+    "https://chase.com/personal/banking/education/budgeting-saving/fixed-and-variable-expenses"
+   ],
+   [
+    "Experian: How to Budget for Fixed and Variable Expenses",
+    "https://experian.com/blogs/ask-experian/how-to-budget-for-fixed-and-variable-expenses"
+   ],
+   [
+    "Consumer Financial Protection Bureau: Budgeting: How to create a budget and stick with it",
+    "https://www.consumerfinance.gov/about-us/blog/budgeting-how-to-create-a-budget-and-stick-with-it"
+   ]
+  ],
+  "pin": "assets/pins/fixed-vs-variable-expenses.jpg"
  }
 ]
