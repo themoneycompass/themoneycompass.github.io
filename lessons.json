@@ -2775,5 +2775,134 @@
    ]
   ],
   "pin": "assets/pins/how-loan-amortization-works.jpg"
+ },
+ {
+  "slug": "dollar-cost-averaging-explained",
+  "level": 4,
+  "order": 6,
+  "category": "Investing",
+  "type": "Lesson",
+  "read": 3,
+  "tint": "#D9E6FF",
+  "date": "2026-12-25",
+  "published": "2026-12-25T21:43:13+00:00",
+  "title": "Dollar-cost averaging explained: investing a set amount on a schedule",
+  "description": "Learn how dollar-cost averaging works, why a fixed amount buys more shares when prices drop, and its trade-offs compared with investing all at once.",
+  "keys": [
+   "Dollar-cost averaging means investing the same amount at regular intervals, whatever the market is doing.",
+   "A fixed amount buys more shares when prices are low and fewer when they are high.",
+   "It can ease the stress of timing, but it does not guarantee profits and often trails investing all at once."
+  ],
+  "body": [
+   {
+    "p": "Deciding when to invest can feel like the hardest part. What if prices fall the day after you buy? One common way people handle that worry is called dollar-cost averaging. The name sounds technical, but the idea is simple: invest the same amount of money on a regular schedule and stop trying to pick the perfect moment."
+   },
+   {
+    "h": "What dollar-cost averaging means"
+   },
+   {
+    "p": "With dollar-cost averaging, you put a fixed amount into an investment at set intervals, such as every month, no matter whether prices are up or down. Many people already do this without knowing the name. In the US, for example, workers who have part of every paycheck sent into a workplace retirement plan are investing a set amount on a fixed schedule."
+   },
+   {
+    "p": "The other approach is lump-sum investing: putting a larger amount in all at once."
+   },
+   {
+    "h": "How a fixed amount buys more when prices fall"
+   },
+   {
+    "p": "Because the amount stays the same, the number of shares you get changes with the price. When the price is low, your money buys more shares. When the price is high, it buys fewer. Over time, this can bring your average cost per share below the average of the prices themselves."
+   },
+   {
+    "ex": {
+     "title": "Investing 300 a month for 4 months",
+     "rows": [
+      [
+       "Month 1: price 10 per share",
+       "30 shares"
+      ],
+      [
+       "Month 2: price 15 per share",
+       "20 shares"
+      ],
+      [
+       "Month 3: price 5 per share",
+       "60 shares"
+      ],
+      [
+       "Month 4: price 10 per share",
+       "30 shares"
+      ],
+      [
+       "Total invested",
+       "1,200 for 140 shares"
+      ],
+      [
+       "Average cost per share",
+       "about 8.57 (the average price was 10)"
+      ],
+      [
+       "All 1,200 invested in month 1 instead",
+       "120 shares at 10 each"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "In this example, the price dip in month 3 helped. But if prices had climbed steadily instead, buying everything in month 1 would have come out ahead. Nobody can know in advance which path prices will take."
+   },
+   {
+    "h": "The benefits"
+   },
+   {
+    "ul": [
+     "It turns investing into a routine habit, so money is less likely to be forgotten or spent elsewhere.",
+     "It takes some emotion out of decisions, such as rushing in when prices soar or selling in a panic when they drop.",
+     "If the market falls sharply soon after you start, the money not yet invested is not hit by the drop."
+    ]
+   },
+   {
+    "h": "The limitations"
+   },
+   {
+    "ul": [
+     "Investing gradually often earns less than investing a lump sum right away, especially over long periods of time.",
+     "Cash waiting on the side can miss gains while prices go up.",
+     "More purchases can mean more transaction fees, depending on how you invest.",
+     "It does not protect against losses: if prices keep falling, every purchase can lose value."
+    ]
+   },
+   {
+    "p": "Merrill describes the approach as \"just a tool\", one piece of a bigger plan alongside choices about how to spread money across different investments. It also stresses keeping enough cash aside for everyday expenses and emergencies, separate from money you invest."
+   },
+   {
+    "tip": "Take 10 minutes to pick a fixed amount you could set aside each month and a date, such as the day after payday. Write both down. Even if you are not ready to invest yet, this shows you what a steady schedule could look like."
+   }
+  ],
+  "quiz": {
+   "q": "You invest 200 every month. The price per share drops from 20 to 10. What happens to your next purchase?",
+   "options": [
+    "You buy fewer shares than before",
+    "You buy twice as many shares as before",
+    "You buy the same number of shares",
+    "You stop buying until prices rise"
+   ],
+   "answer": 1,
+   "why": "At 20 per share, 200 buys 10 shares; at 10 per share, the same 200 buys 20 shares, twice as many."
+  },
+  "tool": {
+   "label": "Compound growth calculator",
+   "href": "calculators.html#growth"
+  },
+  "sources": [
+   [
+    "FINRA: The Benefits and Limitations of Dollar-Cost Averaging",
+    "https://www.finra.org/investors/insights/dollar-cost-averaging"
+   ],
+   [
+    "Merrill (Bank of America): What Is Dollar-Cost Averaging?",
+    "https://www.ml.com/articles/what-is-dollar-cost-averaging.html"
+   ]
+  ],
+  "pin": "assets/pins/dollar-cost-averaging-explained.jpg"
  }
 ]
