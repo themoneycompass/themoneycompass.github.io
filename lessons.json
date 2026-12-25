@@ -2528,5 +2528,130 @@
    ]
   ],
   "pin": "assets/pins/fixed-vs-variable-expenses.jpg"
+ },
+ {
+  "slug": "what-is-a-certificate-of-deposit",
+  "level": 2,
+  "order": 6,
+  "category": "Saving",
+  "type": "Lesson",
+  "read": 3,
+  "tint": "#E6E0EE",
+  "date": "2026-12-25",
+  "published": "2026-12-25T12:43:23+00:00",
+  "title": "What is a certificate of deposit (CD)? How term deposits work",
+  "description": "Learn what a certificate of deposit (CD) is, how terms, fixed rates and early withdrawal penalties work, and when a CD can fit a savings goal.",
+  "keys": [
+   "A CD pays interest for leaving a set amount in the bank for a fixed term.",
+   "Taking money out before the maturity date usually costs a penalty, often part of the interest.",
+   "Match the term to when you need the money, and keep emergency savings easy to reach."
+  ],
+  "body": [
+   {
+    "p": "A certificate of deposit, usually called a CD, is a savings account with a deal attached. You leave a set amount of money with a bank or credit union for a fixed period, and in return it pays you interest, often at a rate that stays the same for the whole period. In many countries the same idea is called a term deposit or a fixed deposit. It is one of the simplest tools for money you will not need for a while."
+   },
+   {
+    "h": "How a CD works"
+   },
+   {
+    "p": "First you choose a term, which is how long the money stays locked in. Terms commonly run from a few months to five years or more, and longer terms usually pay a higher rate. You normally make one deposit when you open the CD and cannot add to it later. The day the term ends is called the maturity date. On that day you get back your original deposit plus the interest it earned."
+   },
+   {
+    "h": "The catch: early withdrawal penalties"
+   },
+   {
+    "p": "A CD trades flexibility for a steady, predictable rate. If you take money out before the maturity date, the bank charges a penalty. It can be a flat fee or a number of days' or months' worth of interest, and a large penalty can even eat into the money you put in. In the US, for example, banks are generally required to charge a penalty for early withdrawals, and the exact rules are written in the account agreement. Some banks offer no-penalty CDs, which usually pay a lower rate."
+   },
+   {
+    "ex": {
+     "title": "Example: a one-year CD",
+     "rows": [
+      [
+       "Deposit",
+       "2,000"
+      ],
+      [
+       "Fixed rate",
+       "4% a year"
+      ],
+      [
+       "Interest if you wait 12 months",
+       "about 80"
+      ],
+      [
+       "Interest earned after 6 months",
+       "about 40"
+      ],
+      [
+       "Penalty in this example",
+       "3 months of interest, about 20"
+      ],
+      [
+       "What you keep if you leave at 6 months",
+       "about 20 of interest"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "What happens at maturity"
+   },
+   {
+    "p": "Many banks give a short grace period after the maturity date to decide what to do: take the money out, move it, or start a new CD with a different amount or term. If you give no instructions, many CDs renew automatically for the same term, sometimes at the bank's standard rate rather than the rate you first got. Putting the maturity date in your calendar keeps that choice in your hands."
+   },
+   {
+    "h": "Safety and the main risk"
+   },
+   {
+    "p": "CDs are seen as one of the safest ways to save. In the US, a CD at an insured bank or credit union is covered up to 250,000 dollars, and that limit applies to all your accounts at the same bank together, not to each CD. The main risk is inflation: if prices rise faster than your fixed rate, your money buys less at the end than you expected."
+   },
+   {
+    "h": "When a CD can make sense"
+   },
+   {
+    "ul": [
+     "Money for a goal with a known date, such as a home deposit in three years.",
+     "Savings you want to keep out of easy reach so you are not tempted to spend it.",
+     "Not for an emergency fund, which needs to be available on the same day without a penalty."
+    ]
+   },
+   {
+    "tip": "Take 10 minutes today: write down one savings goal and the date you will need the money, then compare the term, rate and early withdrawal penalty of two CD or term deposit offers."
+   }
+  ],
+  "quiz": {
+   "q": "What usually happens if you withdraw money from a CD before its maturity date?",
+   "options": [
+    "You earn bonus interest",
+    "You pay an early withdrawal penalty",
+    "The bank moves it to checking for free",
+    "Nothing, a CD works like any savings account"
+   ],
+   "answer": 1,
+   "why": "A CD is built for money left untouched for the full term, so banks usually charge a penalty for taking it out early."
+  },
+  "tool": {
+   "label": "Savings goal calculator",
+   "href": "calculators.html#goal"
+  },
+  "sources": [
+   [
+    "Consumer Financial Protection Bureau: What is a certificate of deposit (CD)?",
+    "https://www.consumerfinance.gov/ask-cfpb/what-is-a-certificate-of-deposit-en-917/"
+   ],
+   [
+    "HelpWithMyBank.gov (OCC): Can the bank charge me a penalty for withdrawing a CD early?",
+    "https://helpwithmybank.gov/help-topics/bank-accounts/certificates-of-deposit/cd-early-penalty.html"
+   ],
+   [
+    "Investor.gov: Certificates of Deposit (CDs)",
+    "https://www.investor.gov/introduction-investing/investing-basics/investment-products/certificates-deposit-cds"
+   ],
+   [
+    "TD Bank: CDs 101",
+    "https://www.td.com/us/en/personal-banking/learning/saving-budgeting/cds-101"
+   ]
+  ],
+  "pin": "assets/pins/what-is-a-certificate-of-deposit.jpg"
  }
 ]
