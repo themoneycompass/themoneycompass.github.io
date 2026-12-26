@@ -3308,5 +3308,132 @@
    ]
   ],
   "pin": "assets/pins/debt-to-income-ratio-explained.jpg"
+ },
+ {
+  "slug": "what-is-a-dividend",
+  "level": 4,
+  "order": 7,
+  "category": "Investing",
+  "type": "Lesson",
+  "read": 3,
+  "tint": "#FFD9CC",
+  "date": "2026-12-26",
+  "published": "2026-12-26T21:42:59+00:00",
+  "title": "What is a dividend? How companies share profits with shareholders",
+  "description": "Learn what a dividend is, why some companies pay one, the four key dividend dates, how to work out dividend yield, and why dividends are never guaranteed.",
+  "keys": [
+   "A dividend is a share of company profits paid to stockholders, usually in cash.",
+   "Dividend yield is the yearly dividend per share divided by the share price.",
+   "Dividends are not guaranteed: a company can cut or stop them at any time."
+  ],
+  "body": [
+   {
+    "p": "When you own a share of a company, you own a tiny piece of that business. Some companies send part of their profits to their owners as regular payments. These payments are called dividends. Along with a rising share price, they are one of the two ways a stock can earn money for the people who hold it."
+   },
+   {
+    "h": "What a dividend is"
+   },
+   {
+    "p": "A dividend is a slice of a company's earnings paid out to its shareholders. The company's board of directors decides whether to pay one, how much it will be and when it arrives. Companies that pay regular dividends most often do so every quarter, though some pay monthly, twice a year or once a year. Now and then a company adds a one-time special dividend."
+   },
+   {
+    "p": "Most dividends are paid in cash. A few companies pay a stock dividend instead, which gives owners extra shares rather than money."
+   },
+   {
+    "h": "Why some companies pay and others don't"
+   },
+   {
+    "p": "A profitable business has a choice: keep the money to grow, or hand some of it back to its owners. Dividends are more common among mature companies that have fewer ways to invest inside the business. Younger, fast-growing companies often keep their profits to build new products or expand, so many of them pay no dividend at all."
+   },
+   {
+    "h": "The four dates to know"
+   },
+   {
+    "ol": [
+     "Declaration date: the company announces the dividend, its amount and its timing.",
+     "Record date: you must be listed as a shareholder on this day to be paid.",
+     "Ex-dividend date: in the US it is usually the record date. Buy on or after it and the seller gets this dividend, not you.",
+     "Payment date: the day the money actually reaches shareholders."
+    ]
+   },
+   {
+    "h": "Dividend yield, with an example"
+   },
+   {
+    "p": "Dividend yield compares one year of dividends with the share price, so you can see the payment as a percentage. Take the yearly dividend per share and divide it by the current price."
+   },
+   {
+    "ex": {
+     "title": "Working out a dividend yield",
+     "rows": [
+      [
+       "Share price",
+       "50"
+      ],
+      [
+       "Dividend paid each quarter",
+       "0.50"
+      ],
+      [
+       "Dividends for one year (0.50 x 4)",
+       "2"
+      ],
+      [
+       "Dividend yield (2 divided by 50)",
+       "4%"
+      ],
+      [
+       "Yearly dividends on 100 shares",
+       "200"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "A high yield is not automatically good news. Because yield is the dividend divided by the price, a falling share price pushes the yield up. Schwab warns that a high yield caused by a shrinking share price \"could indicate that a dividend cut is on the horizon.\""
+   },
+   {
+    "h": "Dividends are not a promise"
+   },
+   {
+    "p": "Interest on a bond is a contract, but a dividend is a decision the company makes again each time. As Fidelity puts it, \"Dividends aren't guaranteed.\" A company can reduce, pause or stop its dividend whenever it wants, for example when profits fall."
+   },
+   {
+    "p": "Many investors choose to reinvest their dividends, using each payment to buy more shares, sometimes automatically through a dividend reinvestment plan. Over long periods, reinvested dividends can add to growth through compounding. Taxes may apply too: in the US, for example, dividends in an ordinary taxable account are generally taxed in the year they are paid, even when reinvested, while retirement accounts follow different rules."
+   },
+   {
+    "tip": "Take 10 minutes to open the latest statement of any savings, pension or investment account you have and find the line for dividends or income. Note whether that money is paid out to you or reinvested."
+   }
+  ],
+  "quiz": {
+   "q": "A share costs 40 and pays a dividend of 0.40 every quarter. What is its dividend yield?",
+   "options": [
+    "1%",
+    "4%",
+    "10%",
+    "16%"
+   ],
+   "answer": 1,
+   "why": "Four payments of 0.40 make 1.60 a year, and 1.60 divided by 40 is 4%."
+  },
+  "tool": {
+   "label": "Compound growth calculator",
+   "href": "calculators.html#growth"
+  },
+  "sources": [
+   [
+    "Investor.gov (SEC): Ex-Dividend Dates: When Are You Entitled to Stock and Cash Dividends",
+    "https://www.investor.gov/introduction-investing/investing-basics/glossary/ex-dividend-dates"
+   ],
+   [
+    "Fidelity: What is a dividend?",
+    "https://fidelity.com/learning-center/smart-money/what-is-a-dividend"
+   ],
+   [
+    "Charles Schwab: Why and How to Invest in Dividend-Paying Stocks",
+    "https://www.schwab.com/learn/story/why-and-how-to-invest-dividend-paying-stocks"
+   ]
+  ],
+  "pin": "assets/pins/what-is-a-dividend.jpg"
  }
 ]
