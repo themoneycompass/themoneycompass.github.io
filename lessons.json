@@ -2904,5 +2904,141 @@
    ]
   ],
   "pin": "assets/pins/dollar-cost-averaging-explained.jpg"
+ },
+ {
+  "slug": "what-is-gdp-explained",
+  "level": 1,
+  "order": 7,
+  "category": "The economy",
+  "type": "Explainer",
+  "read": 3,
+  "tint": "#CDEEE2",
+  "date": "2026-12-26",
+  "published": "2026-12-26T08:43:01+00:00",
+  "title": "What is GDP? How to read economic growth headlines",
+  "description": "Learn what GDP measures, how real and nominal GDP differ, what an annual growth rate means and what GDP leaves out, with a simple worked example.",
+  "keys": [
+   "GDP is the total value of final goods and services a country produces in a quarter or year.",
+   "Real GDP removes inflation, so it shows whether the economy truly produced more.",
+   "GDP measures economic activity, not well-being, and leaves out unpaid work at home."
+  ],
+  "body": [
+   {
+    "p": "On 23 December 2026, the US Bureau of Economic Analysis published its third estimate of economic growth for July to September. It confirmed that the US economy grew at a 4.3 percent annual rate, which Reuters described as the fastest pace in three years. Headlines like this appear every few months in almost every country, so it helps to know what the number actually measures."
+   },
+   {
+    "h": "What GDP measures"
+   },
+   {
+    "p": "Gross domestic product, or GDP, is the total value of the final goods and services produced inside a country during a period, usually a quarter or a year. The word final matters. The flour a bakery buys is not counted on its own, because its value is already included in the price of the bread. Counting both would make the economy look bigger than it really is."
+   },
+   {
+    "h": "Three ways to add it up"
+   },
+   {
+    "p": "Statisticians can reach the same total from different directions:"
+   },
+   {
+    "ul": [
+     "Production: add up the value each business adds at every stage of making something.",
+     "Spending: add up what households, businesses and the government buy, plus exports minus imports.",
+     "Income: add up the wages and profits earned from producing those goods and services."
+    ]
+   },
+   {
+    "p": "In the US, consumer spending makes up more than two-thirds of the economy, so what households buy has a big effect on the total."
+   },
+   {
+    "ex": {
+     "title": "A tiny economy's GDP, using the spending method",
+     "rows": [
+      [
+       "Households buy goods and services",
+       "600"
+      ],
+      [
+       "Businesses invest in equipment and buildings",
+       "150"
+      ],
+      [
+       "Government buys goods and services",
+       "200"
+      ],
+      [
+       "Exports minus imports",
+       "50"
+      ],
+      [
+       "GDP for the year",
+       "1,000"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Real vs. nominal GDP"
+   },
+   {
+    "p": "Nominal GDP uses current prices, so it can rise simply because prices went up. Real GDP removes the effect of inflation, which lets you compare one year with another fairly. If nominal GDP grows 5 percent while prices rise 3 percent, real growth is roughly 2 percent. Most growth figures in the news are real."
+   },
+   {
+    "h": "What \"annual rate\" means"
+   },
+   {
+    "p": "US quarterly figures are reported at annual rates: three months of growth is shown as if that pace continued for a whole year. Growth of about 1 percent in one quarter becomes roughly 4 percent at an annual rate. Some countries report the simple change from the previous quarter instead, so check which one a headline uses before comparing countries."
+   },
+   {
+    "p": "Early numbers also change. The BEA publishes an advance estimate about a month after a quarter ends, then a second and a third estimate as more data arrive."
+   },
+   {
+    "h": "What GDP leaves out"
+   },
+   {
+    "p": "GDP measures economic activity, not well-being. It does not count unpaid work at home or volunteering, and it says nothing about how income is shared or about damage to the environment. A growing GDP and a household budget that feels tight can both be true at once."
+   },
+   {
+    "h": "Why it matters for your money"
+   },
+   {
+    "p": "Policymakers look at GDP when they think about interest rates, taxes and trade. Businesses and workers watch it because growth affects investment and jobs. Still, one report says little about any single person's income, and nobody can predict the next figure with certainty."
+   },
+   {
+    "tip": "Take 10 minutes today to find your country's latest GDP release on the national statistics office website. Check whether the growth figure is real, and whether it is shown as an annual rate or as a change from the previous quarter."
+   }
+  ],
+  "quiz": {
+   "q": "Nominal GDP rose 6% in a year while prices rose 4%. Roughly how much did real GDP grow?",
+   "options": [
+    "10%",
+    "6%",
+    "2%",
+    "4%"
+   ],
+   "answer": 2,
+   "why": "Real growth removes inflation, so 6% nominal growth minus 4% price growth is roughly 2%."
+  },
+  "tool": {
+   "label": "Compound growth calculator",
+   "href": "calculators.html#growth"
+  },
+  "sources": [
+   [
+    "Reuters via Yahoo Finance: US third-quarter GDP growth unrevised at 4.3%",
+    "https://finance.yahoo.com/economy/articles/us-third-quarter-gdp-growth-142340666.html"
+   ],
+   [
+    "U.S. Bureau of Economic Analysis: Gross Domestic Product",
+    "https://www.bea.gov/resources/learning-center/what-to-know-gdp/"
+   ],
+   [
+    "IMF Finance & Development: Gross Domestic Product: An Economy's All",
+    "https://www.imf.org/en/Publications/fandd/issues/Series/Back-to-Basics/gross-domestic-product-GDP"
+   ],
+   [
+    "Federal Reserve Bank of St. Louis: What Is GDP, and Why Is It Important?",
+    "https://www.stlouisfed.org/open-vault/2019/march/what-is-gdp-why-important"
+   ]
+  ],
+  "pin": "assets/pins/what-is-gdp-explained.jpg"
  }
 ]
