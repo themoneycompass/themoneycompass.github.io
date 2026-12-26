@@ -3040,5 +3040,132 @@
    ]
   ],
   "pin": "assets/pins/what-is-gdp-explained.jpg"
+ },
+ {
+  "slug": "deposit-insurance-explained",
+  "level": 2,
+  "order": 7,
+  "category": "Saving",
+  "type": "Guide",
+  "read": 3,
+  "tint": "#FFE9A8",
+  "date": "2026-12-26",
+  "published": "2026-12-26T12:48:05+00:00",
+  "title": "Deposit insurance explained: how your bank savings are protected",
+  "description": "Learn how deposit insurance protects bank savings if a bank fails, how coverage limits work, and why stocks, funds and crypto are not covered.",
+  "keys": [
+   "Deposit insurance pays savers back, up to a set limit, if their bank fails.",
+   "Limits differ by country: 250,000 dollars in the US, 100,000 euros in the EU.",
+   "It covers bank deposits only, not stocks, bonds, funds or crypto."
+  ],
+  "body": [
+   {
+    "p": "Keeping savings in a bank feels safe, but banks can and sometimes do fail. Deposit insurance is the system many countries use so that ordinary savers do not lose their money when that happens. Knowing how it works helps you check that your emergency fund and other savings are protected."
+   },
+   {
+    "h": "What deposit insurance is"
+   },
+   {
+    "p": "Deposit insurance is a guarantee, usually run by a public agency or a special fund, that pays depositors back up to a set limit if their bank fails. Banks pay into the fund, so the money is ready before any trouble starts. According to the International Association of Deposit Insurers, 145 jurisdictions had some form of explicit deposit insurance in 2019, up from just 12 in 1974."
+   },
+   {
+    "h": "Why it exists"
+   },
+   {
+    "p": "If people fear their bank is in trouble, many may rush to withdraw cash at the same time. This is called a bank run, and it can bring down even a bank that was healthy. When savers know their money is protected, they have far less reason to panic. The European Central Bank says these schemes help \"preserve trust in the banking system.\""
+   },
+   {
+    "h": "How much is covered: two examples"
+   },
+   {
+    "ul": [
+     "In the US, the FDIC covers at least 250,000 dollars per depositor, per insured bank, per ownership category, such as single or joint accounts.",
+     "In the European Union, the rules guarantee 100,000 euros per depositor.",
+     "Other countries set their own limits and rules, so check the scheme where you bank."
+    ]
+   },
+   {
+    "p": "The limit applies to everything you hold at the same bank in the same ownership category, added together. In the US, money at different banks is insured separately, and so are different ownership categories at the same bank."
+   },
+   {
+    "ex": {
+     "title": "Savings above the limit at one bank (US example)",
+     "rows": [
+      [
+       "Savings in single-owner accounts at Bank A",
+       "300,000"
+      ],
+      [
+       "Insured, up to the 250,000 limit",
+       "250,000"
+      ],
+      [
+       "Not insured",
+       "50,000"
+      ],
+      [
+       "Same savings split: 150,000 at Bank A and 150,000 at Bank B",
+       "All 300,000 insured"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "What is not covered"
+   },
+   {
+    "p": "Deposit insurance protects deposits, not investments. In the US, the FDIC covers checking and savings accounts, money market deposit accounts and certificates of deposit. It does not cover:"
+   },
+   {
+    "ul": [
+     "Stocks, bonds and mutual funds",
+     "Annuities and life insurance policies",
+     "Crypto assets",
+     "The contents of a safe deposit box"
+    ]
+   },
+   {
+    "p": "This is true even when an insured bank is the one selling you the product. Investments can lose value for ordinary market reasons, and no deposit insurance scheme makes up for that kind of loss."
+   },
+   {
+    "h": "What it means for your savings"
+   },
+   {
+    "p": "For many savers, balances stay below the limit, so the first step is simply making sure the bank is covered at all. Many deposit insurers offer an online search tool; in the US, the FDIC's BankFind lets you confirm that a bank is insured. The FDIC says no depositor has lost any insured money since it was created in 1933."
+   },
+   {
+    "tip": "Take 10 minutes today to look up your bank on your country's deposit insurer website. Note the coverage limit and check that your balances at that bank, added together, fit under it."
+   }
+  ],
+  "quiz": {
+   "q": "Someone has 300,000 dollars in single-owner savings accounts at one FDIC-insured US bank. If the bank fails, how much is insured?",
+   "options": [
+    "All 300,000",
+    "250,000",
+    "150,000",
+    "None of it"
+   ],
+   "answer": 1,
+   "why": "The FDIC covers up to 250,000 per depositor, per insured bank, per ownership category, so 50,000 is above the limit."
+  },
+  "tool": {
+   "label": "Emergency fund calculator",
+   "href": "calculators.html#emergency"
+  },
+  "sources": [
+   [
+    "FDIC: Understanding Deposit Insurance",
+    "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance"
+   ],
+   [
+    "European Central Bank: What is a deposit guarantee scheme?",
+    "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/deposit_guarantee.em.html"
+   ],
+   [
+    "International Association of Deposit Insurers: Deposit Insurance Systems",
+    "https://www.iadi.org/en/about-iadi/deposit-insurance-systems/"
+   ]
+  ],
+  "pin": "assets/pins/deposit-insurance-explained.jpg"
  }
 ]
