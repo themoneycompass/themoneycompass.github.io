@@ -3167,5 +3167,146 @@
    ]
   ],
   "pin": "assets/pins/deposit-insurance-explained.jpg"
+ },
+ {
+  "slug": "debt-to-income-ratio-explained",
+  "level": 3,
+  "order": 7,
+  "category": "Credit & debt",
+  "type": "Guide",
+  "read": 3,
+  "tint": "#D9E6FF",
+  "date": "2026-12-26",
+  "published": "2026-12-26T18:43:08+00:00",
+  "title": "Debt-to-income ratio explained: how lenders judge what you can afford",
+  "description": "Learn what a debt-to-income ratio is, how to calculate it in three steps, what limits lenders often use, and how it differs from your credit score.",
+  "keys": [
+   "DTI is your monthly debt payments divided by your gross monthly income.",
+   "Lenders use it to judge whether you can afford the payments on a new loan.",
+   "DTI does not change your credit score, but paying down debt lowers it."
+  ],
+  "body": [
+   {
+    "p": "When you apply for a loan, a lender wants answers to two questions: will you pay it back, and can you afford the payments? Your credit score helps with the first. Your debt-to-income ratio, or DTI, helps with the second. It is one simple number that shows how much of your income is already spoken for by debt."
+   },
+   {
+    "h": "What debt-to-income ratio means"
+   },
+   {
+    "p": "Your DTI is the share of your monthly income that goes to debt payments. The US Consumer Financial Protection Bureau (CFPB) defines it as all your monthly debt payments divided by your gross monthly income. Gross income is what you earn before taxes and other deductions, not the smaller amount that actually lands in your account."
+   },
+   {
+    "h": "How to calculate it in three steps"
+   },
+   {
+    "ol": [
+     "Add up your monthly debt payments, such as a home loan, car loan, student loan and credit card minimum payments.",
+     "Find your gross monthly income, the amount before taxes and deductions.",
+     "Divide the debt total by the income, then multiply by 100 to get a percentage."
+    ]
+   },
+   {
+    "p": "The CFPB's worksheet also counts court-ordered fixed payments, such as child support. For credit cards, the minimum monthly payment is the figure usually used. If your income changes from month to month, the CFPB suggests estimating on the low side."
+   },
+   {
+    "ex": {
+     "title": "A worked example",
+     "rows": [
+      [
+       "Gross monthly income",
+       "4,000"
+      ],
+      [
+       "Home loan payment",
+       "900"
+      ],
+      [
+       "Car loan payment",
+       "300"
+      ],
+      [
+       "Student loan payment",
+       "150"
+      ],
+      [
+       "Credit card minimum payments",
+       "50"
+      ],
+      [
+       "Total monthly debt payments",
+       "1,400"
+      ],
+      [
+       "DTI: 1,400 divided by 4,000",
+       "35%"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "What lenders look at"
+   },
+   {
+    "p": "Different lenders and loan types set different limits, so there is no single magic number. As one example, the CFPB's worksheet suggests homeowners consider keeping all debt payments, mortgage included, at 36 percent of gross income or less, and notes that some lenders go up to 43 percent or higher. For renters, whose rent is left out of this ratio, it suggests 15 to 20 percent or less."
+   },
+   {
+    "p": "Mortgage lenders often look at two versions. Front-end DTI counts only housing costs, such as the mortgage payment, property taxes and home insurance. Back-end DTI counts all monthly debt payments together."
+   },
+   {
+    "h": "DTI and your credit score"
+   },
+   {
+    "p": "These two are easy to mix up, but they measure different things. According to the credit bureau Experian, income is not a factor in credit scores, so your DTI does not change your score directly. Lenders work out your ratio themselves, using the debt payments on your credit report and the income you tell them about."
+   },
+   {
+    "h": "How a ratio comes down"
+   },
+   {
+    "p": "Because DTI is a fraction, it falls when the debt payments shrink or the income grows. Common approaches include:"
+   },
+   {
+    "ul": [
+     "Paying down balances, especially small loans that can be cleared completely",
+     "Avoiding new debt in the months before a big loan application",
+     "Raising income, for example through extra hours or a side job"
+    ]
+   },
+   {
+    "p": "A lower ratio also means more of each paycheck is free for saving and everyday life, whether or not you plan to borrow."
+   },
+   {
+    "tip": "Take 10 minutes today: list every monthly debt payment you have, add them up and divide by your gross monthly pay. Write down the percentage and check it again in three months to see which way it is moving."
+   }
+  ],
+  "quiz": {
+   "q": "Someone earns 5,000 a month before taxes and pays 1,000 a month toward debts. What is their debt-to-income ratio?",
+   "options": [
+    "10%",
+    "20%",
+    "25%",
+    "50%"
+   ],
+   "answer": 1,
+   "why": "1,000 divided by 5,000 is 0.2, which is 20% of gross monthly income."
+  },
+  "tool": {
+   "label": "Loan & interest calculator",
+   "href": "calculators.html#loan"
+  },
+  "sources": [
+   [
+    "CFPB: What is a debt-to-income ratio?",
+    "https://www.consumerfinance.gov/ask-cfpb/what-is-a-debt-to-income-ratio-why-is-the-43-debt-to-income-ratio-important-en-1791/"
+   ],
+   [
+    "CFPB: Debt-to-income calculator (Your Money, Your Goals)",
+    "https://files.consumerfinance.gov/f/documents/cfpb_your-money-your-goals_debt_income_calc_tool_2018-11_ADA.pdf"
+   ],
+   [
+    "Experian: What Is Debt-to-Income Ratio?",
+    "https://www.experian.com/blogs/ask-experian/credit-education/debt-to-income-ratio/"
+   ]
+  ],
+  "pin": "assets/pins/debt-to-income-ratio-explained.jpg"
  }
 ]
