@@ -3706,5 +3706,136 @@
    ]
   ],
   "pin": "assets/pins/what-is-apy-annual-percentage-yield.jpg"
+ },
+ {
+  "slug": "buy-now-pay-later-explained",
+  "level": 3,
+  "order": 8,
+  "category": "Credit & debt",
+  "type": "Lesson",
+  "read": 3,
+  "tint": "#FFD9CC",
+  "date": "2026-12-27",
+  "published": "2026-12-27T18:43:02+00:00",
+  "title": "Buy now, pay later explained: how pay-in-4 plans really work",
+  "description": "Learn how buy now, pay later (BNPL) plans work, where late fees and other risks hide, and what to check before you split a purchase into payments.",
+  "keys": [
+   "Buy now, pay later is a short loan, even when it charges no interest.",
+   "Late fees, bank charges and several plans at once can make it costly.",
+   "Check that every payment fits your budget before you split a purchase."
+  ],
+  "body": [
+   {
+    "p": "At many online checkouts you now see an offer to split the price into a few smaller payments, often with no interest. This is called buy now, pay later, or BNPL. It can feel like a free and easy way to spread out a cost, but it is still borrowing. Knowing how these plans work helps you decide calmly instead of on impulse."
+   },
+   {
+    "h": "How a pay-in-4 plan works"
+   },
+   {
+    "p": "A BNPL plan is a short installment loan, usually from a separate lending company rather than the shop itself. You get the item now and repay the price over a few weeks or months. A very common setup splits the cost into four equal payments: one at checkout, then one every two weeks. Approval often takes only a few minutes, and many providers do not run a full credit check."
+   },
+   {
+    "ex": {
+     "title": "A 200 purchase split into four payments",
+     "rows": [
+      [
+       "At checkout",
+       "50"
+      ],
+      [
+       "After 2 weeks",
+       "50"
+      ],
+      [
+       "After 4 weeks",
+       "50"
+      ],
+      [
+       "After 6 weeks",
+       "50"
+      ],
+      [
+       "Total paid if every payment is on time",
+       "200"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Where the costs and risks hide"
+   },
+   {
+    "p": "No interest does not always mean no cost. One state regulator in the US puts it simply: these plans \"carry the same obligations and risks that loans do.\" Watch for:"
+   },
+   {
+    "ul": [
+     "Late fees: most providers charge a fee when a payment is missed, and fees add up fast.",
+     "Bank charges: if an automatic payment pulls from an account that is short of money, the bank may add its own fee.",
+     "Stacking: it is easy to open several plans with different providers and lose track of what is due when.",
+     "Returns and disputes: sending an item back can be slower or more complicated, and you may still owe payments while you wait.",
+     "Credit reports: depending on the country and provider, on-time payments may not help your credit history, while missed ones can still hurt it."
+    ]
+   },
+   {
+    "h": "Why several small plans can become one big bill"
+   },
+   {
+    "p": "Each plan looks small on its own. Together they can take a large share of your pay. Imagine three plans running at the same time: 50 every two weeks for a jacket, 30 for headphones and 100 for a phone. That is 180 due every two weeks, or about 360 a month, before rent, food or savings."
+   },
+   {
+    "h": "How the rules differ by country"
+   },
+   {
+    "p": "BNPL rules are changing in many places. For example, in the UK, many interest-free BNPL plans have been regulated since July 2026, and lenders must check that a borrower can afford the repayments before lending. In the US, protections depend on the provider and the plan, so reading the terms matters even more."
+   },
+   {
+    "h": "Questions to ask before you click"
+   },
+   {
+    "ol": [
+     "Would I buy this today if I had to pay the full price now?",
+     "Do all the payments fit in my budget, next to any other plans I already have?",
+     "What is the late fee, and when exactly is each payment taken?",
+     "What happens if I return the item?"
+    ]
+   },
+   {
+    "tip": "Take 10 minutes today to list every buy now, pay later plan you have open, with each payment amount and due date. Add them up for the next month and put the dates in your calendar."
+   }
+  ],
+  "quiz": {
+   "q": "You buy something for 200 with a pay-in-4 plan, with payments every two weeks. What is each payment if there is no interest?",
+   "options": [
+    "20",
+    "50",
+    "100",
+    "200"
+   ],
+   "answer": 1,
+   "why": "The 200 price is split into four equal payments, so each one is 200 divided by 4, which is 50."
+  },
+  "tool": {
+   "label": "Budget planner",
+   "href": "calculators.html#budget"
+  },
+  "sources": [
+   [
+    "CFPB: What is a Buy Now, Pay Later (BNPL) loan?",
+    "https://www.consumerfinance.gov/ask-cfpb/what-is-a-buy-now-pay-later-bnpl-loan-en-2119"
+   ],
+   [
+    "CFPB: Should you buy now and pay later?",
+    "https://www.consumerfinance.gov/about-us/blog/should-you-buy-now-and-pay-later"
+   ],
+   [
+    "California DFPI: Buy Now, Pay Later – What Consumers Need to Know",
+    "https://dfpi.ca.gov/news/insights/buy-now-pay-later-what-consumers-need-to-know/"
+   ],
+   [
+    "FCA: Buy Now Pay Later",
+    "https://www.fca.org.uk/consumers/buy-now-pay-later"
+   ]
+  ],
+  "pin": "assets/pins/buy-now-pay-later-explained.jpg"
  }
 ]
