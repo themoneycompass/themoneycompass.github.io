@@ -3435,5 +3435,153 @@
    ]
   ],
   "pin": "assets/pins/what-is-a-dividend.jpg"
+ },
+ {
+  "slug": "how-to-track-your-spending",
+  "level": 1,
+  "order": 8,
+  "category": "Money basics",
+  "type": "Guide",
+  "read": 3,
+  "tint": "#E6E0EE",
+  "date": "2026-12-27",
+  "published": "2026-12-27T08:43:22+00:00",
+  "title": "How to track your spending: a simple one-month method",
+  "description": "Learn how to track your spending for a month, sort costs into simple categories, spot small leaks, and turn what you find into a realistic budget.",
+  "keys": [
+   "Tracking shows where your money really goes, which is often not where you think it goes.",
+   "Record every purchase for two weeks to a month, then total each category weekly.",
+   "Use your real totals to trim low-value wants and build a budget you can keep."
+  ],
+  "body": [
+   {
+    "p": "Most people have a rough idea of what they spend each month, but the real number is often a surprise. A budget built on guesses tends to fall apart within weeks. Tracking your spending fixes that: for a few weeks you simply write down where your money goes, without judging it. Then you look at the totals and decide what, if anything, to change."
+   },
+   {
+    "h": "Why tracking comes before budgeting"
+   },
+   {
+    "p": "A budget is a plan for your money, and a good plan starts from facts. The US Consumer Financial Protection Bureau (CFPB) suggests tracking for at least two weeks, and ideally a whole month, so that both weekly habits and monthly bills show up. Small purchases are the main reason this matters. A snack here and a delivery fee there rarely feel important on their own, yet together they can become one of your biggest categories. Marketing research cited by the CFPB found that nine in ten shoppers often buy things that were not on their list."
+   },
+   {
+    "h": "How to track for one month"
+   },
+   {
+    "ol": [
+     "Pick one place to record everything: a notebook, a simple spreadsheet, or an envelope where you keep every receipt.",
+     "Write down each purchase, including cash, card payments, automatic bills and your share of costs you split with others.",
+     "If a receipt does not say what you bought, add a short note on it.",
+     "At the end of each week, add up what you spent in each category.",
+     "After four or five weeks, add the weekly figures together to get a monthly total for every category."
+    ]
+   },
+   {
+    "h": "Keep your categories simple"
+   },
+   {
+    "p": "You do not need dozens of labels. A short list is easier to keep up, for example: housing and utilities, groceries, transport, phone, eating out, health, debt payments, entertainment and other. Then mark which items are needs or fixed obligations, such as rent and electricity, and which are wants, such as takeaway coffee or an extra streaming service."
+   },
+   {
+    "ex": {
+     "title": "Example: what one month of tracking might show",
+     "rows": [
+      [
+       "Take-home pay",
+       "2,400"
+      ],
+      [
+       "Housing and utilities",
+       "1,000"
+      ],
+      [
+       "Groceries",
+       "350"
+      ],
+      [
+       "Transport",
+       "200"
+      ],
+      [
+       "Eating out and coffee",
+       "260"
+      ],
+      [
+       "Subscriptions (3 services)",
+       "45"
+      ],
+      [
+       "Other small purchases",
+       "180"
+      ],
+      [
+       "Total spent",
+       "2,035"
+      ],
+      [
+       "Left over",
+       "365"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "Here, the person guessed that eating out cost about 100 a month. The tracker shows 260. That single finding is more useful than any general rule, because it comes from their own habits rather than an average."
+   },
+   {
+    "h": "Questions to ask when the month is over"
+   },
+   {
+    "ul": [
+     "Which category was bigger than you expected?",
+     "Which purchases would you not make again?",
+     "Which subscriptions or memberships did you barely use?",
+     "Did any fees appear, such as bank, card or late fees?",
+     "Do you spend differently on weekends than on weekdays?"
+    ]
+   },
+   {
+    "h": "Turn what you learn into a plan"
+   },
+   {
+    "p": "Tracking is not about guilt; it simply gives you a starting point. Use your real category totals to build a budget, pick one or two wants that matter less to you and trim them, and set a weekly limit for small purchases. Compare what you actually spend with your plan at least once a month, and adjust the plan when your life or income changes."
+   },
+   {
+    "tip": "Take 10 minutes today: open your latest bank or card statement, list every subscription and repeating payment you find, and mark each one keep or cancel."
+   }
+  ],
+  "quiz": {
+   "q": "How long does the CFPB suggest tracking your spending to get a clear picture?",
+   "options": [
+    "One day",
+    "At least two weeks, ideally a full month",
+    "Exactly one year",
+    "Only on weekends"
+   ],
+   "answer": 1,
+   "why": "Two weeks to a month captures both weekly habits and monthly bills, so your totals reflect real spending."
+  },
+  "tool": {
+   "label": "Budget planner",
+   "href": "calculators.html#budget"
+  },
+  "sources": [
+   [
+    "Consumer Financial Protection Bureau: Track your spending with this easy tool",
+    "https://www.consumerfinance.gov/about-us/blog/track-your-spending-with-this-easy-tool"
+   ],
+   [
+    "Consumer Financial Protection Bureau: Managing your spending to achieve your goals",
+    "https://www.consumerfinance.gov/about-us/blog/managing-your-spending-achieve-your-goals"
+   ],
+   [
+    "Consumer Financial Protection Bureau: Spending tracker (Your Money, Your Goals)",
+    "https://files.consumerfinance.gov/f/documents/cfpb_spending-tracker_tool_2021-08.pdf"
+   ],
+   [
+    "Consumer Financial Protection Bureau: Consumer tips for managing spending",
+    "https://files.consumerfinance.gov/f/documents/201702_cfpb_Consumer-Tips-on-Managing-Spending.pdf"
+   ]
+  ],
+  "pin": "assets/pins/how-to-track-your-spending.jpg"
  }
 ]
