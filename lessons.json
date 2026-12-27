@@ -3583,5 +3583,128 @@
    ]
   ],
   "pin": "assets/pins/how-to-track-your-spending.jpg"
+ },
+ {
+  "slug": "what-is-apy-annual-percentage-yield",
+  "level": 2,
+  "order": 8,
+  "category": "Saving",
+  "type": "Explainer",
+  "read": 3,
+  "tint": "#CDEEE2",
+  "date": "2026-12-27",
+  "published": "2026-12-27T12:42:50+00:00",
+  "title": "What is APY? How to compare interest on savings accounts",
+  "description": "Learn what APY (annual percentage yield) means, how compounding makes it differ from the interest rate, and how to compare savings accounts fairly.",
+  "keys": [
+   "APY shows the total interest a deposit earns in one year, including compounding.",
+   "The more often interest is added, the higher the APY at the same rate.",
+   "Compare APYs side by side, then check fees, conditions and rate changes."
+  ],
+  "body": [
+   {
+    "p": "When you look at savings accounts, you often see two numbers: an interest rate and something called APY. They look almost the same, but they measure slightly different things. Knowing the difference helps you compare accounts fairly and understand how much your savings can really earn."
+   },
+   {
+    "h": "What APY means"
+   },
+   {
+    "p": "APY stands for annual percentage yield. It shows the total interest a deposit earns over one year, including interest earned on interest that was already added to the balance. The plain interest rate does not include that compounding effect. So APY is the more complete number: it tells you what the account actually pays over a full year."
+   },
+   {
+    "p": "APY rests on two simple assumptions: the rate stays the same for the whole year, and no money is added or taken out. Real life rarely matches that exactly, so think of APY as a fair yardstick for comparison, not a promise."
+   },
+   {
+    "h": "Why compounding changes the number"
+   },
+   {
+    "p": "Banks add interest to your balance on a schedule, for example once a year, every quarter, every month or every day. Each time interest is added, the next round of interest is calculated on a slightly bigger balance. The more often this happens, the higher the APY, even when the interest rate is the same."
+   },
+   {
+    "ex": {
+     "title": "10,000 saved for one year at a 3% interest rate",
+     "rows": [
+      [
+       "Interest added once a year",
+       "about 300 (APY 3.00%)"
+      ],
+      [
+       "Interest added every quarter",
+       "about 303 (APY 3.03%)"
+      ],
+      [
+       "Interest added every month",
+       "about 304 (APY 3.04%)"
+      ],
+      [
+       "Interest added every day",
+       "about 305 (APY 3.05%)"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "The differences are small on one year, but they show why APY, not the bare rate, is the number to line up side by side."
+   },
+   {
+    "h": "How APY helps you compare accounts"
+   },
+   {
+    "p": "In the US, a law called the Truth in Savings Act requires banks to show both the interest rate and the APY, and advertised rates must be stated as an APY. The goal, in the regulator's words, is to help consumers \"make informed decisions about their accounts.\" Many other countries have similar disclosure rules, sometimes under other names, such as an annual equivalent rate."
+   },
+   {
+    "h": "What APY does not tell you"
+   },
+   {
+    "ul": [
+     "Fees: a monthly fee can wipe out the extra interest from a higher APY.",
+     "Rate changes: most savings accounts have a variable APY that can move up or down, while many term deposits lock in a fixed APY.",
+     "Conditions: some accounts need a minimum balance, or pay the advertised APY only up to a certain amount.",
+     "Inflation and taxes: the real value of your interest depends on rising prices and, in many countries, interest is taxed as income."
+    ]
+   },
+   {
+    "p": "For example, an account paying 3.10% APY with a fee of 5 a month earns about 310 on 10,000 over a year, but the fees cost 60, leaving about 250. A no-fee account at 3.04% APY would leave about 304."
+   },
+   {
+    "tip": "Open your savings account details or app today and find three things: the APY, how often interest is added, and any monthly fees. Write them down so you can compare them with other options later."
+   },
+   {
+    "h": "The bottom line"
+   },
+   {
+    "p": "APY turns the interest rate and the compounding schedule into one yearly figure, which makes accounts easier to compare. Use it as your starting point, then check fees, conditions and whether the rate can change before deciding where your savings belong."
+   }
+  ],
+  "quiz": {
+   "q": "Two savings accounts both have a 3% interest rate. One adds interest every month, the other once a year. Which has the higher APY?",
+   "options": [
+    "The one that adds interest once a year",
+    "The one that adds interest every month",
+    "They have exactly the same APY",
+    "APY does not depend on compounding"
+   ],
+   "answer": 1,
+   "why": "Adding interest monthly means later interest is earned on a bigger balance, so the APY is slightly higher (about 3.04% vs 3.00%)."
+  },
+  "tool": {
+   "label": "Compound growth calculator",
+   "href": "calculators.html#growth"
+  },
+  "sources": [
+   [
+    "FDIC: Consumer Compliance Examination Manual, Truth in Savings (Regulation DD)",
+    "https://www.fdic.gov/consumer-compliance-examination-manual/vi-3-truth-savings"
+   ],
+   [
+    "Citi: What Is APY and How Does It Work?",
+    "https://www.citi.com/banking/personal-banking-guide/basic-finance/apr-vs-apy"
+   ],
+   [
+    "U.S. Bank: What is APY?",
+    "https://www.usbank.com/financial-education/save/what-is-apy.html"
+   ]
+  ],
+  "pin": "assets/pins/what-is-apy-annual-percentage-yield.jpg"
  }
 ]
