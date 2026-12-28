@@ -4343,5 +4343,122 @@
    ]
   ],
   "pin": "assets/pins/fixed-vs-variable-interest-rates.jpg"
+ },
+ {
+  "slug": "bull-vs-bear-market-explained",
+  "level": 4,
+  "order": 9,
+  "category": "Investing",
+  "type": "Explainer",
+  "read": 3,
+  "tint": "#E6E0EE",
+  "date": "2026-12-28",
+  "published": "2026-12-28T21:42:32+00:00",
+  "title": "Bull vs. bear market: what the terms mean for beginners",
+  "description": "Learn what bull markets, bear markets and corrections are, how the 20% rule works, and what history shows about how long each phase lasts.",
+  "keys": [
+   "A bear market usually means a broad index has fallen 20% or more from its recent high.",
+   "A bull market is a long stretch of rising prices; a 10% dip is called a correction.",
+   "Bull markets have historically lasted longer than bear markets, but nobody can predict turns."
+  ],
+  "body": [
+   {
+    "p": "Turn on the news and you may hear that markets are in a bull run, or that a bear market has arrived. These two animal names are simply shorthand for the direction prices have been moving over a long stretch. Knowing what they mean helps you read financial headlines calmly and understand why investing is described as a long-term activity."
+   },
+   {
+    "h": "What a bear market is"
+   },
+   {
+    "p": "A bear market is a period when share prices keep falling and investors feel gloomy about the future. The usual rule of thumb is a drop of 20% or more in a broad market index, measured from its most recent high. The US Securities and Exchange Commission's investor site adds that the fall generally lasts at least two months. A bear market is not the same as a recession, which is a slowdown in the whole economy, although the two sometimes happen together."
+   },
+   {
+    "h": "What a bull market is"
+   },
+   {
+    "p": "A bull market is the opposite: a long period of rising prices and confident investors. There is no single official threshold. Some sources count a bull market once an index climbs about 20% from a recent low after a bear market. Bull markets can run for years, with smaller dips along the way."
+   },
+   {
+    "h": "Corrections: the smaller dips"
+   },
+   {
+    "p": "Not every fall becomes a bear market. A drop of around 10% from a recent peak is often called a correction. Corrections are fairly common, and many of them recover without ever reaching the 20% mark."
+   },
+   {
+    "ex": {
+     "title": "Example: an index fund worth 10,000",
+     "rows": [
+      [
+       "Fall of 10% (a correction)",
+       "value drops to 9,000"
+      ],
+      [
+       "Fall of 20% (a bear market)",
+       "value drops to 8,000"
+      ],
+      [
+       "Gain needed to get from 8,000 back to 10,000",
+       "25%"
+      ],
+      [
+       "Gain needed after a 50% fall (to 5,000)",
+       "100%"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "The example shows why big falls hurt: once a value has dropped, it needs a larger percentage gain just to return to where it started."
+   },
+   {
+    "h": "What history shows"
+   },
+   {
+    "p": "Looking back at US stocks, bull markets have tended to last much longer than bear markets. Fidelity counts 26 bear markets and 26 bull markets since 1872, with a median bear market of 19 months and a median bull market of 42 months. U.S. Bank's research, covering 1919 to 2025, puts the average bear market loss at 36%. Past patterns are useful context, but they never guarantee what will happen next, and nobody can reliably predict when one phase will end."
+   },
+   {
+    "h": "Why this matters for beginners"
+   },
+   {
+    "ul": [
+     "Ups and downs are a normal part of investing in shares, not a sign that something is broken.",
+     "Money needed in the next few years is exposed to these swings if it sits in shares, which is why many people keep it in savings instead.",
+     "Investor education sources often warn that fear during falls can lead to selling at low prices.",
+     "Spreading money across different types of investments can soften the effect of a fall in any one of them."
+    ]
+   },
+   {
+    "tip": "Take 10 minutes today to look up a long-term chart of a broad stock index, such as one covering your country's largest companies. Find one big fall and note how long it took to recover."
+   }
+  ],
+  "quiz": {
+   "q": "A broad stock index falls from 5,000 to 3,900. What is this move usually called?",
+   "options": [
+    "A correction",
+    "A bear market",
+    "A bull market",
+    "A recession"
+   ],
+   "answer": 1,
+   "why": "The fall is 22% from the high, which passes the usual 20% bear market threshold."
+  },
+  "tool": {
+   "label": "Compound growth calculator",
+   "href": "calculators.html#growth"
+  },
+  "sources": [
+   [
+    "Investor.gov (SEC): Bear market",
+    "https://www.investor.gov/glossary/glossary_terms/bear-market"
+   ],
+   [
+    "Fidelity: Bear vs. bull market",
+    "https://www.fidelity.com/learning-center/smart-money/bear-vs-bull-market"
+   ],
+   [
+    "U.S. Bank: Bull market to bear market",
+    "https://www.usbank.com/investing/financial-perspectives/investing-insights/bull-market-to-bear-market.html"
+   ]
+  ],
+  "pin": "assets/pins/bull-vs-bear-market-explained.jpg"
  }
 ]
