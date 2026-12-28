@@ -3958,5 +3958,136 @@
    ]
   ],
   "pin": "assets/pins/bond-yields-explained.jpg"
+ },
+ {
+  "slug": "what-is-an-overdraft-fees-explained",
+  "level": 1,
+  "order": 9,
+  "category": "Money basics",
+  "type": "Lesson",
+  "read": 3,
+  "tint": "#FFE9A8",
+  "date": "2026-12-28",
+  "published": "2026-12-28T08:42:55+00:00",
+  "title": "What is an overdraft? How overdraft fees work and how to avoid them",
+  "description": "Learn what an overdraft is, how overdraft and NSF fees work, the difference between overdraft coverage and protection, and simple ways to avoid fees.",
+  "keys": [
+   "An overdraft happens when a payment is bigger than your balance, and banks often charge a fee for it.",
+   "Overdraft coverage uses the bank's money for a fee; overdraft protection uses your own savings or credit.",
+   "Low-balance alerts, a small buffer and a linked savings account help you avoid costly overdrafts."
+  ],
+  "body": [
+   {
+    "p": "An overdraft happens when you spend or withdraw more money than you have in your bank account, so your balance drops below zero. It can be a card payment at a shop, a bill that leaves automatically, or a cash withdrawal. Banks handle this in different ways, and several of those ways cost money. Knowing your options helps you avoid paying big fees for a small slip."
+   },
+   {
+    "h": "What happens when your balance goes below zero"
+   },
+   {
+    "p": "When a payment arrives and there is not enough money to cover it, the bank has two basic choices. It can pay the transaction anyway and expect you to pay it back, often adding an overdraft fee. Or it can refuse the payment. A refused payment can also cost you: the bank may charge a non-sufficient funds (NSF) fee, and the company you were paying may add its own returned-payment or late fee."
+   },
+   {
+    "h": "Overdraft coverage vs. overdraft protection"
+   },
+   {
+    "p": "The two names sound alike but work differently."
+   },
+   {
+    "ul": [
+     "Overdraft coverage: the bank fills the gap with its own money and usually charges a fee each time.",
+     "Overdraft protection: the gap is filled from your own linked savings account, or from a credit card or credit line you already have."
+    ]
+   },
+   {
+    "p": "A transfer from linked savings may carry a small fee, which is usually lower than an overdraft fee. Covering the gap with a credit card or credit line is a loan, so interest can start right away. Banks also set limits on how much they will cover, so protection is a safety net, not a guarantee."
+   },
+   {
+    "h": "How small purchases become expensive"
+   },
+   {
+    "p": "Overdraft fees are usually charged per transaction. The US Consumer Financial Protection Bureau notes that many banks and credit unions charge 30 or more each time, and several fees can land on the same day. Some banks add another fee if the balance is not brought back above zero within a few days."
+   },
+   {
+    "ex": {
+     "title": "Three small card payments with 20 in the account",
+     "rows": [
+      [
+       "Balance before spending",
+       "20"
+      ],
+      [
+       "Lunch: 15",
+       "Balance 5"
+      ],
+      [
+       "Coffee: 6",
+       "Balance -1, overdraft fee 30"
+      ],
+      [
+       "Bus ticket: 10",
+       "Balance -11, overdraft fee 30"
+      ],
+      [
+       "Total you now owe the bank",
+       "71"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "In this example, the three purchases cost 31, but going just 11 below zero added 60 in fees."
+   },
+   {
+    "h": "Your choices, using the US as an example"
+   },
+   {
+    "p": "Rules differ by country. In the US, a bank cannot charge an overdraft fee on everyday debit card purchases or ATM withdrawals unless you have opted in. If you have not opted in, those payments are usually just declined. Checks and automatic bill payments are different: the bank may still charge a fee on them, although some banks let you opt out of those too. You can change your choice at any time by telling your bank."
+   },
+   {
+    "h": "Simple ways to avoid overdrafts"
+   },
+   {
+    "ul": [
+     "Turn on low-balance alerts in your banking app.",
+     "Keep a small buffer in your checking account and treat it as zero.",
+     "Link a savings account as a backup, and check what each transfer costs.",
+     "Note the dates automatic bills leave, and make sure your pay arrives first.",
+     "Ask your bank which overdraft options you are signed up for."
+    ]
+   },
+   {
+    "tip": "Take 10 minutes today: look up your bank's overdraft fee and NSF fee, check whether you have opted in to overdraft coverage, and set a low-balance alert."
+   }
+  ],
+  "quiz": {
+   "q": "In the US, what usually happens to a debit card purchase that would overdraw your account if you have not opted in to overdraft coverage?",
+   "options": [
+    "The bank pays it and charges an overdraft fee",
+    "The purchase is usually declined",
+    "The bank closes your account the same day",
+    "The amount is added to your savings goal"
+   ],
+   "answer": 1,
+   "why": "Without your opt-in, US banks cannot charge overdraft fees on debit card and ATM transactions, so those payments are usually declined."
+  },
+  "tool": {
+   "label": "Budget planner",
+   "href": "calculators.html#budget"
+  },
+  "sources": [
+   [
+    "Consumer Financial Protection Bureau: Know your overdraft options",
+    "https://www.consumerfinance.gov/consumer-tools/bank-accounts/know-your-overdraft-options/"
+   ],
+   [
+    "Consumer Financial Protection Bureau: What can I do if my bank charged me a fee for overdrawing my account?",
+    "https://www.consumerfinance.gov/ask-cfpb/what-is-an-overdraft-fee-en-1037/"
+   ],
+   [
+    "TD Bank: What Is Overdraft Protection?",
+    "https://www.td.com/us/en/personal-banking/learning/money-management/what-is-overdraft-protection"
+   ]
+  ],
+  "pin": "assets/pins/what-is-an-overdraft-fees-explained.jpg"
  }
 ]
