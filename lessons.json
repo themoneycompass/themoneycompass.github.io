@@ -4216,5 +4216,132 @@
    ]
   ],
   "pin": "assets/pins/rule-of-72-how-fast-money-doubles.jpg"
+ },
+ {
+  "slug": "fixed-vs-variable-interest-rates",
+  "level": 3,
+  "order": 9,
+  "category": "Credit & debt",
+  "type": "Lesson",
+  "read": 3,
+  "tint": "#CDEEE2",
+  "date": "2026-12-28",
+  "published": "2026-12-28T18:42:42+00:00",
+  "title": "Fixed vs. variable interest rates: how each affects your loan",
+  "description": "Learn the difference between fixed and variable interest rates on loans, how index, margin and rate caps work, and what to ask before you borrow.",
+  "keys": [
+   "A fixed rate stays the same for the whole loan, so payments are predictable.",
+   "A variable rate follows an index plus a margin, so payments can rise or fall.",
+   "Rate caps limit how far a variable rate can move; always ask for the worst-case payment."
+  ],
+  "body": [
+   {
+    "p": "When you borrow money, the interest rate decides how much the loan really costs. But there is a second question that matters just as much: can that rate change after you sign? Some loans lock the rate in for good, while others let it move up or down over time. Knowing the difference helps you read a loan offer and understand how your payments could change."
+   },
+   {
+    "h": "What a fixed rate means"
+   },
+   {
+    "p": "With a fixed rate, the interest rate is set when you take the loan and normally stays the same until it is paid off. Because the rate does not move, the monthly payment and the total interest are known from day one, which makes budgeting simpler. The trade-off is that if market rates fall later, a fixed-rate borrower keeps paying the original rate. In the US, mortgages and car loans often come with fixed rates."
+   },
+   {
+    "h": "What a variable rate means"
+   },
+   {
+    "p": "A variable rate, also called an adjustable rate, can rise or fall during the loan. It is usually tied to a benchmark called an index, such as the prime rate, which moves with general market conditions. The lender adds a fixed number of percentage points, called the margin. The US Consumer Financial Protection Bureau sums it up simply: index plus margin gives your interest rate. Credit cards, home equity lines of credit and many private student loans commonly use variable rates."
+   },
+   {
+    "p": "Some variable loans start with a lower introductory rate for the first few years, then begin adjusting. Many also have caps that limit how much the rate can change at each adjustment and over the whole life of the loan."
+   },
+   {
+    "ex": {
+     "title": "Example: a 20,000 loan repaid over 5 years",
+     "rows": [
+      [
+       "Index 4% + margin 2%",
+       "rate of 6%"
+      ],
+      [
+       "Monthly payment at 6%",
+       "about 387"
+      ],
+      [
+       "If the index rises 2 points (rate 8%)",
+       "about 406 a month"
+      ],
+      [
+       "If the index falls 2 points (rate 4%)",
+       "about 368 a month"
+      ],
+      [
+       "With a 5-point lifetime cap, the worst case (11%)",
+       "about 435 a month"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "These payments show what each rate would mean for the full five years. In real life, a variable payment changes only when the rate is reset, but the example shows how much room there is for the bill to move."
+   },
+   {
+    "h": "How the two compare"
+   },
+   {
+    "ul": [
+     "Predictability: a fixed rate keeps payments steady; a variable rate can make them go up or down.",
+     "Starting cost: variable rates sometimes begin lower than fixed rates on similar loans.",
+     "Time: the longer the loan, the more time a variable rate has to rise, so the risk grows with the term.",
+     "Falling rates: a variable rate can drop with the market, while a fixed rate stays where it was."
+    ]
+   },
+   {
+    "h": "Questions to ask before you borrow"
+   },
+   {
+    "ol": [
+     "Is the rate fixed or variable, and if variable, which index is it tied to?",
+     "What is the margin, and how often can the rate change?",
+     "Are there caps, and what is the highest payment I could ever owe?",
+     "Could I still afford the payment if the rate went up by a few points?"
+    ]
+   },
+   {
+    "tip": "Take 10 minutes today to open the statement or contract of one loan or credit card you have. Find the words fixed or variable next to the rate, and write down which one it is."
+   }
+  ],
+  "quiz": {
+   "q": "A variable-rate loan uses an index of 3% and a margin of 2.5%. What is the interest rate?",
+   "options": [
+    "2.5%",
+    "3%",
+    "5.5%",
+    "7.5%"
+   ],
+   "answer": 2,
+   "why": "A variable rate is the index plus the margin, so 3% + 2.5% = 5.5%."
+  },
+  "tool": {
+   "label": "Loan & interest calculator",
+   "href": "calculators.html#loan"
+  },
+  "sources": [
+   [
+    "Consumer Financial Protection Bureau: What is the difference between fixed- and variable-rate auto financing?",
+    "https://consumerfinance.gov/askcfpb/757/what-difference-between-fixed-and-variable-rate-financing.html"
+   ],
+   [
+    "Consumer Financial Protection Bureau: For an adjustable-rate mortgage (ARM), what are the index and margin, and how do they work?",
+    "https://www.consumerfinance.gov/ask-cfpb/for-an-adjustable-rate-mortgage-arm-what-are-the-index-and-margin-and-how-do-they-work-en-1949"
+   ],
+   [
+    "Consumer Financial Protection Bureau: What are rate caps with an adjustable-rate mortgage (ARM), and how do they work?",
+    "https://www.consumerfinance.gov/ask-cfpb/what-is-a-rate-cap-en-1951/"
+   ],
+   [
+    "Capital One: Variable vs. fixed interest rates: What's the difference?",
+    "https://www.capitalone.com/learn-grow/money-management/fixed-vs-variable-apr/"
+   ]
+  ],
+  "pin": "assets/pins/fixed-vs-variable-interest-rates.jpg"
  }
 ]
