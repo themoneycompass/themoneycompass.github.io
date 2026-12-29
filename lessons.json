@@ -4869,5 +4869,137 @@
    ]
   ],
   "pin": "assets/pins/credit-card-minimum-payment-explained.jpg"
+ },
+ {
+  "slug": "what-is-an-etf-exchange-traded-fund",
+  "level": 4,
+  "order": 10,
+  "category": "Investing",
+  "type": "Lesson",
+  "read": 3,
+  "tint": "#FFE9A8",
+  "date": "2026-12-29",
+  "published": "2026-12-29T21:43:20+00:00",
+  "title": "What is an ETF? Exchange-traded funds explained for beginners",
+  "description": "Learn what an ETF (exchange-traded fund) is, how it trades compared with a mutual fund, and which costs and risks beginners should check first.",
+  "keys": [
+   "An ETF is a fund holding a basket of assets, and its shares trade on a stock exchange all day.",
+   "Mutual funds trade once a day at NAV, while ETF prices can sit slightly above or below it.",
+   "Before comparing ETFs, check what each one holds, its expense ratio, trading costs and bid-ask spread."
+  ],
+  "body": [
+   {
+    "p": "When you start learning about investing, three letters keep coming up: ETF, short for exchange-traded fund. An ETF lets you own a small slice of many investments at once, and its shares are bought and sold on a stock exchange, much like a company's shares. This lesson explains how ETFs work, how they differ from mutual funds, and which costs and risks to look at."
+   },
+   {
+    "h": "What an ETF is"
+   },
+   {
+    "p": "An ETF pools money from many investors to hold a basket of assets, such as stocks or bonds. Each ETF share stands for a small part of that basket: if the fund holds 500 companies, one share gives you a tiny piece of all 500."
+   },
+   {
+    "p": "Many ETFs are index funds that try to match a market index, before fees, rather than beat it. Others are actively managed, so results depend on a manager's choices."
+   },
+   {
+    "h": "How ETFs trade, compared with mutual funds"
+   },
+   {
+    "p": "A mutual fund is also a pooled basket, but every order placed that day gets one price, worked out after the close of business. That price is the net asset value, or NAV: what the fund owns, minus its debts, divided by the number of shares."
+   },
+   {
+    "p": "ETF shares trade on an exchange throughout the day, usually through a brokerage account, so the price can change minute by minute. The fund still calculates its NAV daily, but the market price can sit slightly above it (a premium) or below it (a discount)."
+   },
+   {
+    "ex": {
+     "title": "Example: one ETF share on a single day",
+     "rows": [
+      [
+       "Value of everything the fund holds",
+       "10,000,000"
+      ],
+      [
+       "Shares in issue",
+       "200,000"
+      ],
+      [
+       "NAV per share",
+       "10,000,000 / 200,000 = 50"
+      ],
+      [
+       "Market price at 11 a.m.",
+       "50.10 (a small premium)"
+      ],
+      [
+       "Market price at 2 p.m.",
+       "49.95 (a small discount)"
+      ],
+      [
+       "Assumptions",
+       "Made-up round numbers, for illustration only"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "The costs to check"
+   },
+   {
+    "ul": [
+     "Expense ratio: a yearly fee shown as a percentage of what you invest, taken from the fund's assets, so you never see a bill.",
+     "Trading costs: some platforms charge a commission each time you buy or sell; others do not.",
+     "Bid-ask spread: the gap between what buyers offer and what sellers ask. It can be near zero for busy funds and wider for others."
+    ]
+   },
+   {
+    "p": "The SEC's investor education site notes that small fee differences can grow into large gaps in returns over the years."
+   },
+   {
+    "h": "Risks to understand"
+   },
+   {
+    "p": "An ETF is not a savings account. Its value moves with the investments inside it, and you can lose money. In the US, for example, ETFs are not insured or guaranteed by any government agency. Also keep in mind:"
+   },
+   {
+    "ul": [
+     "A fund focused on one industry, country or company is far less diversified than a broad one.",
+     "Several ETFs holding the same companies add less variety than it seems.",
+     "Leveraged and inverse ETFs aim for a multiple, or the opposite, of an index's move over a short period, often one day, and are generally not meant to be held long.",
+     "Exchange-traded notes sound similar but are debts of a bank, not baskets of assets."
+    ]
+   },
+   {
+    "tip": "Take 10 minutes today: pick any ETF you have heard of and open its fact sheet on the fund company's website. Note what index or strategy it follows, how many holdings it has, and its expense ratio. Repeat for a second fund to see how much they differ."
+   }
+  ],
+  "quiz": {
+   "q": "How does buying an ETF share differ from buying a mutual fund share?",
+   "options": [
+    "ETF shares always trade at exactly the fund's NAV",
+    "ETF shares trade on an exchange during the day at market prices that can differ from the NAV",
+    "ETF shares can only be bought once a year",
+    "Mutual fund shares change price every second on a stock exchange"
+   ],
+   "answer": 1,
+   "why": "ETF shares trade on an exchange all day at market prices, while mutual fund orders get the NAV worked out at the end of the day."
+  },
+  "tool": {
+   "label": "Compound growth calculator",
+   "href": "calculators.html#growth"
+  },
+  "sources": [
+   [
+    "Investor.gov (SEC): Exchange-Traded Funds (ETFs)",
+    "https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-2"
+   ],
+   [
+    "Investor.gov (SEC): Characteristics of Mutual Funds and Exchange-Traded Funds (ETFs)",
+    "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/characteristics-mutual-funds-exchange-traded-funds"
+   ],
+   [
+    "FINRA: Exchange-Traded Funds and Products",
+    "https://www.finra.org/investors/investing/investment-products/exchange-traded-funds-and-products"
+   ]
+  ],
+  "pin": "assets/pins/what-is-an-etf-exchange-traded-fund.jpg"
  }
 ]
