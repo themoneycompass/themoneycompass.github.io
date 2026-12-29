@@ -4738,5 +4738,136 @@
    ]
   ],
   "pin": "assets/pins/how-to-set-a-savings-goal-smart.jpg"
+ },
+ {
+  "slug": "credit-card-minimum-payment-explained",
+  "level": 3,
+  "order": 10,
+  "category": "Credit & debt",
+  "type": "Lesson",
+  "read": 3,
+  "tint": "#E6E0EE",
+  "date": "2026-12-29",
+  "published": "2026-12-29T18:43:26+00:00",
+  "title": "Paying only the minimum on a credit card: what it really costs",
+  "description": "Learn how credit card minimum payments are worked out, why paying only the minimum can take years, and simple ways to pay off a card balance faster.",
+  "keys": [
+   "The minimum payment avoids late fees, but interest keeps building on the rest of the balance.",
+   "Paying only the minimum can stretch a card balance over many years and add a lot of interest.",
+   "A fixed payment above the minimum, kept steady as the balance falls, clears debt much faster."
+  ],
+  "body": [
+   {
+    "p": "Your credit card statement shows two different numbers: the full balance and a much smaller minimum payment. Paying the minimum keeps your account in good standing, but it is the slowest and most expensive way to clear what you owe. Many people notice this in January, when the bills for holiday spending arrive."
+   },
+   {
+    "h": "What the minimum payment is"
+   },
+   {
+    "p": "The minimum payment is the smallest amount you must pay by the due date to avoid a late fee. Card issuers work it out with a formula set in your card agreement. Common methods include:"
+   },
+   {
+    "ul": [
+     "A small percentage of the balance, often between 1% and 3%.",
+     "A fixed amount, such as 25 or 35, used when the percentage would be smaller.",
+     "The month's interest and fees, plus a small percentage of the balance."
+    ]
+   },
+   {
+    "p": "If your balance is lower than the fixed amount, the minimum is usually the whole balance. Because the minimum is tied to the balance, it shrinks as you pay the card down."
+   },
+   {
+    "h": "Why paying only the minimum takes so long"
+   },
+   {
+    "p": "A large part of each minimum payment goes to interest, so only a small slice reduces what you owe. And as the balance falls, the minimum falls with it, which slows repayment even more. The result can be a debt that lasts for years."
+   },
+   {
+    "ex": {
+     "title": "Example: a 2,000 card balance at 20% APR",
+     "rows": [
+      [
+       "Minimum formula",
+       "Interest + 1% of the balance, at least 25"
+      ],
+      [
+       "First minimum payment",
+       "About 53, of which about 33 is interest"
+      ],
+      [
+       "Paying only the minimum",
+       "About 11 years and about 2,300 in interest"
+      ],
+      [
+       "Paying a fixed 100 a month",
+       "About 2 years and about 450 in interest"
+      ],
+      [
+       "Assumptions",
+       "No new purchases, interest worked out monthly (simplified)"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "In this example, the minimum-only path costs more in interest than the 2,000 that was borrowed. Real figures depend on your card's rate and formula, but the pattern is the same."
+   },
+   {
+    "h": "Read the payoff box on your statement"
+   },
+   {
+    "p": "Some countries require statements to show what minimum payments really cost. In the US, for example, card statements must say how long it would take to clear the current balance by paying only the minimum, and how much you would need to pay each month to clear it in 36 months. These figures ignore new purchases, so if you keep using the card, payoff takes longer."
+   },
+   {
+    "h": "Never pay less than the minimum"
+   },
+   {
+    "p": "Missing the minimum is worse than paying only the minimum. It can bring a late fee and a higher penalty interest rate, end a low introductory rate, and be reported to credit bureaus, which can lower your credit score. An automatic payment for at least the minimum is a simple safety net."
+   },
+   {
+    "h": "Ways to pay a balance down faster"
+   },
+   {
+    "ul": [
+     "Pay the full statement balance when you can, which usually means no interest on purchases.",
+     "If you cannot, choose a fixed amount above the minimum and keep paying it even as the minimum falls.",
+     "Stop adding new purchases to a card you are trying to clear.",
+     "With several cards, a method such as the debt snowball or avalanche can help you pick an order."
+    ]
+   },
+   {
+    "tip": "Take 10 minutes today: open your latest card statement, look for the payoff information or minimum payment warning, and note how long minimum-only payments would take. Then pick a fixed monthly amount you could pay instead."
+   }
+  ],
+  "quiz": {
+   "q": "Why does paying only the minimum take so long to clear a card balance?",
+   "options": [
+    "Card companies do not count minimum payments toward the balance",
+    "Much of each payment goes to interest, and the minimum shrinks as the balance falls",
+    "The minimum payment gets bigger every month",
+    "Interest is only charged on new purchases"
+   ],
+   "answer": 1,
+   "why": "Interest takes a large share of each small payment, and a falling minimum means less goes toward the debt over time."
+  },
+  "tool": {
+   "label": "Loan & interest calculator",
+   "href": "calculators.html#loan"
+  },
+  "sources": [
+   [
+    "Consumer Financial Protection Bureau: What is the three-year payment information on a credit card statement?",
+    "https://www.consumerfinance.gov/ask-cfpb/what-is-the-three-year-payment-information-on-a-credit-card-statement-en-36/"
+   ],
+   [
+    "Chase: How to calculate your minimum credit card payment",
+    "https://www.chase.com/personal/credit-cards/education/basics/how-to-calculate-your-minimum-credit-card-payment"
+   ],
+   [
+    "Citi: How credit card minimum payments work",
+    "https://citi.com/credit-cards/understanding-credit-cards/how-do-credit-card-minimum-payments-work"
+   ]
+  ],
+  "pin": "assets/pins/credit-card-minimum-payment-explained.jpg"
  }
 ]
