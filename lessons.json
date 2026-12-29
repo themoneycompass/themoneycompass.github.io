@@ -4604,5 +4604,139 @@
    ]
   ],
   "pin": "assets/pins/what-is-net-worth-how-to-calculate.jpg"
+ },
+ {
+  "slug": "how-to-set-a-savings-goal-smart",
+  "level": 2,
+  "order": 10,
+  "category": "Saving",
+  "type": "Guide",
+  "read": 3,
+  "tint": "#FFD9CC",
+  "date": "2026-12-29",
+  "published": "2026-12-29T12:42:26+00:00",
+  "title": "How to set a savings goal you can reach: the SMART method",
+  "description": "Learn how to turn \"save more\" into a clear savings goal with the SMART method, work out a monthly amount, and build habits that keep you on track.",
+  "keys": [
+   "A good savings goal has a clear purpose, an amount and a deadline.",
+   "Divide the amount still needed by the months left to get your monthly target.",
+   "Automatic transfers and a separate account make the goal easier to reach."
+  ],
+  "body": [
+   {
+    "p": "\"Save more\" is a wish, not a plan. It is hard to know if you are on track, and easy to give up when nothing seems to move. A clear savings goal turns that wish into a number, a date and a small step you repeat. This guide shows a simple way to set one."
+   },
+   {
+    "h": "Why a vague goal rarely works"
+   },
+   {
+    "p": "When a goal has no amount and no deadline, every purchase can feel fine, and there is no moment when you know you have succeeded. A goal with a target and a date gives you a monthly figure to aim for. It also makes trade-offs visible: if you want to reach the target on time, you may need to skip some other spending along the way."
+   },
+   {
+    "h": "Make your goal SMART"
+   },
+   {
+    "p": "Many money educators use the SMART checklist. Run your goal through each letter:"
+   },
+   {
+    "ul": [
+     "Specific: say exactly what the money is for, such as a laptop, a course or a car repair fund.",
+     "Measurable: put a number on it, so you can see how close you are.",
+     "Attainable: break the total into a monthly or weekly amount that fits your budget.",
+     "Relevant: check that the goal matters to you, not just to friends or adverts.",
+     "Time-bound: pick an end date, so you know how many months you have."
+    ]
+   },
+   {
+    "h": "Turn the goal into a monthly amount"
+   },
+   {
+    "p": "The basic sum is simple: take the amount you still need and divide it by the number of months until your deadline. If the result is too high for your budget, you have three levers: give yourself more time, lower the target, or find extra money to put in."
+   },
+   {
+    "ex": {
+     "title": "Example: saving for a laptop",
+     "rows": [
+      [
+       "Goal",
+       "1,800 for a new laptop"
+      ],
+      [
+       "Already saved",
+       "300"
+      ],
+      [
+       "Still needed",
+       "1,500"
+      ],
+      [
+       "Time to deadline",
+       "12 months"
+      ],
+      [
+       "Monthly amount",
+       "1,500 / 12 = 125 a month"
+      ],
+      [
+       "If 125 is too much",
+       "Stretch to 15 months: 100 a month"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Short-term and long-term goals"
+   },
+   {
+    "p": "Goals come in different sizes. A short-term goal might be a trip or a phone in the next few months. A long-term goal, like a home deposit or retirement, can take many years. Short-term savings usually belong somewhere safe and easy to reach, such as a savings account. Long-term goals often need a bigger plan, and that is where topics like investing come in later on the learning path."
+   },
+   {
+    "h": "Habits that help you stick to it"
+   },
+   {
+    "ul": [
+     "Keep the goal money in a separate account or pot, so you do not spend it by accident.",
+     "Set up an automatic transfer on payday, so saving happens before spending.",
+     "Add surprise money, such as a gift or a tax refund, straight to the goal.",
+     "Check your progress once a month and adjust the amount or the date if life changes."
+    ]
+   },
+   {
+    "p": "Having too many goals at once can spread your money thin. Many people pick one or two priorities, often starting with a small emergency fund, and add more once those are running smoothly."
+   },
+   {
+    "tip": "Take 10 minutes today: write down one goal with its amount and deadline, divide the amount still needed by the months left, and schedule that transfer for your next payday."
+   }
+  ],
+  "quiz": {
+   "q": "You want 1,200 for a course in 10 months and have already saved 200. How much do you need to save each month?",
+   "options": [
+    "100 a month",
+    "120 a month",
+    "140 a month",
+    "200 a month"
+   ],
+   "answer": 0,
+   "why": "You still need 1,200 minus 200, which is 1,000; divided by 10 months, that is 100 a month."
+  },
+  "tool": {
+   "label": "Savings goal calculator",
+   "href": "calculators.html#goal"
+  },
+  "sources": [
+   [
+    "CFPB: Set a goal and start a savings habit",
+    "https://www.consumerfinance.gov/about-us/blog/set-a-goal-and-start-a-savings-habit"
+   ],
+   [
+    "FDIC Consumer Resource Center: Chapter 2, Goals and Saving",
+    "https://www.fdic.gov/consumer-resource-center/chapter-2-goals-and-saving"
+   ],
+   [
+    "Duke University Personal Finance: Setting Financial Goals",
+    "https://personalfinance.duke.edu/personal-finance-foundations/setting-financial-goals/"
+   ]
+  ],
+  "pin": "assets/pins/how-to-set-a-savings-goal-smart.jpg"
  }
 ]
