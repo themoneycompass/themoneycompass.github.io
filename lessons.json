@@ -4460,5 +4460,149 @@
    ]
   ],
   "pin": "assets/pins/bull-vs-bear-market-explained.jpg"
+ },
+ {
+  "slug": "what-is-net-worth-how-to-calculate",
+  "level": 1,
+  "order": 10,
+  "category": "Money basics",
+  "type": "Guide",
+  "read": 3,
+  "tint": "#FFE9A8",
+  "date": "2026-12-29",
+  "published": "2026-12-29T08:42:40+00:00",
+  "title": "What is net worth? How to calculate yours in three steps",
+  "description": "Learn what net worth means, how to calculate it from your assets and debts with a simple example, and why a negative number is common when you start.",
+  "keys": [
+   "Net worth is everything you own minus everything you owe, measured at one moment.",
+   "Use today's values for assets and today's balances for debts when you add them up.",
+   "Watch the trend over months and years; a negative start is common and can improve."
+  ],
+  "body": [
+   {
+    "p": "Your income tells you how much money comes in each month. Your net worth tells you something different: where you stand overall once everything you own and everything you owe is counted. It is one simple number, and checking it once in a while is a calm, honest way to see whether your money is moving in the right direction."
+   },
+   {
+    "h": "What net worth means"
+   },
+   {
+    "p": "Net worth is the value of your assets minus your liabilities. Assets are things you own that have value, such as cash in a bank account, savings, investments, a retirement account, a home or a car. Liabilities are what you owe: a mortgage, a car loan, a student loan, a credit card balance or a personal loan. One bank's education page puts it neatly as \"what you own minus what you owe.\""
+   },
+   {
+    "h": "How to calculate yours in three steps"
+   },
+   {
+    "ol": [
+     "List your assets and write down what each one is worth today. Use the current value, not the price you paid; a car, for example, is usually worth less than when you bought it.",
+     "List your liabilities and write down the balance you still owe on each one today.",
+     "Subtract the total of your liabilities from the total of your assets. The result is your net worth."
+    ]
+   },
+   {
+    "ex": {
+     "title": "Example: one person's net worth",
+     "rows": [
+      [
+       "Cash and savings",
+       "3,000"
+      ],
+      [
+       "Retirement account",
+       "6,000"
+      ],
+      [
+       "Car (value today)",
+       "8,000"
+      ],
+      [
+       "Total assets",
+       "17,000"
+      ],
+      [
+       "Car loan",
+       "5,000"
+      ],
+      [
+       "Student loan",
+       "9,000"
+      ],
+      [
+       "Credit card balance",
+       "1,000"
+      ],
+      [
+       "Total liabilities",
+       "15,000"
+      ],
+      [
+       "Net worth (17,000 minus 15,000)",
+       "2,000"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Positive, negative and why both are normal"
+   },
+   {
+    "p": "If your assets are larger than your debts, your net worth is positive. If your debts are larger, it is negative. A negative number can feel alarming, but it is common for young people and recent graduates who are still paying off study loans. A money guide from the University of Illinois suggests focusing on whether the number is improving over time rather than on the number itself."
+   },
+   {
+    "p": "It also helps to notice that not all assets grow. The Federal Reserve Bank of Dallas points out that savings, investments and a home can build wealth, while cars, furniture and clothes are assets that usually do not earn money or rise in value."
+   },
+   {
+    "h": "How net worth grows"
+   },
+   {
+    "p": "Your net worth goes up in two main ways: your assets increase, or your debts shrink. Common steps include:"
+   },
+   {
+    "ul": [
+     "Paying down debts, starting with those that charge the highest interest.",
+     "Keeping spending below income so the difference can be saved.",
+     "Building an emergency fund so a surprise bill does not turn into new debt.",
+     "Saving or investing regularly for long-term goals."
+    ]
+   },
+   {
+    "h": "How often to check it"
+   },
+   {
+    "p": "Net worth is a snapshot of one moment, so it naturally moves up and down. Checking it every three months or once a year is usually enough to see the trend without worrying about small changes, such as a dip in investment values in a single month."
+   },
+   {
+    "tip": "Take 10 minutes today: open a note or a sheet, list every account and debt you have with today's balances, and subtract. Save the result with today's date so you can compare it in three months."
+   }
+  ],
+  "quiz": {
+   "q": "Maya has 4,000 in savings, a car worth 6,000, a car loan of 3,000 and a credit card balance of 1,000. What is her net worth?",
+   "options": [
+    "10,000",
+    "6,000",
+    "14,000",
+    "4,000"
+   ],
+   "answer": 1,
+   "why": "Her assets total 10,000 and her debts total 4,000, so 10,000 minus 4,000 leaves 6,000."
+  },
+  "tool": {
+   "label": "Savings goal calculator",
+   "href": "calculators.html#goal"
+  },
+  "sources": [
+   [
+    "Federal Reserve Bank of Dallas: Building Wealth, Chapter 1: Learn the Language",
+    "https://www.dallasfed.org/cd/econdev/~/media/microsites/cd/wealth/online/ch1.html"
+   ],
+   [
+    "University of Illinois Student Money Management Center: Financial Feedback: Calculating Net Worth",
+    "https://blogs.illinois.edu/view/7550/2037919254"
+   ],
+   [
+    "Capital One: What is net worth?",
+    "https://www.capitalone.com/learn-grow/money-management/what-is-net-worth-and-how-to-calculate-it/"
+   ]
+  ],
+  "pin": "assets/pins/what-is-net-worth-how-to-calculate.jpg"
  }
 ]
