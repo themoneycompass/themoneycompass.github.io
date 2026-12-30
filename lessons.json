@@ -5129,5 +5129,122 @@
    ]
   ],
   "pin": "assets/pins/headline-vs-core-inflation.jpg"
+ },
+ {
+  "slug": "saving-vs-investing-difference",
+  "level": 2,
+  "order": 11,
+  "category": "Saving",
+  "type": "Guide",
+  "read": 3,
+  "tint": "#CDEEE2",
+  "date": "2026-12-30",
+  "published": "2026-12-30T12:43:20+00:00",
+  "title": "Saving vs. investing: what's the difference and when to use each",
+  "description": "Saving vs. investing explained for beginners: how safety, risk, growth and inflation differ, and how to match your money to short- and long-term goals.",
+  "keys": [
+   "Saving keeps money safe and easy to reach, but it usually earns a low interest rate.",
+   "Investing offers more potential growth over time, but its value can fall and it is not insured.",
+   "Money needed within a few years is usually saved; money for distant goals is often invested."
+  ],
+  "body": [
+   {
+    "p": "Saving and investing both mean putting money aside instead of spending it, so people often treat the two words as the same. They are not. Each does a different job, and knowing the difference makes it easier to decide where the money for each goal belongs."
+   },
+   {
+    "h": "What saving is"
+   },
+   {
+    "p": "Saving means keeping money somewhere safe and easy to reach, such as a savings account or a term deposit. The aims are to protect the amount you put in and to get it back quickly. In many countries, bank deposits are protected up to a limit by a deposit insurance scheme; in the US, for example, this is the FDIC. The price of that safety is a low interest rate: your money is protected, but it does not grow much."
+   },
+   {
+    "h": "What investing is"
+   },
+   {
+    "p": "Investing means buying assets such as stocks, bonds or funds, hoping they will rise in value or pay you income over time. It offers the chance to earn more than a savings account, but it comes with risk. Prices move up and down, and you can lose part of the money you put in. The US investor education site Investor.gov points out that investments are not federally insured, \"even if you purchase your investments through a bank.\""
+   },
+   {
+    "h": "The trade-off: safety now or growth later"
+   },
+   {
+    "ul": [
+     "Safety: savings keep your starting amount stable, while investments can lose value, sometimes for a year or more.",
+     "Access: savings can usually be withdrawn quickly; selling investments in a bad month can mean selling at a loss.",
+     "Growth: savings grow slowly, while investments have more potential to grow over many years, with no guarantee.",
+     "Inflation: if prices rise faster than your savings rate, money left in savings slowly loses buying power."
+    ]
+   },
+   {
+    "p": "Investor.gov notes that inflation is the main worry for money held in cash-like savings, because rising prices can wipe out what it earns. Investments, on the other hand, can drop just when you need the cash. So the right home for money depends mostly on when you will need it."
+   },
+   {
+    "h": "Matching the money to the goal"
+   },
+   {
+    "p": "A simple question helps: when will I need this money? A Michigan State University Extension article describes saving as the tool for needs \"usually three years or less\" away. FINRA, a US regulator for brokers, adds that short-term goals like a holiday are usually handled differently from long-term goals like retirement, and that a separate account for each big goal makes progress easier to follow."
+   },
+   {
+    "ex": {
+     "title": "Example: one person, four goals",
+     "rows": [
+      [
+       "Emergency fund (could be needed any day)",
+       "Commonly kept in savings"
+      ],
+      [
+       "New laptop in 1 year (1,200)",
+       "Commonly kept in savings"
+      ],
+      [
+       "Home deposit in 3 years (15,000)",
+       "Usually savings, as it is soon"
+      ],
+      [
+       "Retirement in 30 years",
+       "Often invested, as there is time to ride out drops"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "Many people do both. A common order is to build an emergency fund in savings first, so a surprise bill never forces you to sell investments at a bad moment, then to look at investing money not needed for many years. This is general education, not advice."
+   },
+   {
+    "tip": "Take 10 minutes to list your money goals and write next to each one when you will need the money: within 3 years, in 3 to 10 years, or later. You will see at a glance which goals are short-term and which are long-term."
+   }
+  ],
+  "quiz": {
+   "q": "Maya is building a 1,500 fund for car repairs she might need any month. Based on this lesson, where is money like this usually kept?",
+   "options": [
+    "In a savings account she can reach quickly",
+    "In stocks, because they may grow faster",
+    "In a long-term investment she cannot touch for 10 years"
+   ],
+   "answer": 0,
+   "why": "Money that may be needed soon is usually kept in savings, where its value stays stable and it is easy to withdraw."
+  },
+  "tool": {
+   "label": "Compound growth calculator",
+   "href": "calculators.html#growth"
+  },
+  "sources": [
+   [
+    "Investor.gov: Understand What It Means to Invest",
+    "https://investor.gov/introduction-markets/roadmap-saving-investing/understand-what-it-means-invest"
+   ],
+   [
+    "Investor.gov: What is Risk?",
+    "https://investor.gov/introduction-investing/basics/what-risk"
+   ],
+   [
+    "FINRA: Investment Goals",
+    "https://www.finra.org/investors/insights/set-time-frame-your-financial-goals"
+   ],
+   [
+    "Michigan State University Extension: Saving versus investing: What's the difference?",
+    "https://www.canr.msu.edu/news/saving_versus_investing_whats_the_difference"
+   ]
+  ],
+  "pin": "assets/pins/saving-vs-investing-difference.jpg"
  }
 ]
