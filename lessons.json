@@ -5001,5 +5001,133 @@
    ]
   ],
   "pin": "assets/pins/what-is-an-etf-exchange-traded-fund.jpg"
+ },
+ {
+  "slug": "headline-vs-core-inflation",
+  "level": 1,
+  "order": 11,
+  "category": "The economy",
+  "type": "Explainer",
+  "read": 3,
+  "tint": "#D9E6FF",
+  "date": "2026-12-30",
+  "published": "2026-12-30T08:48:05+00:00",
+  "title": "Headline vs. core inflation: what the core number leaves out",
+  "description": "Headline vs. core inflation explained: what each number measures, why food and energy are left out of core, and which one matters for your budget.",
+  "keys": [
+   "Headline inflation covers everything households buy; core inflation removes food and energy prices.",
+   "Food and energy prices swing a lot, so core shows the underlying price trend more clearly.",
+   "Headline is closer to your cost of living; core is a better clue to where prices are heading."
+  ],
+  "body": [
+   {
+    "p": "Just before Christmas, the United States published its inflation figures for November. Two numbers appeared side by side: overall prices were 3.8% higher than a year earlier, while \"core\" prices were 3.4% higher. Why does one report give two inflation rates, and which one matters for your budget? This lesson explains the difference in plain words."
+   },
+   {
+    "h": "What headline inflation measures"
+   },
+   {
+    "p": "Headline inflation is the full picture. It follows the prices of everything a typical household buys, from rent and haircuts to groceries, fuel and electricity, and compares them with the same month a year before. If the headline rate is 4%, a basket of goods and services that cost 100 last year costs about 104 today. It is the number closest to what people feel when they pay at the checkout."
+   },
+   {
+    "h": "What core inflation leaves out, and why"
+   },
+   {
+    "p": "Core inflation is the same measure with two groups taken out: food and energy. They are not removed because they are unimportant. They are removed because their prices jump around. A drought, a storm or a change in oil supply can push them sharply up one month and back down a few months later. Without them, the line is smoother and the underlying trend is easier to see, a bit like judging the season instead of one unusually hot afternoon."
+   },
+   {
+    "p": "The US Federal Reserve notes that a big swing in these prices is often not followed by another swing in the same direction, so core figures help show where inflation is really heading. Even so, its 2% inflation goal is set on the full, headline measure."
+   },
+   {
+    "h": "Reading the two numbers together"
+   },
+   {
+    "ul": [
+     "Headline above core: food or energy prices are rising faster than other prices, which squeezes household budgets.",
+     "Headline below core: food or energy prices are falling or rising slowly, pulling the overall rate down.",
+     "Core rising month after month: price increases are spreading across many goods and services, not just a few."
+    ]
+   },
+   {
+    "p": "In the November US figures, headline (3.8%) was above core (3.4%), a sign that food and energy were adding to the overall rise over the year."
+   },
+   {
+    "ex": {
+     "title": "Example: one household's monthly basket over a year",
+     "rows": [
+      [
+       "Food and energy last year",
+       "400 a month"
+      ],
+      [
+       "Everything else last year",
+       "1,600 a month"
+      ],
+      [
+       "Food and energy now (up 10%)",
+       "440 a month"
+      ],
+      [
+       "Everything else now (up 3%)",
+       "1,648 a month"
+      ],
+      [
+       "Total now",
+       "2,088 instead of 2,000"
+      ],
+      [
+       "Headline inflation",
+       "4.4%"
+      ],
+      [
+       "Core inflation",
+       "3%"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "Here core says prices are rising at a steady 3%, but the household feels 4.4%, because the items that jumped are ones it buys every week."
+   },
+   {
+    "h": "Which number matters for you?"
+   },
+   {
+    "p": "Both, for different reasons. Headline inflation is closer to your real cost of living, so it is the better guide when you check whether your pay or savings are keeping up. Core inflation is a better clue to where prices may be heading next, which is why central banks and markets watch it closely when they think about interest rates. Your personal inflation can differ from both: someone who drives a lot feels fuel prices more than someone who walks to work."
+   },
+   {
+    "tip": "Take 10 minutes to list your three biggest monthly costs and mark which ones are food or energy. If they make up a large share, the headline rate is the better guide to how your budget may change."
+   }
+  ],
+  "quiz": {
+   "q": "Why is core inflation calculated without food and energy prices?",
+   "options": [
+    "Because food and energy do not matter to households",
+    "Because their prices swing a lot, which can hide the underlying trend",
+    "Because food and energy are never counted in any price index",
+    "Because central banks set food and energy prices themselves"
+   ],
+   "answer": 1,
+   "why": "Food and energy prices move up and down sharply, so leaving them out makes the longer-term trend easier to see."
+  },
+  "tool": {
+   "label": "Budget planner",
+   "href": "calculators.html#budget"
+  },
+  "sources": [
+   [
+    "Federal Reserve: What is inflation, and how does the Federal Reserve evaluate changes in the rate of inflation?",
+    "https://www.federalreserve.gov/faqs/economy_14419.htm"
+   ],
+   [
+    "Federal Reserve Bank of St. Louis: Measuring Inflation: Headline, Core and 'Supercore' Services",
+    "https://www.stlouisfed.org/on-the-economy/2024/may/measuring-inflation-headline-core-supercore-services"
+   ],
+   [
+    "Admiral Markets: US PCE Inflation: Core Surprises at 3.4%",
+    "https://admiralmarkets.com/analytics/traders-blog/us-pce-inflation-november-2026-result"
+   ]
+  ],
+  "pin": "assets/pins/headline-vs-core-inflation.jpg"
  }
 ]
