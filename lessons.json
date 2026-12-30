@@ -5246,5 +5246,139 @@
    ]
   ],
   "pin": "assets/pins/saving-vs-investing-difference.jpg"
+ },
+ {
+  "slug": "what-is-a-credit-report",
+  "level": 3,
+  "order": 11,
+  "category": "Credit & debt",
+  "type": "Explainer",
+  "read": 3,
+  "tint": "#FFE9A8",
+  "date": "2026-12-30",
+  "published": "2026-12-30T18:42:44+00:00",
+  "title": "What is a credit report? What's in it and how to check it for errors",
+  "description": "Learn what a credit report contains, who uses it, how long negative information stays, and how to check your report and dispute mistakes, step by step.",
+  "keys": [
+   "A credit report records your loans, cards and payment history; your credit score is built from it.",
+   "Lenders, and sometimes landlords or insurers, use it to decide on approval and prices.",
+   "Check your report from the official free source and dispute any error in writing, with proof."
+  ],
+  "body": [
+   {
+    "p": "Before a bank lends you money, it wants to know how you have handled borrowing in the past. In many countries, that history is kept in a credit report. Your credit score is worked out from it, so if the report is wrong, the score can be wrong too. The good news: you can usually read your own report and ask for mistakes to be fixed."
+   },
+   {
+    "h": "What a credit report is"
+   },
+   {
+    "p": "A credit report is a record of your borrowing and how you have repaid it. It is put together by companies called credit bureaus, or credit reporting agencies. Lenders and card companies send them information about your accounts, and the bureaus collect it into one file. Not every lender reports to every bureau, so most people have more than one report, and they may not match exactly."
+   },
+   {
+    "h": "What is inside"
+   },
+   {
+    "p": "Reports differ by country, but the US Consumer Financial Protection Bureau lists these common parts:"
+   },
+   {
+    "ul": [
+     "Personal details: your name, current and past addresses, date of birth.",
+     "Credit accounts: loans and cards, their limits or amounts, balances, open and close dates, and your payment history.",
+     "Collections: missed payments and debts passed to a collection agency.",
+     "Public records, such as a bankruptcy.",
+     "Inquiries: a list of companies that have looked at your report."
+    ]
+   },
+   {
+    "p": "Your income and savings are usually not part of the report. It is about borrowing, not about how much you earn."
+   },
+   {
+    "h": "Who looks at it"
+   },
+   {
+    "p": "Lenders use your report to decide whether to approve you and what interest rate to offer. Depending on the country, landlords, insurers and phone or utility companies may check it too. In the US, an employer can look only if you give permission."
+   },
+   {
+    "h": "How long information stays"
+   },
+   {
+    "p": "Old problems do not stay forever. In the US, for example, accurate negative information such as late payments can usually be reported for seven years, and a bankruptcy for up to ten. Paying on time from now on slowly adds positive history on top."
+   },
+   {
+    "ex": {
+     "title": "Example: spotting an error",
+     "rows": [
+      [
+       "Your records",
+       "Phone bill of 40 paid on time every month"
+      ],
+      [
+       "What the report shows",
+       "One payment marked 30 days late"
+      ],
+      [
+       "Proof you keep",
+       "Bank statement showing the payment date"
+      ],
+      [
+       "What to do",
+       "Dispute in writing with the bureau and the phone company"
+      ],
+      [
+       "US rule",
+       "The bureau usually has 30 days to investigate"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "How to check yours and fix mistakes"
+   },
+   {
+    "ol": [
+     "Find the official free source in your country. In the US, it is AnnualCreditReport.com, where the three national bureaus offer free weekly reports.",
+     "Check your name and addresses, then every account. Look for accounts you never opened, wrong balances and late payments you did not make.",
+     "If something is wrong, write to the bureau showing the error. Explain what is wrong and include copies, not originals, of your proof.",
+     "Also tell the lender or company that sent the wrong information.",
+     "Keep copies of everything you send and the dates."
+    ]
+   },
+   {
+    "p": "An account you never opened can be a sign of identity theft, so act on it quickly. Be careful with look-alike websites: only use the official source, and never pay a company that promises to remove accurate information."
+   },
+   {
+    "tip": "In 10 minutes today: find the official free credit report source where you live, request one report, and check that every account listed is really yours."
+   }
+  ],
+  "quiz": {
+   "q": "Which of these is usually NOT found on a credit report?",
+   "options": [
+    "Your payment history on a loan",
+    "Your monthly income",
+    "Companies that recently checked your report",
+    "A debt sent to collections"
+   ],
+   "answer": 1,
+   "why": "Credit reports record borrowing, repayments, collections and inquiries, but usually not how much you earn."
+  },
+  "tool": {
+   "label": "See what a loan really costs",
+   "href": "calculators.html#loan"
+  },
+  "sources": [
+   [
+    "Consumer Financial Protection Bureau: What is a credit report?",
+    "https://www.consumerfinance.gov/ask-cfpb/what-information-is-in-my-credit-report-en-309/"
+   ],
+   [
+    "Federal Trade Commission: Disputing Errors on Your Credit Reports",
+    "https://consumer.ftc.gov/articles/disputing-errors-your-credit-reports"
+   ],
+   [
+    "Federal Trade Commission: You now have permanent access to free weekly credit reports",
+    "https://consumer.ftc.gov/consumer-alerts/2023/10/you-now-have-permanent-access-free-weekly-credit-reports"
+   ]
+  ],
+  "pin": "assets/pins/what-is-a-credit-report.jpg"
  }
 ]
