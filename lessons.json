@@ -5380,5 +5380,136 @@
    ]
   ],
   "pin": "assets/pins/what-is-a-credit-report.jpg"
+ },
+ {
+  "slug": "how-to-spot-an-investment-scam",
+  "level": 4,
+  "order": 11,
+  "category": "Investing",
+  "type": "Guide",
+  "read": 3,
+  "tint": "#CDEEE2",
+  "date": "2026-12-30",
+  "published": "2026-12-30T21:42:43+00:00",
+  "title": "How to spot an investment scam: 7 red flags every beginner should know",
+  "description": "Learn the warning signs of investment fraud, from guaranteed returns to pressure to act now, and the simple checks that help protect your money.",
+  "keys": [
+   "Guaranteed or risk-free returns are a warning sign, because every investment carries some risk.",
+   "Pressure to act now, secrecy and unusual payment requests are classic tactics used by scammers.",
+   "Before investing, check that the seller and the product are registered with an official regulator."
+  ],
+  "body": [
+   {
+    "p": "A message pops up: a friendly stranger, a can't-miss opportunity, and returns far higher than any bank pays. Investment scams often look polished and convincing, but most share the same warning signs. US regulators such as the SEC and FINRA publish lists of these red flags, and once you know them, scams are much easier to spot."
+   },
+   {
+    "h": "Why scams work"
+   },
+   {
+    "p": "Scammers rarely sell a real product. They sell a feeling: excitement about getting rich, fear of missing out, or trust in someone who seems kind and helpful. A likable manner can be faked, which is why checking facts matters more than first impressions."
+   },
+   {
+    "h": "Seven red flags to watch for"
+   },
+   {
+    "ul": [
+     "Guaranteed or risk-free returns. Every investment carries some risk, and higher returns usually come with higher risk.",
+     "Returns that sound too good to be true, or that are suspiciously steady month after month. Real investments go up and down.",
+     "Pressure to act now. A once-in-a-lifetime deal that ends today is a classic trick. A real professional gives you time to think.",
+     "Unexpected contact. Calls, texts, emails or social media messages you never asked for, especially ones that ask for personal information.",
+     "Everyone is buying it. Popularity is not proof that something is safe, or even real.",
+     "Secrecy or recruiting. Being told to keep the deal quiet, or to bring in friends and family.",
+     "Odd payment requests. Paying with gift cards, wiring money abroad, or sending money to a personal account instead of a registered firm."
+    ]
+   },
+   {
+    "p": "Another warning sign: a strategy nobody can explain simply. If you cannot understand what the investment is and how it makes money, step back."
+   },
+   {
+    "h": "A quick reality check with numbers"
+   },
+   {
+    "p": "Turning a monthly promise into a yearly figure often shows how unrealistic it is."
+   },
+   {
+    "ex": {
+     "title": "Example: checking a guaranteed offer",
+     "rows": [
+      [
+       "The pitch",
+       "Invest 1,000 and earn 10% every month, guaranteed"
+      ],
+      [
+       "Promised earnings in one year",
+       "100 x 12 = 1,200"
+      ],
+      [
+       "Yearly return claimed",
+       "120%, even before any compounding"
+      ],
+      [
+       "Risk claimed",
+       "None"
+      ],
+      [
+       "Verdict",
+       "Two red flags at once: a guarantee and a return far too high"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "Real investments have no guaranteed rate, and their value can fall as well as rise."
+   },
+   {
+    "h": "How to protect yourself"
+   },
+   {
+    "ol": [
+     "Slow down. Never decide during the first call or message.",
+     "Check the seller. In the US, you can look up brokers and advisers for free on FINRA BrokerCheck and the SEC's adviser database. Elsewhere, look for your national financial regulator's official list of licensed firms.",
+     "Check the product. Ask for official documents, and make sure you understand what you would own.",
+     "Verify who you are talking to. Scammers sometimes pretend to be real firms, so contact the firm using details you find yourself, not the ones in the message.",
+     "Read your statements. Trades you did not ask for or missing money need an explanation right away.",
+     "Report it. In the US, the SEC, FINRA and state securities regulators accept tips and complaints."
+    ]
+   },
+   {
+    "p": "Asking the seller for references is not enough: a fraudster has no reason to tell the truth. Independent checks count, even for people you already know."
+   },
+   {
+    "tip": "In 10 minutes today: find the official website of the financial regulator where you live and bookmark its page for checking whether a firm or person is licensed."
+   }
+  ],
+  "quiz": {
+   "q": "Someone offers you an investment with guaranteed high returns and no risk. What does this most likely signal?",
+   "options": [
+    "A rare opportunity worth taking quickly",
+    "A red flag, because all investments carry some risk",
+    "A sign the investment is approved by the government",
+    "Proof that the seller is licensed"
+   ],
+   "answer": 1,
+   "why": "Real investments can lose value, so a promise of high returns with no risk is a classic sign of fraud."
+  },
+  "tool": {
+   "label": "Explore how compound growth works",
+   "href": "calculators.html#growth"
+  },
+  "sources": [
+   [
+    "Investor.gov (SEC): Red Flags of Investment Fraud Checklist",
+    "https://www.investor.gov/protect-your-investments/fraud/how-avoid-fraud/red-flags-investment-fraud-checklist"
+   ],
+   [
+    "Investor.gov (SEC): What You Can Do to Avoid Investment Fraud",
+    "https://www.investor.gov/fraud"
+   ],
+   [
+    "FINRA: Watch for Red Flags",
+    "https://www.finra.org/investors/protect-your-money/watch-red-flags"
+   ]
+  ],
+  "pin": "assets/pins/how-to-spot-an-investment-scam.jpg"
  }
 ]
