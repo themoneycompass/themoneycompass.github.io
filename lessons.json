@@ -5511,5 +5511,149 @@
    ]
   ],
   "pin": "assets/pins/how-to-spot-an-investment-scam.jpg"
+ },
+ {
+  "slug": "zero-based-budgeting-explained",
+  "level": 1,
+  "order": 12,
+  "category": "Money basics",
+  "type": "Guide",
+  "read": 3,
+  "tint": "#E6E0EE",
+  "date": "2026-12-31",
+  "published": "2026-12-31T08:42:45+00:00",
+  "title": "Zero-based budgeting explained: give every bit of income a job",
+  "description": "A zero-based budget plans a job for all your take-home income until nothing is left unassigned. Learn the four steps, a worked example and its limits.",
+  "keys": [
+   "A zero-based budget assigns every bit of take-home income a purpose until nothing is left unplanned.",
+   "Saving counts as a job, so reaching zero never means spending everything.",
+   "Compare plan and reality each month, then adjust the next budget."
+  ],
+  "body": [
+   {
+    "p": "Many people finish the month and wonder where their money went. A zero-based budget answers that question before the month even starts. The idea is simple: you plan a job for every bit of your take-home income, until the amount left to assign is exactly zero."
+   },
+   {
+    "h": "What \"zero\" really means"
+   },
+   {
+    "p": "Zero does not mean your bank account ends the month empty, and it does not mean you must spend everything. Saving is one of the jobs. Money for your emergency fund, a future trip or extra debt payments counts as assigned, just like rent or food. The zero is on paper: income minus everything you planned equals nothing left without a purpose."
+   },
+   {
+    "p": "The name comes from the business world, where zero-based budgeting means building each new budget from scratch instead of copying last year's numbers. For a household, the same spirit applies: each month, you decide again what every cost is for."
+   },
+   {
+    "h": "How to build one in four steps"
+   },
+   {
+    "ol": [
+     "Write down your take-home income for the month, the amount that actually reaches your account. If your pay changes, use an average of several recent months.",
+     "List your fixed costs first: rent, loan payments, insurance, phone.",
+     "Add your variable costs and goals: groceries, transport, fun, savings and extra debt payments. Old bank statements help you guess realistic amounts.",
+     "Subtract everything from your income. If money is left, give it a job. If the result is negative, trim a category until you reach zero."
+    ]
+   },
+   {
+    "ex": {
+     "title": "Example: a take-home income of 2,000 a month",
+     "rows": [
+      [
+       "Rent",
+       "700"
+      ],
+      [
+       "Groceries",
+       "300"
+      ],
+      [
+       "Transport",
+       "150"
+      ],
+      [
+       "Phone and utilities",
+       "150"
+      ],
+      [
+       "Savings and emergency fund",
+       "250"
+      ],
+      [
+       "Extra debt payment",
+       "100"
+      ],
+      [
+       "Fun and eating out",
+       "150"
+      ],
+      [
+       "Clothes and personal care",
+       "100"
+      ],
+      [
+       "Buffer for small surprises",
+       "100"
+      ],
+      [
+       "Left to assign",
+       "0"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "Every line has a purpose, and the total matches the income exactly. If the person later receives a 100 bonus, they simply decide where it goes, for example half to savings and half to the debt."
+   },
+   {
+    "h": "Strengths and weak spots"
+   },
+   {
+    "ul": [
+     "It shows clearly where money goes, so forgotten subscriptions and small leaks stand out.",
+     "Savings are planned at the start of the month instead of being whatever is left at the end.",
+     "It takes more time than simpler methods like the 50/30/20 rule, because every category needs a number.",
+     "It is harder when income changes a lot from month to month, as with freelance or commission work.",
+     "Estimates will sometimes be wrong. That is normal: move money between categories and keep the total at zero."
+    ]
+   },
+   {
+    "h": "Make it a monthly habit"
+   },
+   {
+    "p": "At the end of each month, compare what you planned with what you actually spent. Adjust next month's numbers using what you learned. After two or three months, the plan usually becomes much more accurate and faster to make."
+   },
+   {
+    "tip": "Take ten minutes today: write your monthly take-home income at the top of a page, list your five biggest costs below it, and see how much is still waiting for a job."
+   }
+  ],
+  "quiz": {
+   "q": "Your take-home income is 1,800 a month and you have planned 1,650 so far. What does a zero-based budget ask you to do next?",
+   "options": [
+    "Leave the 150 unplanned in your account",
+    "Give the remaining 150 a job, such as savings",
+    "Spend 150 more on wants right away",
+    "Lower your income on paper to 1,650"
+   ],
+   "answer": 1,
+   "why": "In a zero-based budget every bit of income gets a purpose, and saving the 150 is a valid job."
+  },
+  "tool": {
+   "label": "Open the budget planner",
+   "href": "calculators.html#budget"
+  },
+  "sources": [
+   [
+    "Chase: How to make a zero-based budget",
+    "https://www.chase.com/personal/banking/education/budgeting-saving/zero-based-budgeting"
+   ],
+   [
+    "Fidelity: What is zero-based budgeting and how does it work?",
+    "https://www.fidelity.com/learning-center/smart-money/zero-based-budget"
+   ],
+   [
+    "UConn School of Business: What is zero-based budgeting?",
+    "https://www.business.uconn.edu/2025/03/05/ask-the-experts-robert-bird"
+   ]
+  ],
+  "pin": "assets/pins/zero-based-budgeting-explained.jpg"
  }
 ]
