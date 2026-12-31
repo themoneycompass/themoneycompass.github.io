@@ -5655,5 +5655,125 @@
    ]
   ],
   "pin": "assets/pins/zero-based-budgeting-explained.jpg"
+ },
+ {
+  "slug": "money-market-account-vs-money-market-fund",
+  "level": 2,
+  "order": 12,
+  "category": "Saving",
+  "type": "Explainer",
+  "read": 3,
+  "tint": "#FFD9CC",
+  "date": "2026-12-31",
+  "published": "2026-12-31T12:42:50+00:00",
+  "title": "Money market account vs. money market fund: what's the difference?",
+  "description": "A money market account is a bank deposit; a money market fund is an investment. Learn how each one works, how it is protected and the risks to know.",
+  "keys": [
+   "A money market account is a bank or credit union deposit, usually covered by deposit insurance.",
+   "A money market fund is an investment in short-term debt, not a bank deposit.",
+   "Before parking cash, check whether it says account or fund, and how it is protected."
+  ],
+  "body": [
+   {
+    "p": "The names sound almost identical, and both are places people keep cash they may need soon. But a money market account and a money market fund are very different products. One is a bank deposit; the other is an investment. Knowing which is which tells you how your money is protected."
+   },
+   {
+    "h": "What is a money market account?"
+   },
+   {
+    "p": "A money market account is a kind of savings account offered by banks and credit unions. It often pays a little more interest than a basic savings account, and in return it may come with a few conditions:"
+   },
+   {
+    "ul": [
+     "A minimum deposit to open it, or a minimum balance to avoid fees.",
+     "A cap on how many checks, card payments or electronic transfers you can make each month.",
+     "Some check-writing or debit card access, which many basic savings accounts do not offer."
+    ]
+   },
+   {
+    "p": "Because it is a deposit, a money market account is usually covered by deposit insurance. In the US, for example, the FDIC (for banks) or the NCUA (for credit unions) insures deposits up to 250,000 per owner, and the exact coverage depends on how your accounts are set up."
+   },
+   {
+    "h": "What is a money market fund?"
+   },
+   {
+    "p": "A money market fund is a type of mutual fund. Instead of depositing cash at a bank, you buy shares in a fund that lends money for short periods. It holds things like government bills, short-term company debt called commercial paper, and bank certificates of deposit. You usually buy it through a brokerage or a fund company."
+   },
+   {
+    "p": "Most funds sold to everyday investors aim to keep each share worth exactly 1, and the income they pay tends to follow short-term interest rates. But a fund is not a bank deposit. In the words of the US Securities and Exchange Commission, it is \"not guaranteed by the FDIC like bank accounts are.\" If a share drops below 1, it is called \"breaking the buck.\" That is rare, but it happened to one large fund during the 2008 financial crisis, which froze withdrawals and closed."
+   },
+   {
+    "p": "In the US, a fund held at a brokerage may have SIPC protection. That applies if the brokerage firm itself fails, which is not the same as a guarantee on the fund's value."
+   },
+   {
+    "h": "Side by side"
+   },
+   {
+    "ex": {
+     "title": "Example: two places to keep 5,000 of cash",
+     "rows": [
+      [
+       "What it is",
+       "Account: a bank deposit. Fund: an investment."
+      ],
+      [
+       "Where you get it",
+       "Account: bank or credit union. Fund: brokerage or fund company."
+      ],
+      [
+       "What you own",
+       "Account: a balance of 5,000. Fund: about 5,000 shares worth 1 each."
+      ],
+      [
+       "Protection (US example)",
+       "Account: FDIC or NCUA insurance. Fund: none on its value."
+      ],
+      [
+       "Can it lose value?",
+       "Account: no, within insured limits. Fund: rarely, but yes."
+      ]
+     ]
+    }
+   },
+   {
+    "h": "How people use each one"
+   },
+   {
+    "p": "Each one does a different job. People often use a money market account for money that must stay both easy to reach and insured, such as an emergency fund. Money market funds are common inside investment accounts, as a place for cash waiting to be invested. Fees matter for funds too: when interest rates are very low, a fund's costs can eat up most of its income."
+   },
+   {
+    "tip": "Take ten minutes to open your latest bank or brokerage statement. Find where your cash sits and check whether it says \"account\" or \"fund\", and whether deposit insurance is mentioned. Now you know what protects it."
+   }
+  ],
+  "quiz": {
+   "q": "Which of these is usually covered by deposit insurance, such as the FDIC in the US?",
+   "options": [
+    "A money market fund at a brokerage",
+    "A money market account at a bank",
+    "Both of them, in the same way",
+    "Neither of them"
+   ],
+   "answer": 1,
+   "why": "A money market account is a bank deposit, while a money market fund is an investment that deposit insurance does not cover."
+  },
+  "tool": {
+   "label": "Open the emergency fund calculator",
+   "href": "calculators.html#emergency"
+  },
+  "sources": [
+   [
+    "CFPB: What is a money market account?",
+    "https://www.consumerfinance.gov/ask-cfpb/what-is-a-money-market-account-en-1007/"
+   ],
+   [
+    "Investor.gov (SEC): Money Market Funds, Investor Bulletin",
+    "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/updated-12"
+   ],
+   [
+    "FINRA: Taking a Look at Money Market Funds",
+    "https://www.finra.org/investors/insights/money-market-funds"
+   ]
+  ],
+  "pin": "assets/pins/money-market-account-vs-money-market-fund.jpg"
  }
 ]
