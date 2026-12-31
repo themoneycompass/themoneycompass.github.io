@@ -5775,5 +5775,137 @@
    ]
   ],
   "pin": "assets/pins/money-market-account-vs-money-market-fund.jpg"
+ },
+ {
+  "slug": "apr-vs-interest-rate",
+  "level": 3,
+  "order": 12,
+  "category": "Credit & debt",
+  "type": "Explainer",
+  "read": 3,
+  "tint": "#D9E6FF",
+  "date": "2026-12-31",
+  "published": "2026-12-31T18:47:56+00:00",
+  "title": "APR vs. interest rate: why a loan's true cost is often higher",
+  "description": "Learn the difference between a loan's interest rate and its APR, what fees the APR includes, and how to use it to compare loan offers fairly.",
+  "keys": [
+   "The interest rate is the yearly cost of borrowing the money, without the lender's extra fees.",
+   "The APR adds fees like origination charges, so it shows the cost of credit more fully.",
+   "Compare APR with APR: a lower rate with big fees can cost more overall."
+  ],
+  "body": [
+   {
+    "p": "When you shop for a loan, you will usually see two percentages: the interest rate and the APR, or annual percentage rate. They sound alike, and they are often close, but they measure different things. Knowing the difference helps you see what a loan really costs before you sign."
+   },
+   {
+    "h": "What the interest rate tells you"
+   },
+   {
+    "p": "The interest rate is the price of borrowing the money itself. It is shown as a yearly percentage of the amount you owe, and it decides how much of each payment goes to the lender as interest. It does not include the extra charges a lender may add to set up the loan."
+   },
+   {
+    "h": "What the APR adds"
+   },
+   {
+    "p": "The APR starts with the interest rate and then folds in certain fees, such as an origination fee for processing the loan. For a mortgage, it can also include points and broker fees. The result is one yearly figure for the cost of the credit. Because fees are added, the APR is usually a little higher than the interest rate. If the two numbers are the same, the loan probably has no extra fees built in."
+   },
+   {
+    "p": "In the US, the Truth in Lending Act requires lenders to show the APR, so borrowers can compare offers on the same basis. Rules differ by country, so check which total cost figure lenders where you live must show."
+   },
+   {
+    "h": "A lower rate is not always cheaper"
+   },
+   {
+    "p": "A loan with a low interest rate and a big fee can cost more than a loan with a slightly higher rate and no fee. The APR helps you spot this."
+   },
+   {
+    "ex": {
+     "title": "Example: two offers for a 10,000 loan over 3 years",
+     "rows": [
+      [
+       "Loan A",
+       "8% interest rate, no fee"
+      ],
+      [
+       "Loan A APR",
+       "8%"
+      ],
+      [
+       "Loan A monthly payment",
+       "about 313"
+      ],
+      [
+       "Loan B",
+       "7% interest rate, 500 fee"
+      ],
+      [
+       "Loan B APR",
+       "about 10.5%"
+      ],
+      [
+       "Loan B monthly payment",
+       "about 309"
+      ],
+      [
+       "Total cost of borrowing",
+       "Loan A about 1,280, Loan B about 1,620"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "Loan B has the lower rate and the smaller monthly payment, yet it costs more overall because of the fee. Its higher APR shows that at a glance."
+   },
+   {
+    "h": "Why short loans can show huge APRs"
+   },
+   {
+    "p": "The APR turns costs into a yearly rate, so short loans with fees can look shocking. The US Consumer Financial Protection Bureau gives an example: a fee of 15 on a 100 payday loan for two weeks works out to an APR of almost 400%. The fee may sound small, but over a full year that pace of cost would be very high."
+   },
+   {
+    "h": "Limits of the APR"
+   },
+   {
+    "ul": [
+     "Compare APR with APR, never one loan's APR with another loan's interest rate.",
+     "For adjustable-rate loans, the APR does not show the highest rate you might pay later.",
+     "Not every cost is always included, so read the full list of fees.",
+     "The APR is a comparison tool; also look at the monthly payment, the length of the loan and the total you will repay."
+    ]
+   },
+   {
+    "tip": "In 10 minutes today: find one loan or card statement you have, write down its interest rate and its APR, and list any fees that explain the gap."
+   }
+  ],
+  "quiz": {
+   "q": "Loan A has a 7% interest rate and a 10.5% APR. Loan B has an 8% interest rate and an 8% APR. What does this tell you?",
+   "options": [
+    "Loan A has no fees",
+    "Loan A includes fees that raise its overall yearly cost above Loan B",
+    "Loan B will always have the higher monthly payment",
+    "APR and interest rate always match"
+   ],
+   "answer": 1,
+   "why": "A gap between the interest rate and the APR comes from fees, and here Loan A's higher APR means its overall yearly cost is higher."
+  },
+  "tool": {
+   "label": "See what a loan really costs",
+   "href": "calculators.html#loan"
+  },
+  "sources": [
+   [
+    "Consumer Financial Protection Bureau: What is the difference between a loan interest rate and the APR?",
+    "https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-loan-interest-rate-and-the-apr-en-733/"
+   ],
+   [
+    "Consumer Financial Protection Bureau: What is the difference between a mortgage interest rate and an APR?",
+    "https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-mortgage-interest-rate-and-an-apr-en-135/"
+   ],
+   [
+    "Consumer Financial Protection Bureau: What is an APR and why is it higher than the interest rate for my payday loan?",
+    "https://www.consumerfinance.gov/ask-cfpb/what-is-a-payday-loan-annual-percentage-rate-apr-en-1625/"
+   ]
+  ],
+  "pin": "assets/pins/apr-vs-interest-rate.jpg"
  }
 ]
