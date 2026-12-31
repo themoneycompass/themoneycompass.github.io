@@ -5907,5 +5907,145 @@
    ]
   ],
   "pin": "assets/pins/apr-vs-interest-rate.jpg"
+ },
+ {
+  "slug": "portfolio-rebalancing-explained",
+  "level": 4,
+  "order": 12,
+  "category": "Investing",
+  "type": "Guide",
+  "read": 3,
+  "tint": "#FFE9A8",
+  "date": "2026-12-31",
+  "published": "2026-12-31T21:48:24+00:00",
+  "title": "Portfolio rebalancing explained: keeping your investment mix on track",
+  "description": "Learn what rebalancing means, why an investment mix drifts over time, three common ways to bring it back, and the costs to check before acting.",
+  "keys": [
+   "Rebalancing brings an investment mix back to the shares of stocks and bonds you first chose.",
+   "Mixes drift because investments grow at different speeds, which can quietly raise your level of risk.",
+   "You can rebalance by selling, buying or redirecting new money; check fees and taxes first."
+  ],
+  "body": [
+   {
+    "p": "Imagine you set up your investments with a clear plan: a certain share in stocks, a certain share in bonds. A year or two later, the market has moved and that plan has quietly changed shape. Rebalancing is how investors bring it back. This lesson explains what it is, why it matters and what to watch out for."
+   },
+   {
+    "h": "What rebalancing means"
+   },
+   {
+    "p": "Your asset allocation is the mix you choose between types of investments, such as stocks, bonds and cash. Rebalancing means returning that mix to the shares you originally picked. The US Securities and Exchange Commission (SEC) and FINRA, the US brokerage regulator, both describe it as a regular adjustment rather than a one-time event."
+   },
+   {
+    "h": "Why a mix drifts"
+   },
+   {
+    "p": "Different investments grow at different speeds. If stocks have a strong year and bonds barely move, stocks end up as a bigger slice of the total without you buying anything. That matters because stocks usually swing more than bonds, so a drifting mix can carry more risk than you planned for."
+   },
+   {
+    "ex": {
+     "title": "A 60/40 mix that drifted (simplified)",
+     "rows": [
+      [
+       "Starting amount",
+       "10,000"
+      ],
+      [
+       "Target mix",
+       "60% stocks, 40% bonds"
+      ],
+      [
+       "Start",
+       "6,000 stocks, 4,000 bonds"
+      ],
+      [
+       "After a strong year for stocks",
+       "8,000 stocks, 4,000 bonds"
+      ],
+      [
+       "New mix (12,000 total)",
+       "about 67% stocks, 33% bonds"
+      ],
+      [
+       "60/40 of 12,000",
+       "7,200 stocks, 4,800 bonds"
+      ],
+      [
+       "To rebalance",
+       "move 800 from stocks to bonds"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "Nothing went wrong here; stocks simply did well. But the portfolio now leans further toward stocks than its owner first chose."
+   },
+   {
+    "h": "Three common ways to rebalance"
+   },
+   {
+    "ol": [
+     "Sell part of what has grown too large and use that money to buy what has fallen behind.",
+     "Buy more of the category that is now too small, using extra money.",
+     "If you add money regularly, send new contributions to the smaller category until the mix is back in line."
+    ]
+   },
+   {
+    "p": "The SEC notes that rebalancing \"forces you to buy low and sell high\", because it trims recent winners and adds to recent laggards. FINRA points out that some people prefer the last two methods, since selling winners can feel uncomfortable."
+   },
+   {
+    "h": "When people rebalance"
+   },
+   {
+    "p": "There is no official schedule. The SEC describes two common approaches:"
+   },
+   {
+    "ul": [
+     "Calendar: check and adjust at set times, such as every 6 or 12 months.",
+     "Threshold: act only when a category moves more than a set amount away from its target, for example 5 percentage points."
+    ]
+   },
+   {
+    "p": "The SEC adds that rebalancing tends to work best when it is not done too often. Some funds, such as target date funds, shift their own mix over time, so the fund manager handles this step."
+   },
+   {
+    "h": "Costs to check first"
+   },
+   {
+    "p": "Selling investments can bring trading fees, and in many countries selling something that has risen in value in an ordinary taxable account can create a tax bill. In the US, for example, this is called capital gains tax, while tax-advantaged retirement accounts follow different rules. Using new contributions to rebalance can avoid some of these costs. Rules differ by country, so a tax adviser can explain your own situation."
+   },
+   {
+    "tip": "Take 10 minutes today: write down the mix you are aiming for, then look at a current statement and work out the real percentages. No investments yet? Redo the example above with stocks falling to 5,000 instead."
+   }
+  ],
+  "quiz": {
+   "q": "A portfolio aimed at 60% stocks and 40% bonds is now 70% stocks after a strong year. What would rebalancing do?",
+   "options": [
+    "Move some money from stocks to bonds so the mix returns to 60/40",
+    "Buy more stocks because they are doing well",
+    "Change the target to 70% stocks",
+    "Sell everything and hold cash"
+   ],
+   "answer": 0,
+   "why": "Rebalancing returns the mix to its original target, which here means trimming stocks and adding to bonds."
+  },
+  "tool": {
+   "label": "See how regular investing can grow",
+   "href": "calculators.html#growth"
+  },
+  "sources": [
+   [
+    "SEC: Beginners' Guide to Asset Allocation, Diversification, and Rebalancing",
+    "https://www.sec.gov/files/investor/pubs/assetallocation.htm"
+   ],
+   [
+    "FINRA: Rebalancing Your Portfolio",
+    "https://www.finra.org/investors/learn-to-invest/key-investing-concepts/rebalancing-your-portfolio"
+   ],
+   [
+    "Investor.gov (US SEC): Is It Time to Rebalance Your Investment Portfolio?",
+    "https://www.investor.gov/additional-resources/spotlight/directors-take/rebalancing-your-investment-portfolio"
+   ]
+  ],
+  "pin": "assets/pins/portfolio-rebalancing-explained.jpg"
  }
 ]
