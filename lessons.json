@@ -6047,5 +6047,128 @@
    ]
   ],
   "pin": "assets/pins/portfolio-rebalancing-explained.jpg"
+ },
+ {
+  "slug": "cost-of-living-adjustment-cola-explained",
+  "level": 1,
+  "order": 13,
+  "category": "The economy",
+  "type": "Explainer",
+  "read": 3,
+  "tint": "#CDEEE2",
+  "date": "2027-01-01",
+  "published": "2027-01-01T08:43:19+00:00",
+  "title": "What is a cost-of-living adjustment (COLA)? How it works",
+  "description": "Learn what a cost-of-living adjustment (COLA) is, how it is calculated from a price index, a simple worked example, and what it can and cannot protect.",
+  "keys": [
+   "A cost-of-living adjustment (COLA) automatically raises a payment in line with rising prices to protect buying power.",
+   "Most COLAs compare a price index, like the CPI, over two periods and apply that percentage change.",
+   "A COLA looks backward and uses an average basket, so it keeps value steady rather than adding to it."
+  ],
+  "body": [
+   {
+    "p": "When a new year starts, some payments change on their own. In the US, Social Security benefits rose 3.6% from January 2027, and 16 states are raising their minimum wage this year, with inflation adjustments cited as a leading reason. Both are examples of a cost-of-living adjustment, or COLA. This lesson explains what a COLA is, how it is worked out and what it can and cannot do."
+   },
+   {
+    "h": "What a cost-of-living adjustment is"
+   },
+   {
+    "p": "A COLA is an automatic change to a payment so that it keeps pace with rising prices. Instead of someone negotiating a new amount every year, a rule says: measure how much prices went up, then raise the payment by about the same percentage. The aim is to protect purchasing power, meaning how much the money can actually buy."
+   },
+   {
+    "p": "The idea is also called indexation or escalation. The US Bureau of Labor Statistics (BLS) notes that such agreements \"often use the CPI to adjust payments for changes in prices.\" The CPI, or Consumer Price Index, tracks the prices of a typical basket of goods and services. Adjustments like this appear in government benefits, some wage contracts, some rental and insurance agreements and, in some places, minimum wages."
+   },
+   {
+    "h": "How a COLA is calculated"
+   },
+   {
+    "p": "The basic method is simple: compare a price index now with the same index at an earlier point, and turn the difference into a percentage. The US Social Security COLA is a clear example. It uses a version of the CPI called the CPI-W, which follows prices paid by urban wage earners and clerical workers. The Social Security Administration compares the average for July to September of this year with the same three months of the last year a COLA took effect, then rounds to one decimal place. If prices did not rise, there is no increase."
+   },
+   {
+    "ex": {
+     "title": "A COLA in simple numbers",
+     "rows": [
+      [
+       "Price index last year",
+       "300"
+      ],
+      [
+       "Price index this year",
+       "312"
+      ],
+      [
+       "Change",
+       "12 points"
+      ],
+      [
+       "Percentage change",
+       "12 ÷ 300 = 4%"
+      ],
+      [
+       "Monthly payment before",
+       "1,500"
+      ],
+      [
+       "Payment after a 4% COLA",
+       "1,560"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "What a COLA does not do"
+   },
+   {
+    "ul": [
+     "It looks backward. It reflects prices that have already risen, so the increase arrives months after the price changes it covers.",
+     "It uses an average basket. Your own costs may rise faster or slower than the index, depending on what you spend most on, such as rent, food or transport.",
+     "It keeps value steady rather than adding to it. A 4% COLA when prices rose 4% means roughly the same buying power, not a real gain.",
+     "Rules differ. Each program or contract picks its own index, timing and limits, and some set a cap or a floor on the change."
+    ]
+   },
+   {
+    "h": "Why it matters for your budget"
+   },
+   {
+    "p": "If part of your income comes with a COLA, knowing when it applies and how big it is helps you update your budget on time. If your income has no automatic adjustment, rising prices slowly shrink what the same pay can buy. Comparing your pay change each year with the inflation rate shows whether your buying power went up, stayed flat or went down."
+   },
+   {
+    "tip": "Take 10 minutes today to list your regular income sources and note beside each one whether it changes automatically with prices. Then compare your last pay change, if any, with your country's latest inflation figure."
+   }
+  ],
+  "quiz": {
+   "q": "Prices rose 3% over the year, and a payment of 1,000 gets a 3% COLA. What happens to its buying power?",
+   "options": [
+    "It rises by about 3%",
+    "It stays about the same",
+    "It falls by about 3%",
+    "It doubles"
+   ],
+   "answer": 1,
+   "why": "The COLA matches the price rise, so the new payment of 1,030 buys roughly what 1,000 bought before."
+  },
+  "tool": {
+   "label": "Update your budget with the budget planner",
+   "href": "calculators.html#budget"
+  },
+  "sources": [
+   [
+    "Social Security Administration: Social Security Announces 3.6 Percent Benefit Increase for 2027",
+    "https://www.ssa.gov/news/en/press/releases/2026-10-14.html"
+   ],
+   [
+    "Social Security Administration: Cost-of-Living Adjustment (COLA) Information – Automatic Determinations",
+    "https://www.ssa.gov/OACT/COLA/latestCOLA.html"
+   ],
+   [
+    "US Bureau of Labor Statistics: How to Use the Consumer Price Index for Escalation",
+    "https://www.bls.gov/cpi/factsheets/escalation.htm"
+   ],
+   [
+    "Spectrum News: 16 states raising minimum wages in 2027",
+    "https://spectrumlocalnews.com/snplus/business/2026/12/22/16-states-minimum-wages-2027"
+   ]
+  ],
+  "pin": "assets/pins/cost-of-living-adjustment-cola-explained.jpg"
  }
 ]
