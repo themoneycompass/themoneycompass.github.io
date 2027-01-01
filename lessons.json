@@ -6404,5 +6404,136 @@
    ]
   ],
   "pin": "assets/pins/what-is-a-payday-loan.jpg"
+ },
+ {
+  "slug": "capital-gains-realized-vs-unrealized",
+  "level": 4,
+  "order": 13,
+  "category": "Investing",
+  "type": "Lesson",
+  "read": 3,
+  "tint": "#D9E6FF",
+  "date": "2027-01-01",
+  "published": "2027-01-01T21:43:15+00:00",
+  "title": "Capital gains explained: realized vs. unrealized gains for beginners",
+  "description": "Learn what a capital gain is, how cost basis works, and the difference between realized and unrealized gains and losses, with a simple example.",
+  "keys": [
+   "A capital gain is the profit when an investment sells for more than its cost basis.",
+   "Until you sell, a gain or loss is unrealized and can still grow, shrink or vanish.",
+   "Many countries tax realized gains; in the US, holding over a year often means a lower rate."
+  ],
+  "body": [
+   {
+    "p": "Say you buy something for one price and later it is worth more. That increase has a name in investing: a capital gain. If it is worth less, you have a capital loss. These two words appear on account statements, in news stories and on tax forms, so it helps to know exactly what they mean, and when a gain is real money rather than just a number on a screen."
+   },
+   {
+    "h": "What a capital gain is"
+   },
+   {
+    "p": "A capital gain is the difference between what you get when you sell an investment and what it cost you. That starting cost is called the cost basis. It is usually the price you paid, sometimes adjusted for things like buying fees. Shares, bonds, funds and even a home can produce a capital gain or loss."
+   },
+   {
+    "p": "FINRA, the US brokerage regulator, puts the opposite case simply: \"If your investment loses money, you have a capital loss.\""
+   },
+   {
+    "h": "Unrealized vs. realized: the key difference"
+   },
+   {
+    "ul": [
+     "Unrealized gain or loss: the investment has gone up or down in value, but you still own it. People often call this a paper gain, because it exists only on paper and can grow, shrink or disappear as prices move.",
+     "Realized gain or loss: you have sold the investment, so the result is locked in. The money is now cash in your account, or the loss is final."
+    ]
+   },
+   {
+    "p": "This is why a falling market does not by itself turn a paper loss into a real one, and a rising market does not guarantee profit. The result is only settled when you sell."
+   },
+   {
+    "ex": {
+     "title": "Example: one small share purchase",
+     "rows": [
+      [
+       "Buy 10 shares at 50 each (cost basis)",
+       "500"
+      ],
+      [
+       "Price rises to 70; value of 10 shares",
+       "700"
+      ],
+      [
+       "Unrealized gain while you hold all 10",
+       "200"
+      ],
+      [
+       "Sell 5 shares at 70",
+       "350 received"
+      ],
+      [
+       "Cost basis of those 5 shares",
+       "250"
+      ],
+      [
+       "Realized gain on the sale",
+       "100"
+      ],
+      [
+       "Unrealized gain still on the 5 you keep",
+       "100"
+      ],
+      [
+       "Assumptions",
+       "Made-up round numbers, no fees, for illustration only"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Why holding time and taxes come into it"
+   },
+   {
+    "p": "Many countries tax capital gains, and most do so only once a gain is realized. Rules differ a lot from place to place, so here is one example. In the US, the tax agency treats an asset held for more than one year as long-term, and long-term gains are often taxed at lower rates than short-term ones, which are taxed like regular income."
+   },
+   {
+    "p": "Losses matter too. In the US, realized losses can be used to reduce realized gains. If losses are bigger than gains, part of the difference can lower other income each year, up to a set limit, and the rest can be carried forward to later years."
+   },
+   {
+    "p": "Funds can create gains for you even when you do not sell. When a fund's managers sell holdings at a profit, the fund may pass those gains on to its shareholders, and in some countries that payout is taxable."
+   },
+   {
+    "p": "Local rules, special accounts and exceptions vary widely, so a tax office's website or a qualified professional is the place for details about your own situation."
+   },
+   {
+    "tip": "Take 10 minutes today: if you hold any investment, find its cost basis on your statement, compare it with today's value, and write down your unrealized gain or loss."
+   }
+  ],
+  "quiz": {
+   "q": "You bought shares for 1,000. They are now worth 1,300 and you have not sold. What do you have?",
+   "options": [
+    "A realized gain of 300",
+    "An unrealized gain of 300",
+    "A capital loss of 300",
+    "A realized gain of 1,300"
+   ],
+   "answer": 1,
+   "why": "The value rose by 300, but you still own the shares, so the gain is unrealized until you sell."
+  },
+  "tool": {
+   "label": "Compound growth calculator",
+   "href": "calculators.html#growth"
+  },
+  "sources": [
+   [
+    "IRS: Topic no. 409, Capital gains and losses",
+    "https://www.irs.gov/taxtopics/tc409"
+   ],
+   [
+    "FINRA: Capital Gains Explained",
+    "https://finra.org/investors/insights/capital-gains-explained"
+   ],
+   [
+    "Marcus by Goldman Sachs: Realized vs. Unrealized Gains and Losses",
+    "https://www.marcus.com/us/en/resources/investing/realized-vs-unrealized-gains-losses"
+   ]
+  ],
+  "pin": "assets/pins/capital-gains-realized-vs-unrealized.jpg"
  }
 ]
