@@ -6170,5 +6170,123 @@
    ]
   ],
   "pin": "assets/pins/cost-of-living-adjustment-cola-explained.jpg"
+ },
+ {
+  "slug": "52-week-savings-challenge",
+  "level": 2,
+  "order": 13,
+  "category": "Saving",
+  "type": "Guide",
+  "read": 3,
+  "tint": "#E6E0EE",
+  "date": "2027-01-01",
+  "published": "2027-01-01T12:42:44+00:00",
+  "title": "The 52-week savings challenge: how it works and how to adapt it",
+  "description": "Learn how the 52-week savings challenge works, how much it adds up to, and easy flat or reverse versions that fit a tight budget.",
+  "keys": [
+   "Save 1 in week 1, 2 in week 2, and so on: after 52 weeks you have 1,378.",
+   "Most of the total comes in the second half of the year, when weekly amounts get bigger.",
+   "Flat or reverse versions reach the same total and can be easier to keep up."
+  ],
+  "body": [
+   {
+    "p": "A new year is a popular moment to start saving, but big promises are hard to keep. The 52-week savings challenge turns saving into a small game with one simple rule. You start tiny, add a little more each week, and by the end of the year you have a real sum set aside."
+   },
+   {
+    "h": "How the 52-week challenge works"
+   },
+   {
+    "p": "In week 1 you save 1. In week 2 you save 2. In week 3 you save 3, and so on, always adding 1 more than the week before. In the last week of the year you save 52. Because each step is so small, the early weeks feel almost effortless, which helps the habit take root."
+   },
+   {
+    "ex": {
+     "title": "The classic challenge, step by step",
+     "rows": [
+      [
+       "Week 1",
+       "save 1 (total 1)"
+      ],
+      [
+       "Week 10",
+       "save 10 (total 55)"
+      ],
+      [
+       "Week 26",
+       "save 26 (total 351)"
+      ],
+      [
+       "Week 52",
+       "save 52 (total 1,378)"
+      ],
+      [
+       "Whole year",
+       "1,378 saved"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "Notice something in the example: after half the year you have only 351. The other 1,027 comes in the second half, when each weekly amount is bigger. That is the challenge's hidden catch, and it is why many people stop around the autumn."
+   },
+   {
+    "h": "Ways to adapt it to your budget"
+   },
+   {
+    "ul": [
+     "Flat version: save the same 26.50 every week. You still reach 1,378, and it is easier to automate.",
+     "Reverse version: start with 52 and count down to 1, so the biggest amounts come early while your motivation is high.",
+     "Bigger steps: add 5 a week instead of 1. You would save five times as much, 6,890, so only choose this if your budget has room.",
+     "Smaller steps: use coins or half-steps if money is tight. The habit matters more than the size of the total."
+    ]
+   },
+   {
+    "h": "Tips to make it stick"
+   },
+   {
+    "ol": [
+     "Give the money a purpose, such as starting an emergency fund or paying for a planned trip.",
+     "Keep it out of your everyday account, for example in a separate savings account, so it is not spent by accident.",
+     "Automate what you can. A regular transfer a day or two after payday removes the need to remember.",
+     "Check your checking balance before each transfer so saving never causes an overdraft fee.",
+     "Keep going after week 52. The real prize is the routine, not the number."
+    ]
+   },
+   {
+    "p": "Consumer agencies such as the US Consumer Financial Protection Bureau make the same point in simple terms: start small, save regularly and let the amounts build up. A challenge is just a friendly structure for doing that."
+   },
+   {
+    "tip": "Take 10 minutes today: pick your version (classic, flat or reverse), write down what the money is for, and move this week's first amount into a separate savings account."
+   }
+  ],
+  "quiz": {
+   "q": "In the classic 52-week challenge, about how much have you saved after the first 26 weeks?",
+   "options": [
+    "1,378",
+    "689",
+    "351",
+    "52"
+   ],
+   "answer": 2,
+   "why": "Adding 1 through 26 gives 351; the larger weekly amounts of the second half bring the total to 1,378."
+  },
+  "tool": {
+   "label": "Plan a monthly savings goal",
+   "href": "calculators.html#goal"
+  },
+  "sources": [
+   [
+    "Experian: How to Do the 52-Week Money Challenge",
+    "https://www.experian.com/blogs/ask-experian/how-to-do-52-week-money-challenge/"
+   ],
+   [
+    "Consumer Financial Protection Bureau: Set a goal and start a savings habit",
+    "https://www.consumerfinance.gov/about-us/blog/set-a-goal-and-start-a-savings-habit"
+   ],
+   [
+    "Consumer Financial Protection Bureau: Looking for an easy way to save money? Make it automatic",
+    "https://www.consumerfinance.gov/about-us/blog/looking-easy-way-save-money-make-it-automatic"
+   ]
+  ],
+  "pin": "assets/pins/52-week-savings-challenge.jpg"
  }
 ]
