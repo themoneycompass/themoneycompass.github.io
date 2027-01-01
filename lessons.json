@@ -6288,5 +6288,121 @@
    ]
   ],
   "pin": "assets/pins/52-week-savings-challenge.jpg"
+ },
+ {
+  "slug": "what-is-a-payday-loan",
+  "level": 3,
+  "order": 13,
+  "category": "Credit & debt",
+  "type": "Explainer",
+  "read": 3,
+  "tint": "#FFD9CC",
+  "date": "2027-01-01",
+  "published": "2027-01-01T18:42:54+00:00",
+  "title": "What is a payday loan? Why this short-term loan costs so much",
+  "description": "Learn how payday loans work, why a small fee per 100 borrowed equals an APR near 400%, how rollovers grow the cost, and what alternatives exist.",
+  "keys": [
+   "A payday loan is a small loan repaid in one lump sum on your next payday.",
+   "A fee of 15 per 100 for two weeks equals an APR of almost 400%.",
+   "Rolling a loan over adds new fees while the amount you owe stays the same."
+  ],
+  "body": [
+   {
+    "p": "When money runs short a few days before payday, a quick loan with no credit check can look like an easy fix. That is exactly what a payday loan offers. The catch is the price: these loans are among the most expensive ways to borrow."
+   },
+   {
+    "h": "What a payday loan is"
+   },
+   {
+    "p": "A payday loan is a small, short-term loan, often a few hundred and usually no more than about 500, that you promise to repay in one go on your next payday, typically two to four weeks later. To get it, you usually give the lender a signed check or permission to take the money straight from your bank account. On the due date, the lender collects the amount you borrowed plus a fee. Payday loans are legal in some places and banned or capped in others; in the US, the rules depend on the state."
+   },
+   {
+    "h": "Why the cost is so high"
+   },
+   {
+    "p": "Instead of a normal interest rate, payday lenders charge a flat fee for each 100 you borrow. US consumer agencies say this fee usually ranges from 10 to 30 per 100, with 15 per 100 being common. That may sound small, but it is charged for just two weeks. The annual percentage rate, or APR, shows what that fee would mean over a full year."
+   },
+   {
+    "ex": {
+     "title": "A 400 loan for two weeks",
+     "rows": [
+      [
+       "Amount borrowed",
+       "400"
+      ],
+      [
+       "Fee at 15 per 100",
+       "60"
+      ],
+      [
+       "You repay in two weeks",
+       "460"
+      ],
+      [
+       "Same fee as a yearly rate (APR)",
+       "about 391%"
+      ],
+      [
+       "A credit card at 30% APR, for two weeks",
+       "about 5 on 400"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "The APR is so large because the fee repeats every two weeks across a whole year. The US Consumer Financial Protection Bureau points out that a 15 fee per 100 works out to an APR of almost 400 percent."
+   },
+   {
+    "h": "The rollover trap"
+   },
+   {
+    "p": "The real danger comes when payday arrives and you cannot repay the full 460. Many lenders let you \"roll over\" the loan: you pay only the 60 fee, and the due date moves two weeks later. But you still owe the full 400, and a new fee is added. After one rollover you have paid 120 in fees and still owe everything you borrowed. After three rollovers, the fees reach 240, more than half the original loan, and the debt has not shrunk at all."
+   },
+   {
+    "ul": [
+     "Extra costs can pile up: late fees, or a bank fee if the lender's withdrawal bounces.",
+     "Because repayment is due in one lump sum, many borrowers have to borrow again to cover it."
+    ]
+   },
+   {
+    "h": "Other options to look at first"
+   },
+   {
+    "p": "Before taking a payday loan, it can help to compare alternatives. You could ask a landlord, utility or other creditor for more time to pay. Credit unions and community banks often offer small loans at much lower rates; in the US, some federal credit unions have special small loans designed as a payday alternative. Nonprofit credit counselors can also help you plan a way through a short-term gap, often for little or no cost."
+   },
+   {
+    "tip": "Take 10 minutes to list two or three places you could turn to in a cash emergency (a credit union, a creditor you could call, a counselor), so you are not choosing under pressure."
+   }
+  ],
+  "quiz": {
+   "q": "You borrow 400 with a fee of 15 per 100 and roll the loan over once. How much have you paid in fees, and how much do you still owe?",
+   "options": [
+    "60 in fees, nothing left to repay",
+    "120 in fees, and you still owe 400",
+    "120 in fees, and you still owe 340",
+    "60 in fees, and you still owe 400"
+   ],
+   "answer": 1,
+   "why": "Each two-week period costs 60, so two periods cost 120, and paying only fees never reduces the 400 you borrowed."
+  },
+  "tool": {
+   "label": "See the real cost of a loan",
+   "href": "calculators.html#loan"
+  },
+  "sources": [
+   [
+    "Consumer Financial Protection Bureau: What are the costs and fees for a payday loan?",
+    "https://www.consumerfinance.gov/ask-cfpb/what-are-the-costs-and-fees-for-a-payday-loan-en-1589/"
+   ],
+   [
+    "Consumer Financial Protection Bureau: What is an APR and why is it higher than the interest rate for my payday loan?",
+    "https://www.consumerfinance.gov/ask-cfpb/what-is-a-payday-loan-annual-percentage-rate-apr-en-1625/"
+   ],
+   [
+    "Federal Trade Commission: What To Know About Payday Loans",
+    "https://consumer.ftc.gov/node/77512"
+   ]
+  ],
+  "pin": "assets/pins/what-is-a-payday-loan.jpg"
  }
 ]
