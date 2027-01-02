@@ -6535,5 +6535,123 @@
    ]
   ],
   "pin": "assets/pins/capital-gains-realized-vs-unrealized.jpg"
+ },
+ {
+  "slug": "debit-card-vs-credit-card",
+  "level": 1,
+  "order": 14,
+  "category": "Money basics",
+  "type": "Lesson",
+  "read": 3,
+  "tint": "#FFD9CC",
+  "date": "2027-01-02",
+  "published": "2027-01-02T08:42:30+00:00",
+  "title": "Debit card vs. credit card: how each one works and when it matters",
+  "description": "Debit card vs. credit card explained: whose money you spend, when interest applies and how fraud protection differs, with a simple example.",
+  "keys": [
+   "A debit card spends money already in your account; a credit card lends money you repay later.",
+   "Paying a credit card's full balance on time usually avoids interest; a carried balance adds it.",
+   "Report a lost card fast: in the US, debit card losses can grow the longer you wait."
+  ],
+  "body": [
+   {
+    "p": "Debit and credit cards look almost the same: same size, same chip, same tap-to-pay. Behind the plastic, though, they work in opposite ways. One spends money you already have. The other lends you money that you pay back later. Knowing the difference helps you avoid surprise costs and protect your cash."
+   },
+   {
+    "h": "How a debit card works"
+   },
+   {
+    "p": "A debit card is linked to your checking account. When you pay, the money comes out of that account, usually within a day or two. There is no monthly bill and no interest, because nothing is borrowed. If your balance is too low, the payment is normally declined. Some banks offer overdraft coverage instead, which lets the payment go through but may add a fee and interest."
+   },
+   {
+    "p": "A prepaid card is a close cousin. It is not tied to a bank account: you load money onto it first, then spend only what is on it."
+   },
+   {
+    "h": "How a credit card works"
+   },
+   {
+    "p": "A credit card comes with a spending limit set by the card issuer, and each purchase is a small loan. Once a month you receive a statement. If you pay the full balance by the due date, you usually pay no interest. If you pay less, interest is charged on what remains, and a late payment often brings a fee. Because it is borrowing, paying on time can also help build a credit history."
+   },
+   {
+    "ex": {
+     "title": "Same shopping, two cards",
+     "rows": [
+      [
+       "Purchases this month",
+       "600"
+      ],
+      [
+       "Debit card",
+       "600 leaves your account right away"
+      ],
+      [
+       "Credit card statement",
+       "600 due by the payment date"
+      ],
+      [
+       "Credit card, paid in full on time",
+       "600 in total, no interest"
+      ],
+      [
+       "Credit card, only 100 paid",
+       "500 carried over, interest added"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "If your card is lost or stolen"
+   },
+   {
+    "p": "Protection rules differ from country to country, so it helps to read your own bank's terms. In the US, the Federal Trade Commission explains that the most you can owe for unauthorized credit card charges is 50. With a debit card, your share depends on how fast you report it: up to 50 within two business days, up to 500 after that, and possibly everything taken if you wait more than 60 days after your statement is sent."
+   },
+   {
+    "p": "There is another practical difference. A fraudulent credit card charge lands on a bill you have not paid yet. A fraudulent debit card payment comes straight out of your own account, just like a normal debit purchase, which can leave less money for your bills."
+   },
+   {
+    "h": "Matching the card to the moment"
+   },
+   {
+    "ul": [
+     "A debit card can suit everyday spending when you want to use only money you already have.",
+     "A credit card can work well for people who pay the full balance every month and want to build credit history.",
+     "Carrying a credit card balance month after month makes each purchase cost more than its price tag.",
+     "With either card, keep your PIN private and report a missing card right away."
+    ]
+   },
+   {
+    "tip": "In 10 minutes today: switch on text or app alerts for every card you own, and save your bank's lost-card phone number in your contacts."
+   }
+  ],
+  "quiz": {
+   "q": "You spend 600 with a credit card and pay the full statement balance by the due date. What usually happens?",
+   "options": [
+    "You pay interest on the 600",
+    "You pay no interest on those purchases",
+    "The 600 left your checking account the day you shopped",
+    "Your credit limit drops to zero"
+   ],
+   "answer": 1,
+   "why": "Paying the full statement balance by the due date usually means no interest is charged on those purchases."
+  },
+  "tool": {
+   "label": "Open the budget planner",
+   "href": "calculators.html#budget"
+  },
+  "sources": [
+   [
+    "FTC Consumer Advice: Lost or stolen credit, ATM, and debit cards",
+    "https://consumer.ftc.gov/articles/lost-or-stolen-credit-atm-and-debit-cards"
+   ],
+   [
+    "Consumer.gov: What is a debit card?",
+    "https://consumer.gov/node/74771"
+   ],
+   [
+    "CFPB: What is the difference between a prepaid card, a debit card and a credit card?",
+    "https://www.consumerfinance.gov/askcfpb/433/what-difference-between-prepaid-debit-card-and-credit-card.html"
+   ]
+  ],
+  "pin": "assets/pins/debit-card-vs-credit-card.jpg"
  }
 ]
