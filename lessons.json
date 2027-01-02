@@ -6653,5 +6653,129 @@
    ]
   ],
   "pin": "assets/pins/debit-card-vs-credit-card.jpg"
+ },
+ {
+  "slug": "lifestyle-creep-lifestyle-inflation",
+  "level": 2,
+  "order": 14,
+  "category": "Saving",
+  "type": "Lesson",
+  "read": 3,
+  "tint": "#CDEEE2",
+  "date": "2027-01-02",
+  "published": "2027-01-02T12:42:47+00:00",
+  "title": "Lifestyle creep: how to keep saving when your income goes up",
+  "description": "What lifestyle creep (lifestyle inflation) is, the signs to watch for, and a simple way to split a raise so your savings grow along with your pay.",
+  "keys": [
+   "Lifestyle creep is when spending rises with income while saving stays flat.",
+   "Deciding ahead how to split a raise lets you enjoy it and still save more.",
+   "Automating savings the day your pay rises stops extra money from quietly vanishing."
+  ],
+  "body": [
+   {
+    "p": "You get a raise, a bonus or a better-paid job. A few months later the extra money has vanished, and your savings look just like before. This quiet pattern has a name: lifestyle creep, also called lifestyle inflation. Here is how it happens and how to let your income grow without leaving your savings behind."
+   },
+   {
+    "h": "What lifestyle creep means"
+   },
+   {
+    "p": "Lifestyle creep happens when your spending rises along with your income, but your saving does not keep pace. It is rarely dramatic. It is usually a string of small upgrades: eating out a little more often, a pricier phone plan, a bigger home, a few more subscriptions. Each one feels fair after working hard. Together, they can swallow almost all of a raise."
+   },
+   {
+    "p": "Spending more when you earn more is not wrong in itself. The trouble starts when new costs become permanent before you have decided what the extra money is for. Once a higher bill is part of your monthly routine, it is much harder to remove than it was to add."
+   },
+   {
+    "h": "Common signs to watch for"
+   },
+   {
+    "ul": [
+     "You earn more than a year ago, but you save the same amount or less.",
+     "New monthly bills appeared after your last raise, and you are not sure when.",
+     "Your emergency fund has not grown, even though your pay has.",
+     "You lean on a credit card at the end of the month more than before."
+    ]
+   },
+   {
+    "h": "The split-your-raise idea"
+   },
+   {
+    "p": "A simple way to enjoy a raise and still move forward is to decide in advance how to split it. For example, you might send half of the extra take-home pay to savings or debt and keep the other half to spend. The exact split is up to you. What matters is choosing before the money arrives, not after it is gone."
+   },
+   {
+    "ex": {
+     "title": "A raise of 200 a month, split in half",
+     "rows": [
+      [
+       "Extra take-home pay",
+       "200 a month"
+      ],
+      [
+       "Moved to savings automatically",
+       "100 a month"
+      ],
+      [
+       "Kept for spending",
+       "100 a month"
+      ],
+      [
+       "Saved after one year",
+       "1,200"
+      ],
+      [
+       "Saved after three years",
+       "3,600, before any interest"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Ways to keep your savings on track"
+   },
+   {
+    "ol": [
+     "Automate first. Increase your automatic transfer to savings on the day the higher pay starts, so the extra never sits in your spending account long enough to feel normal.",
+     "Give the money a job. Write down one or two goals, such as a bigger emergency fund, paying off a high-interest card or a future home, each with an amount and a date.",
+     "Pause before upgrades. For nonessential purchases, wait a week or two. If you still want the item, it is a real choice.",
+     "Review your budget after every pay change. Compare this month's spending with the month before the raise.",
+     "Save part of every windfall. Bonuses and tax refunds are easy to spend, so decide on a share for savings before they land."
+    ]
+   },
+   {
+    "p": "Avoiding lifestyle creep is not about never treating yourself. It is about upgrading on purpose, so that a higher income leads to more choices and security later, not just bigger bills today."
+   },
+   {
+    "tip": "Look at your last raise or pay change and work out the difference in take-home pay. Then set up or increase an automatic transfer to savings for part of that amount. It takes about 10 minutes online or at your bank."
+   }
+  ],
+  "quiz": {
+   "q": "Maria gets a raise of 300 a month. Which step best helps her avoid lifestyle creep?",
+   "options": [
+    "Wait a few months to see where the extra money goes",
+    "Set up an automatic transfer for part of the raise as soon as it starts",
+    "Upgrade her phone plan and home right away because she earned it",
+    "Keep saving exactly the same amount as before the raise"
+   ],
+   "answer": 1,
+   "why": "Automating part of the raise right away gives the extra money a job before new spending habits can absorb it."
+  },
+  "tool": {
+   "label": "Plan a monthly savings goal",
+   "href": "calculators.html#goal"
+  },
+  "sources": [
+   [
+    "Fidelity: What is lifestyle creep and how does it work?",
+    "https://www.fidelity.com/learning-center/personal-finance/lifestyle-creep"
+   ],
+   [
+    "FINRA: Tips to Make the Most of Your Pay Raise",
+    "https://www.finra.org/investors/insights/pay-raise-tips"
+   ],
+   [
+    "Consumer Financial Protection Bureau: Six ways to save this year",
+    "https://www.consumerfinance.gov/about-us/blog/six-ways-save-year"
+   ]
+  ],
+  "pin": "assets/pins/lifestyle-creep-lifestyle-inflation.jpg"
  }
 ]
